@@ -1,0 +1,367 @@
+{
+ "schemaVersion": 1,
+ "name": "ITJobs.pt - Databricks",
+ "level": "full",
+ "ok": true,
+ "startedAt": "2026-12-12T20:26:49.284Z",
+ "finishedAt": "2026-12-12T20:26:53.892Z",
+ "source": {
+  "id": "00000000-0000-4000-8000-0000000001b0",
+  "name": "ITJobs.pt - Databricks",
+  "baseUrl": "https://www.itjobs.pt/emprego?q=databricks",
+  "adapterId": "static-css",
+  "kind": "active",
+  "robotsOverride": true,
+  "allowPrivateNetwork": false,
+  "configJson": {
+   "itemSelector": "ul.listing > li",
+   "titleSelector": "a.title",
+   "urlSelector": "a.title",
+   "companySelector": ".list-name a",
+   "locationSelector": ".list-details",
+   "nextSelector": "ul.pagination li.last a",
+   "maxPages": 50,
+   "expectedHost": "www.itjobs.pt",
+   "detailSelector": ".content-block"
+  }
+ },
+ "codeHashes": {
+  "worker.mjs": "cc8142d798c177663a5b3b8e70d90cf4633edb9970f0a6fb85566d5b481b5365",
+  "adapters.mjs": "616c605a54471f495ec68ef96201e14c5a1dbc8a99b047c7f06e33501c6cf99d",
+  "company-adapters.mjs": "e3a825478d014e16e024b3412fc493f97fef8612072577a825099d9ba3cb30bc",
+  "request-policy.mjs": "10f89849bf692c6b6c8c9cf67369d37888d4e8a9725f0cf3cd7fdf8e6f7ee697",
+  "browser-proxy.mjs": "ecd0ad4957f58e7bf42840c3a35c1725f4f9d8fa28b96a710d815521b6d8d13f"
+ },
+ "listing": {
+  "terminal": {
+   "protocolVersion": 1,
+   "event": "completed",
+   "runId": "00000000-0000-4000-8000-0000000001b0",
+   "payload": {
+    "command": "scrape_source",
+    "complete": true,
+    "discovered": 26,
+    "persisted": 26,
+    "skipped": 0,
+    "filtered": 0,
+    "requests": 2,
+    "boardTotal": 26,
+    "boardTotalExact": true,
+    "mode": "direct",
+    "warnings": [],
+    "timingMs": 2507,
+    "pages": 2,
+    "performance": {
+     "version": 1,
+     "worker": {
+      "totalMs": 2507,
+      "bucketsMs": {
+       "setup": 1,
+       "urlGuard": 6,
+       "pacing": 1773,
+       "backoff": 0,
+       "response": 586,
+       "body": 6,
+       "browser": 0,
+       "adapterOther": 135,
+       "emit": 0
+      },
+      "requestsByKind": {
+       "robots": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "listing": {
+        "count": 2,
+        "pacingMs": 1773,
+        "backoffMs": 0,
+        "responseMs": 586,
+        "bodyMs": 6
+       },
+       "detail": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "token": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "probe": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "other": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       }
+      },
+      "retries": 0,
+      "redirects": 0
+     }
+    }
+   }
+  },
+  "jobs": 26,
+  "uniqueIdentities": 26,
+  "uniqueHashes": 26,
+  "samples": [
+   {
+    "externalId": "85f07e6ab47bdc8256ffca07d5ac14792190b8ba116cdcaf8ced2d27ffe7a3d9",
+    "title": "Data Engineer - Senior Databricks Engineer",
+    "company": "GRiT Solutions",
+    "location": "Lisboa Híbrido",
+    "postedAt": null,
+    "canonicalUrl": "https://www.itjobs.pt/oferta/519504/data-engineer-senior-databricks-engineer",
+    "applyUrl": "https://www.itjobs.pt/oferta/519504/data-engineer-senior-databricks-engineer",
+    "descriptionStatus": "pending",
+    "descriptionChars": 0
+   },
+   {
+    "externalId": "e96acd5dfb64d4fcec67c36450b345ad5bc6ad5069e4091973836aaf38a8a8ba",
+    "title": "Data Engineer",
+    "company": "Neotalent Conclusion",
+    "location": "Porto Híbrido",
+    "postedAt": null,
+    "canonicalUrl": "https://www.itjobs.pt/oferta/518880/data-engineer",
+    "applyUrl": "https://www.itjobs.pt/oferta/518880/data-engineer",
+    "descriptionStatus": "pending",
+    "descriptionChars": 0
+   },
+   {
+    "externalId": "6ca783c57f9ffc1466ac19816cac7d981c1442083835b4a96e0c34342a5d5961",
+    "title": "Cloud e Data Platform Engineer",
+    "company": "Olisipo",
+    "location": "Lisboa Presencial",
+    "postedAt": null,
+    "canonicalUrl": "https://www.itjobs.pt/oferta/519734/cloud-e-data-platform-engineer",
+    "applyUrl": "https://www.itjobs.pt/oferta/519734/cloud-e-data-platform-engineer",
+    "descriptionStatus": "pending",
+    "descriptionChars": 0
+   }
+  ],
+  "warnings": [
+   {
+    "code": "robots_override",
+    "message": "Saved per-source robots override is active."
+   }
+  ]
+ },
+ "details": {
+  "terminal": {
+   "protocolVersion": 1,
+   "event": "completed",
+   "runId": "00000000-0000-4000-8000-0000000001b0",
+   "payload": {
+    "completed": 3,
+    "failed": 0,
+    "complete": true,
+    "mode": "enrichment",
+    "requests": 3,
+    "timingMs": 1465,
+    "performance": {
+     "version": 1,
+     "worker": {
+      "totalMs": 1465,
+      "bucketsMs": {
+       "setup": 1,
+       "urlGuard": 6,
+       "pacing": 902,
+       "backoff": 0,
+       "response": 428,
+       "body": 7,
+       "browser": 0,
+       "adapterOther": 121,
+       "emit": 0
+      },
+      "requestsByKind": {
+       "robots": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "listing": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "detail": {
+        "count": 3,
+        "pacingMs": 902,
+        "backoffMs": 0,
+        "responseMs": 428,
+        "bodyMs": 7
+       },
+       "token": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "probe": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "other": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       }
+      },
+      "retries": 0,
+      "redirects": 0
+     }
+    }
+   }
+  },
+  "samples": [
+   {
+    "externalId": "85f07e6ab47bdc8256ffca07d5ac14792190b8ba116cdcaf8ced2d27ffe7a3d9",
+    "title": "Data Engineer - Senior Databricks Engineer",
+    "company": "GRiT Solutions",
+    "location": "Lisboa Híbrido",
+    "postedAt": null,
+    "canonicalUrl": "https://www.itjobs.pt/oferta/519504/data-engineer-senior-databricks-engineer",
+    "applyUrl": "https://www.itjobs.pt/oferta/519504/data-engineer-senior-databricks-engineer",
+    "descriptionStatus": "complete",
+    "descriptionChars": 1781
+   },
+   {
+    "externalId": "e96acd5dfb64d4fcec67c36450b345ad5bc6ad5069e4091973836aaf38a8a8ba",
+    "title": "Data Engineer",
+    "company": "Neotalent Conclusion",
+    "location": "Porto Híbrido",
+    "postedAt": null,
+    "canonicalUrl": "https://www.itjobs.pt/oferta/518880/data-engineer",
+    "applyUrl": "https://www.itjobs.pt/oferta/518880/data-engineer",
+    "descriptionStatus": "complete",
+    "descriptionChars": 3056
+   },
+   {
+    "externalId": "6ca783c57f9ffc1466ac19816cac7d981c1442083835b4a96e0c34342a5d5961",
+    "title": "Cloud e Data Platform Engineer",
+    "company": "Olisipo",
+    "location": "Lisboa Presencial",
+    "postedAt": null,
+    "canonicalUrl": "https://www.itjobs.pt/oferta/519734/cloud-e-data-platform-engineer",
+    "applyUrl": "https://www.itjobs.pt/oferta/519734/cloud-e-data-platform-engineer",
+    "descriptionStatus": "complete",
+    "descriptionChars": 2586
+   }
+  ],
+  "warnings": [
+   {
+    "code": "robots_override",
+    "message": "Saved per-source robots override is active."
+   }
+  ]
+ },
+ "warm": {
+  "terminal": {
+   "protocolVersion": 1,
+   "event": "completed",
+   "runId": "00000000-0000-4000-8000-0000000001b0",
+   "payload": {
+    "complete": true,
+    "mode": "check",
+    "boardTotal": null,
+    "boardTotalExact": false,
+    "fresh": 0,
+    "discovered": 16,
+    "requests": 1,
+    "skipped": 16,
+    "filtered": 0,
+    "warnings": [],
+    "timingMs": 447,
+    "performance": {
+     "version": 1,
+     "worker": {
+      "totalMs": 447,
+      "bucketsMs": {
+       "setup": 1,
+       "urlGuard": 6,
+       "pacing": 0,
+       "backoff": 0,
+       "response": 311,
+       "body": 5,
+       "browser": 0,
+       "adapterOther": 126,
+       "emit": 0
+      },
+      "requestsByKind": {
+       "robots": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "listing": {
+        "count": 1,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 311,
+        "bodyMs": 5
+       },
+       "detail": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "token": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "probe": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "other": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       }
+      },
+      "retries": 0,
+      "redirects": 0
+     }
+    }
+   }
+  }
+ },
+ "errors": []
+}

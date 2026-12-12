@@ -10,7 +10,7 @@ Not an auto-apply bot: it opens the original vacancy in your browser, records on
 
 **Search** — Filter by source, title, keywords, posting age, country, application status, and closed status, and keep the filters you use as named views. Sort by discovery or publish date, page through results, and open a reader view with description, work mode, seniority, salary, and status that moves with ← → (or j/k). Save, Apply and Not for me each offer Undo. A "new since you last looked" count follows the filters on screen. Saved and applied jobs survive their source being disabled or deleted.
 
-**Sources** — Add any of 240 prepared companies in one click, or paste a careers URL and let the detector find the ATS, JSON endpoint, feed, or repeating HTML. JavaScript-only pages render through Microsoft Edge, Google Chrome or Chromium, whichever is installed. Test a source before trusting it, configure CSS/XPath/JSON/feed/ATS/Playwright adapters by hand, capture a browser session for sites needing login (Edit on the source's row), and filter titles during scraping — separately for each profile — so unwanted roles are never stored.
+**Sources** — Add any of 275 prepared companies in one click, or paste a careers URL and let the detector find the ATS, JSON endpoint, feed, or repeating HTML. JavaScript-only pages render through Microsoft Edge, Google Chrome or Chromium, whichever is installed. Test a source before trusting it, configure CSS/XPath/JSON/feed/ATS/Playwright adapters by hand, capture a browser session for sites needing login (Edit on the source's row), and filter titles during scraping — separately for each profile — so unwanted roles are never stored.
 
 **Applications** — A board with Saved, Applied and Rejected columns: mark a job applied once you have, rejected when it is over, or drag the card across, and search by title or company. Every stage change is kept as an event in the application's timeline.
 
@@ -18,7 +18,7 @@ Not an auto-apply bot: it opens the original vacancy in your browser, records on
 
 ## Supported sites
 
-240 companies ship with verified settings in [`sidecar/company-catalog.json`](sidecar/company-catalog.json). A new install starts with **no sources**: on the Sources tab, pick a **profile** and the app sets itself up for that kind of job search, or use **Browse companies** to add any of the 240 yourself.
+275 companies ship with verified settings in [`sidecar/company-catalog.json`](sidecar/company-catalog.json). A new install starts with **no sources**: on the Sources tab, pick a **profile** and the app sets itself up for that kind of job search, or use **Browse companies** to add any of the 275 yourself.
 
 ### Profiles
 
@@ -35,11 +35,13 @@ Browse companies keeps working under any profile, so a data-science profile can 
 | Profile | Companies | Covers |
 | --- | ---: | --- |
 | Semiconductor | 48 | Chipmakers, EDA and chip-IP employers across the US, Europe and the UK, for design verification, DFT, RTL and ASIC roles |
-| Data science | 51 | Data and AI employers and Portuguese job boards that hire in Portugal |
+| Data science | 86 | Data and AI employers that hire in Portugal, plus keyword searches on ITJobs.pt, Landing.jobs, LinkedIn and Jobicy for Python, Java, SQL, Excel, DevOps, MLOps, machine learning, data science, data engineering, BI and AI engineering |
 
 **Semiconductor:** AMD, Analog Devices, Apple, Arago, Arm, Arteris, Axiomise, Baya Systems, Broadcom, Cadence, Cirrus Logic, Cisco, Codasip, Dolphin Semiconductor, Ericsson, Fractile, GlobalFoundries, Google, Graphcore, Imagination Technologies, Infineon, Intel, Marvell, MediaTek, Microchip, Micron, Monolithic Power Systems, Nordic Semiconductor, NVIDIA, NXP, Olix, Openchip, Pragmatic Semiconductor, Prophesee, Qualcomm, Racyics, Rambus, Raspberry Pi, Renesas, Riverlane, Semidynamics, Siemens, SiPearl, SK hynix, STMicroelectronics, Synopsys, Tenstorrent, u-blox.
 
-**Data science:** Accenture (Portugal), act digital, Air Apps, Airbus (Portugal), Axians Portugal, BearingPoint Portugal, Bitsight (Portugal), Bosch (Portugal), Celfocus, Critical Software, DataCamp, DBServices Portugal, Devoteam, Emma Sleep, Farfetch (Ashby), Farfetch (Lever), Feedzai, Finom, Flix, GoCardless, Hiire, IG&H Portugal, iLoF, Indicium AI, Inetum, Intermedia, IQVIA (Portugal), ITJobs.pt - AI, Landing.jobs - Artificial Intelligence, Landing.jobs - Data, Landing.jobs - Machine Learning, Loka, Mercedes-Benz.io, Metyis, MobiLab Solutions, Natixis in Portugal, OLX, PagerDuty, Santander (Portugal), SIXT (Portugal), Smartex.ai, Superhuman, Sword Health, Talkdesk, TEKEVER, Thorit, TransPerfect (Unbabel), Ubiwhere, Veeva Systems, Volkswagen Digital Solutions, Zego.
+**Data science:** Accenture (Portugal), act digital, Air Apps, Airbus (Portugal), Axians Portugal, BearingPoint Portugal, Bitsight (Portugal), Bosch (Portugal), Celfocus, Critical Software, DataCamp, DBServices Portugal, Devoteam, Emma Sleep, Farfetch (Ashby), Farfetch (Lever), Feedzai, Finom, Flix, GoCardless, Hiire, IG&H Portugal, iLoF, Indicium AI, Inetum, Intermedia, IQVIA (Portugal), ITJobs.pt - AI, ITJobs.pt - AI Engineer, ITJobs.pt - Big Data, ITJobs.pt - Business Intelligence, ITJobs.pt - Data Analyst, ITJobs.pt - Data Engineer, ITJobs.pt - Data Science, ITJobs.pt - Data Scientist, ITJobs.pt - Databricks, ITJobs.pt - DevOps, ITJobs.pt - Excel, ITJobs.pt - Java, ITJobs.pt - Machine Learning, ITJobs.pt - MLOps, ITJobs.pt - Power BI, ITJobs.pt - Python, ITJobs.pt - Spark, ITJobs.pt - SQL, Jobicy - Data science (remote, Europe), Landing.jobs - Artificial Intelligence, Landing.jobs - Data, Landing.jobs - DevOps, Landing.jobs - Java, Landing.jobs - Machine Learning, Landing.jobs - MLOps, Landing.jobs - Python, Landing.jobs - SQL, LinkedIn - AI Engineer (Portugal), LinkedIn - Business Intelligence (Portugal), LinkedIn - Data Analyst (Portugal), LinkedIn - Data Engineer (Portugal), LinkedIn - Data Scientist (Portugal), LinkedIn - DevOps (Portugal), LinkedIn - Excel (Portugal), LinkedIn - Java (Portugal), LinkedIn - Machine Learning Engineer (Portugal), LinkedIn - MLOps (Portugal), LinkedIn - Python (Portugal), LinkedIn - SQL (Portugal), Loka, Mercedes-Benz.io, Metyis, MobiLab Solutions, Natixis in Portugal, OLX, PagerDuty, Santander (Portugal), SIXT (Portugal), Smartex.ai, Superhuman, Sword Health, Talkdesk, TEKEVER, Thorit, TransPerfect (Unbabel), Ubiwhere, Veeva Systems, Volkswagen Digital Solutions, Zego.
+
+The LinkedIn searches read LinkedIn's public, logged-out job search for Portugal (the last 30 days; Excel the last 7, which would otherwise pass LinkedIn's 1,000-result ceiling), one request every 3 seconds. LinkedIn's terms and robots.txt do not allow automated reading, so they run on the robots override like every catalog source; never give them a captured LinkedIn session, which would put that account at risk.
 
 Adding a profile means giving each company a `profiles` entry in the catalog and listing the profile at the top of `company-catalog.json`; `scripts/set-profile.mjs` edits the membership and bumps the catalog version.
 
@@ -47,7 +49,7 @@ The rest of the catalog is mostly Greenhouse (76), Ashby (40), Workday (35), Eig
 
 ### Adapter coverage beyond the catalog
 
-Workday · Eightfold · Greenhouse · Ashby · Lever · Workable · BambooHR · Personio · SmartRecruiters · Oracle Recruiting · iCIMS · TalentBrew/Jibe/Radancy · Phenom · RSS/Atom feeds · public JSON APIs (auto-discovered) · server-rendered HTML (inferred CSS selectors, or manual CSS/XPath) · JavaScript-rendered HTML via Playwright + Edge · authenticated boards via encrypted session capture.
+Workday · Eightfold · Greenhouse · Ashby · Lever · Workable · BambooHR · Personio · SmartRecruiters · Oracle Recruiting · iCIMS · TalentBrew/Jibe/Radancy · Phenom · RSS/Atom feeds · public JSON APIs (auto-discovered) · server-rendered HTML (inferred CSS selectors, or manual CSS/XPath; paged by a next link, a page number, or an offset with `pageParam` + `pageStep`; `stripUrlQuery` drops per-request tracking from job links) · JavaScript-rendered HTML via Playwright + Edge · authenticated boards via encrypted session capture.
 
 Adding a URL is verified, not optimistic: automatic setup saves an adapter only after a probe returns recognizable listing rows. Unsupported pages are reported rather than silently accepted.
 

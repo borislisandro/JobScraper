@@ -1,0 +1,367 @@
+{
+ "schemaVersion": 1,
+ "name": "ITJobs.pt - Excel",
+ "level": "full",
+ "ok": true,
+ "startedAt": "2026-12-12T20:25:04.154Z",
+ "finishedAt": "2026-12-12T20:25:08.953Z",
+ "source": {
+  "id": "00000000-0000-4000-8000-0000000001a3",
+  "name": "ITJobs.pt - Excel",
+  "baseUrl": "https://www.itjobs.pt/emprego?q=excel",
+  "adapterId": "static-css",
+  "kind": "active",
+  "robotsOverride": true,
+  "allowPrivateNetwork": false,
+  "configJson": {
+   "itemSelector": "ul.listing > li",
+   "titleSelector": "a.title",
+   "urlSelector": "a.title",
+   "companySelector": ".list-name a",
+   "locationSelector": ".list-details",
+   "nextSelector": "ul.pagination li.last a",
+   "maxPages": 50,
+   "expectedHost": "www.itjobs.pt",
+   "detailSelector": ".content-block"
+  }
+ },
+ "codeHashes": {
+  "worker.mjs": "cc8142d798c177663a5b3b8e70d90cf4633edb9970f0a6fb85566d5b481b5365",
+  "adapters.mjs": "616c605a54471f495ec68ef96201e14c5a1dbc8a99b047c7f06e33501c6cf99d",
+  "company-adapters.mjs": "e3a825478d014e16e024b3412fc493f97fef8612072577a825099d9ba3cb30bc",
+  "request-policy.mjs": "10f89849bf692c6b6c8c9cf67369d37888d4e8a9725f0cf3cd7fdf8e6f7ee697",
+  "browser-proxy.mjs": "ecd0ad4957f58e7bf42840c3a35c1725f4f9d8fa28b96a710d815521b6d8d13f"
+ },
+ "listing": {
+  "terminal": {
+   "protocolVersion": 1,
+   "event": "completed",
+   "runId": "00000000-0000-4000-8000-0000000001a3",
+   "payload": {
+    "command": "scrape_source",
+    "complete": true,
+    "discovered": 17,
+    "persisted": 17,
+    "skipped": 0,
+    "filtered": 0,
+    "requests": 2,
+    "boardTotal": 17,
+    "boardTotalExact": true,
+    "mode": "direct",
+    "warnings": [],
+    "timingMs": 2534,
+    "pages": 2,
+    "performance": {
+     "version": 1,
+     "worker": {
+      "totalMs": 2534,
+      "bucketsMs": {
+       "setup": 1,
+       "urlGuard": 6,
+       "pacing": 1790,
+       "backoff": 0,
+       "response": 600,
+       "body": 6,
+       "browser": 0,
+       "adapterOther": 132,
+       "emit": 0
+      },
+      "requestsByKind": {
+       "robots": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "listing": {
+        "count": 2,
+        "pacingMs": 1790,
+        "backoffMs": 0,
+        "responseMs": 600,
+        "bodyMs": 6
+       },
+       "detail": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "token": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "probe": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "other": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       }
+      },
+      "retries": 0,
+      "redirects": 0
+     }
+    }
+   }
+  },
+  "jobs": 17,
+  "uniqueIdentities": 17,
+  "uniqueHashes": 17,
+  "samples": [
+   {
+    "externalId": "717cfde94c88f8727751e2db05be74cf26dd585d7604bd7be06cadd4154ce3f0",
+    "title": "Data Analyst - Business Analysis",
+    "company": "GRiT Solutions",
+    "location": "Lisboa Híbrido",
+    "postedAt": null,
+    "canonicalUrl": "https://www.itjobs.pt/oferta/520142/data-analyst-business-analysis",
+    "applyUrl": "https://www.itjobs.pt/oferta/520142/data-analyst-business-analysis",
+    "descriptionStatus": "pending",
+    "descriptionChars": 0
+   },
+   {
+    "externalId": "378eb15883f6a0ff1ac553c0105d17a02b5bcada6e44812966e5fdc2d58ffe8a",
+    "title": "Information Security & Risk Consultant",
+    "company": "Neotalent Conclusion",
+    "location": "Lisboa Híbrido",
+    "postedAt": null,
+    "canonicalUrl": "https://www.itjobs.pt/oferta/518719/information-security-risk-consultant",
+    "applyUrl": "https://www.itjobs.pt/oferta/518719/information-security-risk-consultant",
+    "descriptionStatus": "pending",
+    "descriptionChars": 0
+   },
+   {
+    "externalId": "8732814776cb2d2e0f34a085fbe2c66e0820a12184a8c757ce925a2348eed975",
+    "title": "Tecnico de Suporte a Cliente",
+    "company": "Olisipo",
+    "location": "Lisboa Presencial",
+    "postedAt": null,
+    "canonicalUrl": "https://www.itjobs.pt/oferta/518961/tecnico-de-suporte-a-cliente",
+    "applyUrl": "https://www.itjobs.pt/oferta/518961/tecnico-de-suporte-a-cliente",
+    "descriptionStatus": "pending",
+    "descriptionChars": 0
+   }
+  ],
+  "warnings": [
+   {
+    "code": "robots_override",
+    "message": "Saved per-source robots override is active."
+   }
+  ]
+ },
+ "details": {
+  "terminal": {
+   "protocolVersion": 1,
+   "event": "completed",
+   "runId": "00000000-0000-4000-8000-0000000001a3",
+   "payload": {
+    "completed": 3,
+    "failed": 0,
+    "complete": true,
+    "mode": "enrichment",
+    "requests": 3,
+    "timingMs": 1624,
+    "performance": {
+     "version": 1,
+     "worker": {
+      "totalMs": 1624,
+      "bucketsMs": {
+       "setup": 1,
+       "urlGuard": 7,
+       "pacing": 1059,
+       "backoff": 0,
+       "response": 425,
+       "body": 7,
+       "browser": 0,
+       "adapterOther": 126,
+       "emit": 0
+      },
+      "requestsByKind": {
+       "robots": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "listing": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "detail": {
+        "count": 3,
+        "pacingMs": 1059,
+        "backoffMs": 0,
+        "responseMs": 425,
+        "bodyMs": 7
+       },
+       "token": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "probe": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "other": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       }
+      },
+      "retries": 0,
+      "redirects": 0
+     }
+    }
+   }
+  },
+  "samples": [
+   {
+    "externalId": "717cfde94c88f8727751e2db05be74cf26dd585d7604bd7be06cadd4154ce3f0",
+    "title": "Data Analyst - Business Analysis",
+    "company": "GRiT Solutions",
+    "location": "Lisboa Híbrido",
+    "postedAt": null,
+    "canonicalUrl": "https://www.itjobs.pt/oferta/520142/data-analyst-business-analysis",
+    "applyUrl": "https://www.itjobs.pt/oferta/520142/data-analyst-business-analysis",
+    "descriptionStatus": "complete",
+    "descriptionChars": 2306
+   },
+   {
+    "externalId": "378eb15883f6a0ff1ac553c0105d17a02b5bcada6e44812966e5fdc2d58ffe8a",
+    "title": "Information Security & Risk Consultant",
+    "company": "Neotalent Conclusion",
+    "location": "Lisboa Híbrido",
+    "postedAt": null,
+    "canonicalUrl": "https://www.itjobs.pt/oferta/518719/information-security-risk-consultant",
+    "applyUrl": "https://www.itjobs.pt/oferta/518719/information-security-risk-consultant",
+    "descriptionStatus": "complete",
+    "descriptionChars": 3286
+   },
+   {
+    "externalId": "8732814776cb2d2e0f34a085fbe2c66e0820a12184a8c757ce925a2348eed975",
+    "title": "Tecnico de Suporte a Cliente",
+    "company": "Olisipo",
+    "location": "Lisboa Presencial",
+    "postedAt": null,
+    "canonicalUrl": "https://www.itjobs.pt/oferta/518961/tecnico-de-suporte-a-cliente",
+    "applyUrl": "https://www.itjobs.pt/oferta/518961/tecnico-de-suporte-a-cliente",
+    "descriptionStatus": "complete",
+    "descriptionChars": 2373
+   }
+  ],
+  "warnings": [
+   {
+    "code": "robots_override",
+    "message": "Saved per-source robots override is active."
+   }
+  ]
+ },
+ "warm": {
+  "terminal": {
+   "protocolVersion": 1,
+   "event": "completed",
+   "runId": "00000000-0000-4000-8000-0000000001a3",
+   "payload": {
+    "complete": true,
+    "mode": "check",
+    "boardTotal": null,
+    "boardTotalExact": false,
+    "fresh": 0,
+    "discovered": 16,
+    "requests": 1,
+    "skipped": 16,
+    "filtered": 0,
+    "warnings": [],
+    "timingMs": 453,
+    "performance": {
+     "version": 1,
+     "worker": {
+      "totalMs": 453,
+      "bucketsMs": {
+       "setup": 1,
+       "urlGuard": 5,
+       "pacing": 0,
+       "backoff": 0,
+       "response": 321,
+       "body": 5,
+       "browser": 0,
+       "adapterOther": 121,
+       "emit": 0
+      },
+      "requestsByKind": {
+       "robots": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "listing": {
+        "count": 1,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 321,
+        "bodyMs": 5
+       },
+       "detail": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "token": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "probe": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "other": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       }
+      },
+      "retries": 0,
+      "redirects": 0
+     }
+    }
+   }
+  }
+ },
+ "errors": []
+}

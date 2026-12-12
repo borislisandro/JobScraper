@@ -1,0 +1,367 @@
+{
+ "schemaVersion": 1,
+ "name": "ITJobs.pt - AI Engineer",
+ "level": "full",
+ "ok": true,
+ "startedAt": "2026-12-12T20:26:07.584Z",
+ "finishedAt": "2026-12-12T20:26:18.309Z",
+ "source": {
+  "id": "00000000-0000-4000-8000-0000000001ab",
+  "name": "ITJobs.pt - AI Engineer",
+  "baseUrl": "https://www.itjobs.pt/emprego?q=ai%20engineer",
+  "adapterId": "static-css",
+  "kind": "active",
+  "robotsOverride": true,
+  "allowPrivateNetwork": false,
+  "configJson": {
+   "itemSelector": "ul.listing > li",
+   "titleSelector": "a.title",
+   "urlSelector": "a.title",
+   "companySelector": ".list-name a",
+   "locationSelector": ".list-details",
+   "nextSelector": "ul.pagination li.last a",
+   "maxPages": 50,
+   "expectedHost": "www.itjobs.pt",
+   "detailSelector": ".content-block"
+  }
+ },
+ "codeHashes": {
+  "worker.mjs": "cc8142d798c177663a5b3b8e70d90cf4633edb9970f0a6fb85566d5b481b5365",
+  "adapters.mjs": "616c605a54471f495ec68ef96201e14c5a1dbc8a99b047c7f06e33501c6cf99d",
+  "company-adapters.mjs": "e3a825478d014e16e024b3412fc493f97fef8612072577a825099d9ba3cb30bc",
+  "request-policy.mjs": "10f89849bf692c6b6c8c9cf67369d37888d4e8a9725f0cf3cd7fdf8e6f7ee697",
+  "browser-proxy.mjs": "ecd0ad4957f58e7bf42840c3a35c1725f4f9d8fa28b96a710d815521b6d8d13f"
+ },
+ "listing": {
+  "terminal": {
+   "protocolVersion": 1,
+   "event": "completed",
+   "runId": "00000000-0000-4000-8000-0000000001ab",
+   "payload": {
+    "command": "scrape_source",
+    "complete": true,
+    "discovered": 57,
+    "persisted": 57,
+    "skipped": 0,
+    "filtered": 0,
+    "requests": 4,
+    "boardTotal": 57,
+    "boardTotalExact": true,
+    "mode": "direct",
+    "warnings": [],
+    "timingMs": 8195,
+    "pages": 4,
+    "performance": {
+     "version": 1,
+     "worker": {
+      "totalMs": 8195,
+      "bucketsMs": {
+       "setup": 1,
+       "urlGuard": 7,
+       "pacing": 6828,
+       "backoff": 0,
+       "response": 1178,
+       "body": 10,
+       "browser": 0,
+       "adapterOther": 171,
+       "emit": 1
+      },
+      "requestsByKind": {
+       "robots": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "listing": {
+        "count": 4,
+        "pacingMs": 6828,
+        "backoffMs": 0,
+        "responseMs": 1178,
+        "bodyMs": 10
+       },
+       "detail": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "token": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "probe": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "other": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       }
+      },
+      "retries": 0,
+      "redirects": 0
+     }
+    }
+   }
+  },
+  "jobs": 57,
+  "uniqueIdentities": 57,
+  "uniqueHashes": 57,
+  "samples": [
+   {
+    "externalId": "5e915619b9054fc3c2575e917440c706661f12c44d7c023eef2608f2b2f913f8",
+    "title": "AI Engineer",
+    "company": "Neotalent Conclusion",
+    "location": "Remoto",
+    "postedAt": null,
+    "canonicalUrl": "https://www.itjobs.pt/oferta/519201/ai-engineer",
+    "applyUrl": "https://www.itjobs.pt/oferta/519201/ai-engineer",
+    "descriptionStatus": "pending",
+    "descriptionChars": 0
+   },
+   {
+    "externalId": "7fe17a886965af849ba86829f194992256f7318066a94119ae4242cd5bd29a0a",
+    "title": "Senior Site Reliability Engineer",
+    "company": "Capgemini Portugal",
+    "location": "Porto Híbrido",
+    "postedAt": null,
+    "canonicalUrl": "https://www.itjobs.pt/oferta/519777/senior-site-reliability-engineer",
+    "applyUrl": "https://www.itjobs.pt/oferta/519777/senior-site-reliability-engineer",
+    "descriptionStatus": "pending",
+    "descriptionChars": 0
+   },
+   {
+    "externalId": "88273cc19e6283c55b21346566fa6200772f87c99f61fe1931384b2ff56c3dac",
+    "title": "Mendix Developer",
+    "company": "Neotalent Conclusion",
+    "location": "Remoto",
+    "postedAt": null,
+    "canonicalUrl": "https://www.itjobs.pt/oferta/519129/mendix-developer",
+    "applyUrl": "https://www.itjobs.pt/oferta/519129/mendix-developer",
+    "descriptionStatus": "pending",
+    "descriptionChars": 0
+   }
+  ],
+  "warnings": [
+   {
+    "code": "robots_override",
+    "message": "Saved per-source robots override is active."
+   }
+  ]
+ },
+ "details": {
+  "terminal": {
+   "protocolVersion": 1,
+   "event": "completed",
+   "runId": "00000000-0000-4000-8000-0000000001ab",
+   "payload": {
+    "completed": 3,
+    "failed": 0,
+    "complete": true,
+    "mode": "enrichment",
+    "requests": 3,
+    "timingMs": 1899,
+    "performance": {
+     "version": 1,
+     "worker": {
+      "totalMs": 1898,
+      "bucketsMs": {
+       "setup": 1,
+       "urlGuard": 7,
+       "pacing": 1332,
+       "backoff": 0,
+       "response": 420,
+       "body": 9,
+       "browser": 0,
+       "adapterOther": 130,
+       "emit": 0
+      },
+      "requestsByKind": {
+       "robots": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "listing": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "detail": {
+        "count": 3,
+        "pacingMs": 1332,
+        "backoffMs": 0,
+        "responseMs": 420,
+        "bodyMs": 9
+       },
+       "token": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "probe": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "other": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       }
+      },
+      "retries": 0,
+      "redirects": 0
+     }
+    }
+   }
+  },
+  "samples": [
+   {
+    "externalId": "5e915619b9054fc3c2575e917440c706661f12c44d7c023eef2608f2b2f913f8",
+    "title": "AI Engineer",
+    "company": "Neotalent Conclusion",
+    "location": "Remoto",
+    "postedAt": null,
+    "canonicalUrl": "https://www.itjobs.pt/oferta/519201/ai-engineer",
+    "applyUrl": "https://www.itjobs.pt/oferta/519201/ai-engineer",
+    "descriptionStatus": "complete",
+    "descriptionChars": 2740
+   },
+   {
+    "externalId": "7fe17a886965af849ba86829f194992256f7318066a94119ae4242cd5bd29a0a",
+    "title": "Senior Site Reliability Engineer",
+    "company": "Capgemini Portugal",
+    "location": "Porto Híbrido",
+    "postedAt": null,
+    "canonicalUrl": "https://www.itjobs.pt/oferta/519777/senior-site-reliability-engineer",
+    "applyUrl": "https://www.itjobs.pt/oferta/519777/senior-site-reliability-engineer",
+    "descriptionStatus": "complete",
+    "descriptionChars": 4651
+   },
+   {
+    "externalId": "88273cc19e6283c55b21346566fa6200772f87c99f61fe1931384b2ff56c3dac",
+    "title": "Mendix Developer",
+    "company": "Neotalent Conclusion",
+    "location": "Remoto",
+    "postedAt": null,
+    "canonicalUrl": "https://www.itjobs.pt/oferta/519129/mendix-developer",
+    "applyUrl": "https://www.itjobs.pt/oferta/519129/mendix-developer",
+    "descriptionStatus": "complete",
+    "descriptionChars": 4124
+   }
+  ],
+  "warnings": [
+   {
+    "code": "robots_override",
+    "message": "Saved per-source robots override is active."
+   }
+  ]
+ },
+ "warm": {
+  "terminal": {
+   "protocolVersion": 1,
+   "event": "completed",
+   "runId": "00000000-0000-4000-8000-0000000001ab",
+   "payload": {
+    "complete": true,
+    "mode": "check",
+    "boardTotal": null,
+    "boardTotalExact": false,
+    "fresh": 0,
+    "discovered": 16,
+    "requests": 1,
+    "skipped": 16,
+    "filtered": 0,
+    "warnings": [],
+    "timingMs": 438,
+    "performance": {
+     "version": 1,
+     "worker": {
+      "totalMs": 438,
+      "bucketsMs": {
+       "setup": 1,
+       "urlGuard": 5,
+       "pacing": 0,
+       "backoff": 0,
+       "response": 307,
+       "body": 5,
+       "browser": 0,
+       "adapterOther": 120,
+       "emit": 0
+      },
+      "requestsByKind": {
+       "robots": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "listing": {
+        "count": 1,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 307,
+        "bodyMs": 5
+       },
+       "detail": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "token": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "probe": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "other": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       }
+      },
+      "retries": 0,
+      "redirects": 0
+     }
+    }
+   }
+  }
+ },
+ "errors": []
+}

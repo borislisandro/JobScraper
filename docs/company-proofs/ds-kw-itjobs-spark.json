@@ -1,0 +1,367 @@
+{
+ "schemaVersion": 1,
+ "name": "ITJobs.pt - Spark",
+ "level": "full",
+ "ok": true,
+ "startedAt": "2026-12-12T20:26:44.772Z",
+ "finishedAt": "2026-12-12T20:26:49.283Z",
+ "source": {
+  "id": "00000000-0000-4000-8000-0000000001af",
+  "name": "ITJobs.pt - Spark",
+  "baseUrl": "https://www.itjobs.pt/emprego?q=spark",
+  "adapterId": "static-css",
+  "kind": "active",
+  "robotsOverride": true,
+  "allowPrivateNetwork": false,
+  "configJson": {
+   "itemSelector": "ul.listing > li",
+   "titleSelector": "a.title",
+   "urlSelector": "a.title",
+   "companySelector": ".list-name a",
+   "locationSelector": ".list-details",
+   "nextSelector": "ul.pagination li.last a",
+   "maxPages": 50,
+   "expectedHost": "www.itjobs.pt",
+   "detailSelector": ".content-block"
+  }
+ },
+ "codeHashes": {
+  "worker.mjs": "cc8142d798c177663a5b3b8e70d90cf4633edb9970f0a6fb85566d5b481b5365",
+  "adapters.mjs": "616c605a54471f495ec68ef96201e14c5a1dbc8a99b047c7f06e33501c6cf99d",
+  "company-adapters.mjs": "e3a825478d014e16e024b3412fc493f97fef8612072577a825099d9ba3cb30bc",
+  "request-policy.mjs": "10f89849bf692c6b6c8c9cf67369d37888d4e8a9725f0cf3cd7fdf8e6f7ee697",
+  "browser-proxy.mjs": "ecd0ad4957f58e7bf42840c3a35c1725f4f9d8fa28b96a710d815521b6d8d13f"
+ },
+ "listing": {
+  "terminal": {
+   "protocolVersion": 1,
+   "event": "completed",
+   "runId": "00000000-0000-4000-8000-0000000001af",
+   "payload": {
+    "command": "scrape_source",
+    "complete": true,
+    "discovered": 27,
+    "persisted": 27,
+    "skipped": 0,
+    "filtered": 0,
+    "requests": 2,
+    "boardTotal": 27,
+    "boardTotalExact": true,
+    "mode": "direct",
+    "warnings": [],
+    "timingMs": 2159,
+    "pages": 2,
+    "performance": {
+     "version": 1,
+     "worker": {
+      "totalMs": 2160,
+      "bucketsMs": {
+       "setup": 1,
+       "urlGuard": 6,
+       "pacing": 1472,
+       "backoff": 0,
+       "response": 534,
+       "body": 6,
+       "browser": 0,
+       "adapterOther": 141,
+       "emit": 0
+      },
+      "requestsByKind": {
+       "robots": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "listing": {
+        "count": 2,
+        "pacingMs": 1472,
+        "backoffMs": 0,
+        "responseMs": 534,
+        "bodyMs": 6
+       },
+       "detail": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "token": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "probe": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "other": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       }
+      },
+      "retries": 0,
+      "redirects": 0
+     }
+    }
+   }
+  },
+  "jobs": 27,
+  "uniqueIdentities": 27,
+  "uniqueHashes": 27,
+  "samples": [
+   {
+    "externalId": "2c377eac90f5cd150cb5089b18705ed51619d250e1ec818bbf7785507dc750c1",
+    "title": "Mid-Level Hadoop Developer – Spark & Scala",
+    "company": "ITDS Portugal",
+    "location": "Lisboa Híbrido",
+    "postedAt": null,
+    "canonicalUrl": "https://www.itjobs.pt/oferta/518736/mid-level-big-data-hadoop-developer-arise-project",
+    "applyUrl": "https://www.itjobs.pt/oferta/518736/mid-level-big-data-hadoop-developer-arise-project",
+    "descriptionStatus": "pending",
+    "descriptionChars": 0
+   },
+   {
+    "externalId": "71d753a432f324e6ed0bfd7c219751b206bd501b259713f64ea7bffe7db60593",
+    "title": "Data Engineer",
+    "company": "Integer Consulting",
+    "location": "Porto Híbrido",
+    "postedAt": null,
+    "canonicalUrl": "https://www.itjobs.pt/oferta/519257/data-engineer",
+    "applyUrl": "https://www.itjobs.pt/oferta/519257/data-engineer",
+    "descriptionStatus": "pending",
+    "descriptionChars": 0
+   },
+   {
+    "externalId": "e6d45bc85d1d3258a29c4ba53330d2c04fff41d874b9a855d34941aeb54c46c1",
+    "title": "Data Engineer Lead",
+    "company": "Randstad Portugal",
+    "location": "Porto Presencial",
+    "postedAt": null,
+    "canonicalUrl": "https://www.itjobs.pt/oferta/519936/data-engineer-lead-x",
+    "applyUrl": "https://www.itjobs.pt/oferta/519936/data-engineer-lead-x",
+    "descriptionStatus": "pending",
+    "descriptionChars": 0
+   }
+  ],
+  "warnings": [
+   {
+    "code": "robots_override",
+    "message": "Saved per-source robots override is active."
+   }
+  ]
+ },
+ "details": {
+  "terminal": {
+   "protocolVersion": 1,
+   "event": "completed",
+   "runId": "00000000-0000-4000-8000-0000000001af",
+   "payload": {
+    "completed": 3,
+    "failed": 0,
+    "complete": true,
+    "mode": "enrichment",
+    "requests": 3,
+    "timingMs": 1708,
+    "performance": {
+     "version": 1,
+     "worker": {
+      "totalMs": 1708,
+      "bucketsMs": {
+       "setup": 1,
+       "urlGuard": 7,
+       "pacing": 1139,
+       "backoff": 0,
+       "response": 427,
+       "body": 7,
+       "browser": 0,
+       "adapterOther": 127,
+       "emit": 0
+      },
+      "requestsByKind": {
+       "robots": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "listing": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "detail": {
+        "count": 3,
+        "pacingMs": 1139,
+        "backoffMs": 0,
+        "responseMs": 427,
+        "bodyMs": 7
+       },
+       "token": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "probe": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "other": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       }
+      },
+      "retries": 0,
+      "redirects": 0
+     }
+    }
+   }
+  },
+  "samples": [
+   {
+    "externalId": "2c377eac90f5cd150cb5089b18705ed51619d250e1ec818bbf7785507dc750c1",
+    "title": "Mid-Level Hadoop Developer – Spark & Scala",
+    "company": "ITDS Portugal",
+    "location": "Lisboa Híbrido",
+    "postedAt": null,
+    "canonicalUrl": "https://www.itjobs.pt/oferta/518736/mid-level-big-data-hadoop-developer-arise-project",
+    "applyUrl": "https://www.itjobs.pt/oferta/518736/mid-level-big-data-hadoop-developer-arise-project",
+    "descriptionStatus": "complete",
+    "descriptionChars": 2191
+   },
+   {
+    "externalId": "71d753a432f324e6ed0bfd7c219751b206bd501b259713f64ea7bffe7db60593",
+    "title": "Data Engineer",
+    "company": "Integer Consulting",
+    "location": "Porto Híbrido",
+    "postedAt": null,
+    "canonicalUrl": "https://www.itjobs.pt/oferta/519257/data-engineer",
+    "applyUrl": "https://www.itjobs.pt/oferta/519257/data-engineer",
+    "descriptionStatus": "complete",
+    "descriptionChars": 1781
+   },
+   {
+    "externalId": "e6d45bc85d1d3258a29c4ba53330d2c04fff41d874b9a855d34941aeb54c46c1",
+    "title": "Data Engineer Lead",
+    "company": "Randstad Portugal",
+    "location": "Porto Presencial",
+    "postedAt": null,
+    "canonicalUrl": "https://www.itjobs.pt/oferta/519936/data-engineer-lead-x",
+    "applyUrl": "https://www.itjobs.pt/oferta/519936/data-engineer-lead-x",
+    "descriptionStatus": "complete",
+    "descriptionChars": 4897
+   }
+  ],
+  "warnings": [
+   {
+    "code": "robots_override",
+    "message": "Saved per-source robots override is active."
+   }
+  ]
+ },
+ "warm": {
+  "terminal": {
+   "protocolVersion": 1,
+   "event": "completed",
+   "runId": "00000000-0000-4000-8000-0000000001af",
+   "payload": {
+    "complete": true,
+    "mode": "check",
+    "boardTotal": null,
+    "boardTotalExact": false,
+    "fresh": 0,
+    "discovered": 16,
+    "requests": 1,
+    "skipped": 16,
+    "filtered": 0,
+    "warnings": [],
+    "timingMs": 447,
+    "performance": {
+     "version": 1,
+     "worker": {
+      "totalMs": 447,
+      "bucketsMs": {
+       "setup": 1,
+       "urlGuard": 5,
+       "pacing": 0,
+       "backoff": 0,
+       "response": 305,
+       "body": 5,
+       "browser": 0,
+       "adapterOther": 131,
+       "emit": 0
+      },
+      "requestsByKind": {
+       "robots": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "listing": {
+        "count": 1,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 305,
+        "bodyMs": 5
+       },
+       "detail": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "token": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "probe": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "other": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       }
+      },
+      "retries": 0,
+      "redirects": 0
+     }
+    }
+   }
+  }
+ },
+ "errors": []
+}

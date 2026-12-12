@@ -1,0 +1,251 @@
+{
+ "schemaVersion": 1,
+ "name": "Jobicy - Data science (remote, Europe)",
+ "level": "full",
+ "ok": true,
+ "startedAt": "2026-12-12T20:24:02.941Z",
+ "finishedAt": "2026-12-12T20:24:03.464Z",
+ "source": {
+  "id": "00000000-0000-4000-8000-0000000001b6",
+  "name": "Jobicy - Data science (remote, Europe)",
+  "baseUrl": "https://jobicy.com/api/v2/remote-jobs?count=100&geo=europe&industry=data-science",
+  "adapterId": "json",
+  "kind": "active",
+  "robotsOverride": true,
+  "allowPrivateNetwork": false,
+  "configJson": {
+   "itemsPath": "jobs",
+   "expectedHost": "jobicy.com",
+   "fieldMap": {
+    "title": "jobTitle",
+    "url": "url",
+    "externalId": "id",
+    "postedAt": "pubDate",
+    "company": "companyName",
+    "location": "jobGeo",
+    "description": "jobDescription"
+   }
+  }
+ },
+ "codeHashes": {
+  "worker.mjs": "cc8142d798c177663a5b3b8e70d90cf4633edb9970f0a6fb85566d5b481b5365",
+  "adapters.mjs": "616c605a54471f495ec68ef96201e14c5a1dbc8a99b047c7f06e33501c6cf99d",
+  "company-adapters.mjs": "e3a825478d014e16e024b3412fc493f97fef8612072577a825099d9ba3cb30bc",
+  "request-policy.mjs": "10f89849bf692c6b6c8c9cf67369d37888d4e8a9725f0cf3cd7fdf8e6f7ee697",
+  "browser-proxy.mjs": "ecd0ad4957f58e7bf42840c3a35c1725f4f9d8fa28b96a710d815521b6d8d13f"
+ },
+ "listing": {
+  "terminal": {
+   "protocolVersion": 1,
+   "event": "completed",
+   "runId": "00000000-0000-4000-8000-0000000001b6",
+   "payload": {
+    "command": "scrape_source",
+    "complete": true,
+    "discovered": 48,
+    "persisted": 48,
+    "skipped": 0,
+    "filtered": 0,
+    "requests": 1,
+    "boardTotal": 48,
+    "boardTotalExact": true,
+    "mode": "direct",
+    "warnings": [],
+    "timingMs": 248,
+    "pages": 1,
+    "performance": {
+     "version": 1,
+     "worker": {
+      "totalMs": 249,
+      "bucketsMs": {
+       "setup": 1,
+       "urlGuard": 25,
+       "pacing": 0,
+       "backoff": 0,
+       "response": 190,
+       "body": 19,
+       "browser": 0,
+       "adapterOther": 11,
+       "emit": 3
+      },
+      "requestsByKind": {
+       "robots": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "listing": {
+        "count": 1,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 190,
+        "bodyMs": 19
+       },
+       "detail": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "token": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "probe": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "other": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       }
+      },
+      "retries": 0,
+      "redirects": 0
+     }
+    }
+   }
+  },
+  "jobs": 48,
+  "uniqueIdentities": 48,
+  "uniqueHashes": 48,
+  "samples": [
+   {
+    "externalId": "168616",
+    "title": "Senior AWS Data Engineer - freelance",
+    "company": "Lingaro",
+    "location": "Poland",
+    "postedAt": "2026-12-12",
+    "canonicalUrl": "https://jobicy.com/jobs/168616-senior-aws-data-engineer-freelance",
+    "applyUrl": "https://jobicy.com/jobs/168616-senior-aws-data-engineer-freelance",
+    "descriptionStatus": "complete",
+    "descriptionChars": 2596
+   },
+   {
+    "externalId": "168200",
+    "title": "Data Architect",
+    "company": "Lingaro",
+    "location": "Poland",
+    "postedAt": "2026-12-09",
+    "canonicalUrl": "https://jobicy.com/jobs/168200-data-architect-3",
+    "applyUrl": "https://jobicy.com/jobs/168200-data-architect-3",
+    "descriptionStatus": "complete",
+    "descriptionChars": 7170
+   },
+   {
+    "externalId": "167693",
+    "title": "Data Scientist",
+    "company": "Melotech",
+    "location": "Germany, UK, USA",
+    "postedAt": "2026-12-06",
+    "canonicalUrl": "https://jobicy.com/jobs/167693-data-scientist-8",
+    "applyUrl": "https://jobicy.com/jobs/167693-data-scientist-8",
+    "descriptionStatus": "complete",
+    "descriptionChars": 5116
+   }
+  ],
+  "warnings": [
+   {
+    "code": "robots_override",
+    "message": "Saved per-source robots override is active."
+   }
+  ]
+ },
+ "details": null,
+ "warm": {
+  "terminal": {
+   "protocolVersion": 1,
+   "event": "completed",
+   "runId": "00000000-0000-4000-8000-0000000001b6",
+   "payload": {
+    "complete": true,
+    "mode": "check",
+    "boardTotal": 48,
+    "boardTotalExact": true,
+    "fresh": 0,
+    "discovered": 48,
+    "requests": 1,
+    "skipped": 48,
+    "filtered": 0,
+    "warnings": [],
+    "timingMs": 141,
+    "performance": {
+     "version": 1,
+     "worker": {
+      "totalMs": 141,
+      "bucketsMs": {
+       "setup": 1,
+       "urlGuard": 5,
+       "pacing": 0,
+       "backoff": 0,
+       "response": 107,
+       "body": 12,
+       "browser": 0,
+       "adapterOther": 16,
+       "emit": 0
+      },
+      "requestsByKind": {
+       "robots": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "listing": {
+        "count": 1,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 107,
+        "bodyMs": 12
+       },
+       "detail": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "token": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "probe": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "other": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       }
+      },
+      "retries": 0,
+      "redirects": 0
+     }
+    }
+   }
+  }
+ },
+ "errors": []
+}

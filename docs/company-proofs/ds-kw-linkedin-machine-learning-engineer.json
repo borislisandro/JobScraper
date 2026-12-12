@@ -1,0 +1,386 @@
+{
+ "schemaVersion": 1,
+ "name": "LinkedIn - Machine Learning Engineer (Portugal)",
+ "level": "full",
+ "ok": true,
+ "startedAt": "2026-12-12T20:45:12.800Z",
+ "finishedAt": "2026-12-12T20:49:55.522Z",
+ "source": {
+  "id": "00000000-0000-4000-8000-0000000001b8",
+  "name": "LinkedIn - Machine Learning Engineer (Portugal)",
+  "baseUrl": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=machine%20learning%20engineer&location=Portugal&geoId=100364837&f_TPR=r2592000&start=0",
+  "adapterId": "static-css",
+  "kind": "active",
+  "robotsOverride": true,
+  "allowPrivateNetwork": false,
+  "configJson": {
+   "itemSelector": "li",
+   "titleSelector": ".base-search-card__title",
+   "urlSelector": "a.base-card__full-link",
+   "companySelector": ".base-search-card__subtitle",
+   "locationSelector": ".job-search-card__location",
+   "pageParam": "start",
+   "pageStep": 10,
+   "stripUrlQuery": true,
+   "requestDelayMs": 3000,
+   "maxPages": 100,
+   "expectedHost": "www.linkedin.com",
+   "detailSelector": ".show-more-less-html__markup"
+  }
+ },
+ "codeHashes": {
+  "worker.mjs": "d56b2b6586af9a7309fa19f2950f246a1ec65164e26dd492c5e405e6c1161466",
+  "adapters.mjs": "616c605a54471f495ec68ef96201e14c5a1dbc8a99b047c7f06e33501c6cf99d",
+  "company-adapters.mjs": "e3a825478d014e16e024b3412fc493f97fef8612072577a825099d9ba3cb30bc",
+  "request-policy.mjs": "10f89849bf692c6b6c8c9cf67369d37888d4e8a9725f0cf3cd7fdf8e6f7ee697",
+  "browser-proxy.mjs": "ecd0ad4957f58e7bf42840c3a35c1725f4f9d8fa28b96a710d815521b6d8d13f"
+ },
+ "listing": {
+  "terminal": {
+   "protocolVersion": 1,
+   "event": "completed",
+   "runId": "00000000-0000-4000-8000-0000000001b8",
+   "payload": {
+    "command": "scrape_source",
+    "complete": true,
+    "discovered": 358,
+    "persisted": 358,
+    "skipped": 0,
+    "filtered": 0,
+    "requests": 41,
+    "boardTotal": 358,
+    "boardTotalExact": true,
+    "mode": "direct",
+    "warnings": [],
+    "timingMs": 210607,
+    "pages": 40,
+    "performance": {
+     "version": 1,
+     "worker": {
+      "totalMs": 210607,
+      "bucketsMs": {
+       "setup": 1,
+       "urlGuard": 36,
+       "pacing": 178186,
+       "backoff": 15001,
+       "response": 17072,
+       "body": 25,
+       "browser": 0,
+       "adapterOther": 281,
+       "emit": 4
+      },
+      "requestsByKind": {
+       "robots": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "listing": {
+        "count": 41,
+        "pacingMs": 178186,
+        "backoffMs": 15001,
+        "responseMs": 17072,
+        "bodyMs": 25
+       },
+       "detail": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "token": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "probe": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "other": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       }
+      },
+      "retries": 1,
+      "redirects": 0
+     }
+    }
+   }
+  },
+  "jobs": 358,
+  "uniqueIdentities": 358,
+  "uniqueHashes": 358,
+  "samples": [
+   {
+    "externalId": "d3f7fc77b4cdb95ccc41e918e515872f48fcd4a2ae6bbf09905924e025af7e7d",
+    "title": "AI/ML Engineer",
+    "company": "Air Apps",
+    "location": "Lisbon, Lisbon, Portugal",
+    "postedAt": "2026-12-08",
+    "canonicalUrl": "https://pt.linkedin.com/jobs/view/ai-ml-engineer-at-air-apps-4478280550",
+    "applyUrl": "https://pt.linkedin.com/jobs/view/ai-ml-engineer-at-air-apps-4478280550",
+    "descriptionStatus": "pending",
+    "descriptionChars": 0
+   },
+   {
+    "externalId": "544e68a11af04ea3526253c8be2ab1319ae5be0721b65c8c5836e39ace028b1f",
+    "title": "Distributed Cloud | Machine Learning Engineer",
+    "company": "Devoteam",
+    "location": "Porto, Porto, Portugal",
+    "postedAt": "2026-12-08",
+    "canonicalUrl": "https://pt.linkedin.com/jobs/view/distributed-cloud-machine-learning-engineer-at-devoteam-4389814214",
+    "applyUrl": "https://pt.linkedin.com/jobs/view/distributed-cloud-machine-learning-engineer-at-devoteam-4389814214",
+    "descriptionStatus": "pending",
+    "descriptionChars": 0
+   },
+   {
+    "externalId": "fa2e62a20fabbe0009730a81b2c67d1c79ae9d2d21fdeb4e762bd68ed6999240",
+    "title": "Founding Engineer",
+    "company": "3Y Health",
+    "location": "Portugal",
+    "postedAt": "2026-11-25",
+    "canonicalUrl": "https://pt.linkedin.com/jobs/view/founding-engineer-at-3y-health-4495213354",
+    "applyUrl": "https://pt.linkedin.com/jobs/view/founding-engineer-at-3y-health-4495213354",
+    "descriptionStatus": "pending",
+    "descriptionChars": 0
+   }
+  ],
+  "warnings": [
+   {
+    "code": "robots_override",
+    "message": "Saved per-source robots override is active."
+   },
+   {
+    "code": "rate_limited_backoff",
+    "message": "www.linkedin.com asked us to slow down; waiting before retrying, then reading one page every 5.0s."
+   }
+  ]
+ },
+ "details": {
+  "terminal": {
+   "protocolVersion": 1,
+   "event": "completed",
+   "runId": "00000000-0000-4000-8000-0000000001b8",
+   "payload": {
+    "completed": 3,
+    "failed": 0,
+    "complete": true,
+    "mode": "enrichment",
+    "requests": 5,
+    "timingMs": 56166,
+    "performance": {
+     "version": 1,
+     "worker": {
+      "totalMs": 56166,
+      "bucketsMs": {
+       "setup": 1,
+       "urlGuard": 11,
+       "pacing": 8555,
+       "backoff": 45003,
+       "response": 2362,
+       "body": 28,
+       "browser": 0,
+       "adapterOther": 206,
+       "emit": 0
+      },
+      "requestsByKind": {
+       "robots": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "listing": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "detail": {
+        "count": 5,
+        "pacingMs": 8555,
+        "backoffMs": 45003,
+        "responseMs": 2362,
+        "bodyMs": 28
+       },
+       "token": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "probe": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "other": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       }
+      },
+      "retries": 2,
+      "redirects": 0
+     }
+    }
+   }
+  },
+  "samples": [
+   {
+    "externalId": "d3f7fc77b4cdb95ccc41e918e515872f48fcd4a2ae6bbf09905924e025af7e7d",
+    "title": "AI/ML Engineer",
+    "company": "Air Apps",
+    "location": "Lisbon, Lisbon, Portugal",
+    "postedAt": "2026-12-08",
+    "canonicalUrl": "https://pt.linkedin.com/jobs/view/ai-ml-engineer-at-air-apps-4478280550",
+    "applyUrl": "https://pt.linkedin.com/jobs/view/ai-ml-engineer-at-air-apps-4478280550",
+    "descriptionStatus": "complete",
+    "descriptionChars": 3592
+   },
+   {
+    "externalId": "544e68a11af04ea3526253c8be2ab1319ae5be0721b65c8c5836e39ace028b1f",
+    "title": "Distributed Cloud | Machine Learning Engineer",
+    "company": "Devoteam",
+    "location": "Porto, Porto, Portugal",
+    "postedAt": "2026-12-08",
+    "canonicalUrl": "https://pt.linkedin.com/jobs/view/distributed-cloud-machine-learning-engineer-at-devoteam-4389814214",
+    "applyUrl": "https://pt.linkedin.com/jobs/view/distributed-cloud-machine-learning-engineer-at-devoteam-4389814214",
+    "descriptionStatus": "complete",
+    "descriptionChars": 2869
+   },
+   {
+    "externalId": "fa2e62a20fabbe0009730a81b2c67d1c79ae9d2d21fdeb4e762bd68ed6999240",
+    "title": "Founding Engineer",
+    "company": "3Y Health",
+    "location": "Portugal",
+    "postedAt": "2026-11-25",
+    "canonicalUrl": "https://pt.linkedin.com/jobs/view/founding-engineer-at-3y-health-4495213354",
+    "applyUrl": "https://pt.linkedin.com/jobs/view/founding-engineer-at-3y-health-4495213354",
+    "descriptionStatus": "complete",
+    "descriptionChars": 4528
+   }
+  ],
+  "warnings": [
+   {
+    "code": "robots_override",
+    "message": "Saved per-source robots override is active."
+   },
+   {
+    "code": "rate_limited_backoff",
+    "message": "pt.linkedin.com asked us to slow down; waiting before retrying, then reading one page every 5.0s."
+   },
+   {
+    "code": "rate_limited_backoff",
+    "message": "pt.linkedin.com asked us to slow down; waiting before retrying, then reading one page every 5.0s."
+   },
+   {
+    "code": "host_drift",
+    "message": "Responses now come from pt.linkedin.com, not the configured expectedHost www.linkedin.com."
+   }
+  ]
+ },
+ "warm": {
+  "terminal": {
+   "protocolVersion": 1,
+   "event": "completed",
+   "runId": "00000000-0000-4000-8000-0000000001b8",
+   "payload": {
+    "complete": true,
+    "mode": "check",
+    "boardTotal": null,
+    "boardTotalExact": false,
+    "fresh": 0,
+    "discovered": 10,
+    "requests": 2,
+    "skipped": 10,
+    "filtered": 0,
+    "warnings": [],
+    "timingMs": 15756,
+    "performance": {
+     "version": 1,
+     "worker": {
+      "totalMs": 15756,
+      "bucketsMs": {
+       "setup": 1,
+       "urlGuard": 6,
+       "pacing": 0,
+       "backoff": 15001,
+       "response": 634,
+       "body": 3,
+       "browser": 0,
+       "adapterOther": 111,
+       "emit": 0
+      },
+      "requestsByKind": {
+       "robots": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "listing": {
+        "count": 2,
+        "pacingMs": 0,
+        "backoffMs": 15001,
+        "responseMs": 634,
+        "bodyMs": 3
+       },
+       "detail": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "token": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "probe": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "other": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       }
+      },
+      "retries": 1,
+      "redirects": 0
+     }
+    }
+   }
+  }
+ },
+ "errors": []
+}

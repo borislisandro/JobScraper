@@ -1,0 +1,378 @@
+{
+ "schemaVersion": 1,
+ "name": "LinkedIn - DevOps (Portugal)",
+ "level": "full",
+ "ok": true,
+ "startedAt": "2026-12-12T21:35:23.622Z",
+ "finishedAt": "2026-12-12T21:39:11.700Z",
+ "source": {
+  "id": "00000000-0000-4000-8000-0000000001c1",
+  "name": "LinkedIn - DevOps (Portugal)",
+  "baseUrl": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=devops&location=Portugal&geoId=100364837&f_TPR=r2592000&start=0",
+  "adapterId": "static-css",
+  "kind": "active",
+  "robotsOverride": true,
+  "allowPrivateNetwork": false,
+  "configJson": {
+   "itemSelector": "li",
+   "titleSelector": ".base-search-card__title",
+   "urlSelector": "a.base-card__full-link",
+   "companySelector": ".base-search-card__subtitle",
+   "locationSelector": ".job-search-card__location",
+   "pageParam": "start",
+   "pageStep": 10,
+   "stripUrlQuery": true,
+   "requestDelayMs": 3000,
+   "maxPages": 100,
+   "expectedHost": "www.linkedin.com",
+   "detailSelector": ".show-more-less-html__markup"
+  }
+ },
+ "codeHashes": {
+  "worker.mjs": "d56b2b6586af9a7309fa19f2950f246a1ec65164e26dd492c5e405e6c1161466",
+  "adapters.mjs": "616c605a54471f495ec68ef96201e14c5a1dbc8a99b047c7f06e33501c6cf99d",
+  "company-adapters.mjs": "e3a825478d014e16e024b3412fc493f97fef8612072577a825099d9ba3cb30bc",
+  "request-policy.mjs": "10f89849bf692c6b6c8c9cf67369d37888d4e8a9725f0cf3cd7fdf8e6f7ee697",
+  "browser-proxy.mjs": "ecd0ad4957f58e7bf42840c3a35c1725f4f9d8fa28b96a710d815521b6d8d13f"
+ },
+ "listing": {
+  "terminal": {
+   "protocolVersion": 1,
+   "event": "completed",
+   "runId": "00000000-0000-4000-8000-0000000001c1",
+   "payload": {
+    "command": "scrape_source",
+    "complete": true,
+    "discovered": 373,
+    "persisted": 373,
+    "skipped": 0,
+    "filtered": 0,
+    "requests": 43,
+    "boardTotal": 373,
+    "boardTotalExact": true,
+    "mode": "direct",
+    "warnings": [],
+    "timingMs": 220700,
+    "pages": 42,
+    "performance": {
+     "version": 1,
+     "worker": {
+      "totalMs": 220701,
+      "bucketsMs": {
+       "setup": 1,
+       "urlGuard": 63,
+       "pacing": 187353,
+       "backoff": 15001,
+       "response": 17951,
+       "body": 28,
+       "browser": 0,
+       "adapterOther": 299,
+       "emit": 5
+      },
+      "requestsByKind": {
+       "robots": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "listing": {
+        "count": 43,
+        "pacingMs": 187353,
+        "backoffMs": 15001,
+        "responseMs": 17951,
+        "bodyMs": 28
+       },
+       "detail": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "token": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "probe": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "other": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       }
+      },
+      "retries": 1,
+      "redirects": 0
+     }
+    }
+   }
+  },
+  "jobs": 373,
+  "uniqueIdentities": 373,
+  "uniqueHashes": 373,
+  "samples": [
+   {
+    "externalId": "a965cf25257fabb7ffbea89a4f561ac7197d51eab5dc07c93bb4f6a7cf345644",
+    "title": "Nearshore Sector | Mid GCP Devops",
+    "company": "Devoteam",
+    "location": "Lisbon, Lisbon, Portugal",
+    "postedAt": "2026-11-28",
+    "canonicalUrl": "https://pt.linkedin.com/jobs/view/nearshore-sector-mid-gcp-devops-at-devoteam-4479132626",
+    "applyUrl": "https://pt.linkedin.com/jobs/view/nearshore-sector-mid-gcp-devops-at-devoteam-4479132626",
+    "descriptionStatus": "pending",
+    "descriptionChars": 0
+   },
+   {
+    "externalId": "bb0a9bdd5090878436d1ecc9fe7dfabb7720bd2f9b3c5a681b105b0b373b427a",
+    "title": "DevOps Engineer",
+    "company": "KCS iT",
+    "location": "Lisbon Metropolitan Area",
+    "postedAt": "2026-11-23",
+    "canonicalUrl": "https://pt.linkedin.com/jobs/view/devops-engineer-at-kcs-it-4493795025",
+    "applyUrl": "https://pt.linkedin.com/jobs/view/devops-engineer-at-kcs-it-4493795025",
+    "descriptionStatus": "pending",
+    "descriptionChars": 0
+   },
+   {
+    "externalId": "b3059170fd08db3d41907322788235dfd675128a5d33ac1dfff908fbcae90de9",
+    "title": "Python Developer | Azure & Kubernetes",
+    "company": "Bee Engineering ICT",
+    "location": "Portugal",
+    "postedAt": "2026-11-23",
+    "canonicalUrl": "https://pt.linkedin.com/jobs/view/python-developer-azure-kubernetes-at-bee-engineering-ict-4494019252",
+    "applyUrl": "https://pt.linkedin.com/jobs/view/python-developer-azure-kubernetes-at-bee-engineering-ict-4494019252",
+    "descriptionStatus": "pending",
+    "descriptionChars": 0
+   }
+  ],
+  "warnings": [
+   {
+    "code": "robots_override",
+    "message": "Saved per-source robots override is active."
+   },
+   {
+    "code": "rate_limited_backoff",
+    "message": "www.linkedin.com asked us to slow down; waiting before retrying, then reading one page every 5.0s."
+   }
+  ]
+ },
+ "details": {
+  "terminal": {
+   "protocolVersion": 1,
+   "event": "completed",
+   "runId": "00000000-0000-4000-8000-0000000001c1",
+   "payload": {
+    "completed": 3,
+    "failed": 0,
+    "complete": true,
+    "mode": "enrichment",
+    "requests": 3,
+    "timingMs": 6668,
+    "performance": {
+     "version": 1,
+     "worker": {
+      "totalMs": 6668,
+      "bucketsMs": {
+       "setup": 1,
+       "urlGuard": 15,
+       "pacing": 4481,
+       "backoff": 0,
+       "response": 1904,
+       "body": 28,
+       "browser": 0,
+       "adapterOther": 239,
+       "emit": 0
+      },
+      "requestsByKind": {
+       "robots": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "listing": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "detail": {
+        "count": 3,
+        "pacingMs": 4481,
+        "backoffMs": 0,
+        "responseMs": 1904,
+        "bodyMs": 28
+       },
+       "token": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "probe": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "other": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       }
+      },
+      "retries": 0,
+      "redirects": 0
+     }
+    }
+   }
+  },
+  "samples": [
+   {
+    "externalId": "a965cf25257fabb7ffbea89a4f561ac7197d51eab5dc07c93bb4f6a7cf345644",
+    "title": "Nearshore Sector | Mid GCP Devops",
+    "company": "Devoteam",
+    "location": "Lisbon, Lisbon, Portugal",
+    "postedAt": "2026-11-28",
+    "canonicalUrl": "https://pt.linkedin.com/jobs/view/nearshore-sector-mid-gcp-devops-at-devoteam-4479132626",
+    "applyUrl": "https://pt.linkedin.com/jobs/view/nearshore-sector-mid-gcp-devops-at-devoteam-4479132626",
+    "descriptionStatus": "complete",
+    "descriptionChars": 4437
+   },
+   {
+    "externalId": "bb0a9bdd5090878436d1ecc9fe7dfabb7720bd2f9b3c5a681b105b0b373b427a",
+    "title": "DevOps Engineer",
+    "company": "KCS iT",
+    "location": "Lisbon Metropolitan Area",
+    "postedAt": "2026-11-23",
+    "canonicalUrl": "https://pt.linkedin.com/jobs/view/devops-engineer-at-kcs-it-4493795025",
+    "applyUrl": "https://pt.linkedin.com/jobs/view/devops-engineer-at-kcs-it-4493795025",
+    "descriptionStatus": "complete",
+    "descriptionChars": 3368
+   },
+   {
+    "externalId": "b3059170fd08db3d41907322788235dfd675128a5d33ac1dfff908fbcae90de9",
+    "title": "Python Developer | Azure & Kubernetes",
+    "company": "Bee Engineering ICT",
+    "location": "Portugal",
+    "postedAt": "2026-11-23",
+    "canonicalUrl": "https://pt.linkedin.com/jobs/view/python-developer-azure-kubernetes-at-bee-engineering-ict-4494019252",
+    "applyUrl": "https://pt.linkedin.com/jobs/view/python-developer-azure-kubernetes-at-bee-engineering-ict-4494019252",
+    "descriptionStatus": "complete",
+    "descriptionChars": 2051
+   }
+  ],
+  "warnings": [
+   {
+    "code": "robots_override",
+    "message": "Saved per-source robots override is active."
+   },
+   {
+    "code": "host_drift",
+    "message": "Responses now come from pt.linkedin.com, not the configured expectedHost www.linkedin.com."
+   }
+  ]
+ },
+ "warm": {
+  "terminal": {
+   "protocolVersion": 1,
+   "event": "completed",
+   "runId": "00000000-0000-4000-8000-0000000001c1",
+   "payload": {
+    "complete": true,
+    "mode": "check",
+    "boardTotal": null,
+    "boardTotalExact": false,
+    "fresh": 0,
+    "discovered": 10,
+    "requests": 1,
+    "skipped": 10,
+    "filtered": 0,
+    "warnings": [],
+    "timingMs": 491,
+    "performance": {
+     "version": 1,
+     "worker": {
+      "totalMs": 492,
+      "bucketsMs": {
+       "setup": 1,
+       "urlGuard": 6,
+       "pacing": 0,
+       "backoff": 0,
+       "response": 370,
+       "body": 4,
+       "browser": 0,
+       "adapterOther": 112,
+       "emit": 0
+      },
+      "requestsByKind": {
+       "robots": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "listing": {
+        "count": 1,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 370,
+        "bodyMs": 4
+       },
+       "detail": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "token": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "probe": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "other": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       }
+      },
+      "retries": 0,
+      "redirects": 0
+     }
+    }
+   }
+  }
+ },
+ "errors": []
+}

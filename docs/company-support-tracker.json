@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-06",
+  "updatedAt": "2026-12-12",
   "objective": "Work the 14 focus employers first: they are the ones hiring digital design and verification engineers (HDL, RTL, ASIC) and are not in the catalog yet. Everything after them is the wider ASIC/embedded/hardware backlog, in priority order, with a complete live worker proof before each catalog admission. Rows outside that discipline stay recorded as out of scope rather than deleted.",
   "companies": [
     {
@@ -6031,6 +6031,671 @@
       "notes": "Portugal data/AI employer; 6 rows on the board at proof time.",
       "nextAction": "Complete; revalidate if this employer changes its board.",
       "batch": "ds-portugal",
+      "inScope": true
+    },
+    {
+      "sequence": 353,
+      "id": "ds-kw-itjobs-python",
+      "name": "ITJobs.pt - Python",
+      "category": "Data and AI keyword searches",
+      "priority": "P1",
+      "status": "supported",
+      "officialCareersUrl": "https://www.itjobs.pt/emprego?q=python",
+      "adapterId": "static-css",
+      "catalogId": "00000000-0000-4000-8000-0000000001a0",
+      "lastAttemptAt": "2026-12-12T20:24:25.244Z",
+      "evidence": [
+        "company-proofs/ds-kw-itjobs-python.json"
+      ],
+      "notes": "Keyword search for the data-science profile; 133 rows at proof time.",
+      "nextAction": "Complete; revalidate if this employer changes its board.",
+      "batch": "ds-keywords",
+      "inScope": true
+    },
+    {
+      "sequence": 354,
+      "id": "ds-kw-itjobs-java",
+      "name": "ITJobs.pt - Java",
+      "category": "Data and AI keyword searches",
+      "priority": "P1",
+      "status": "supported",
+      "officialCareersUrl": "https://www.itjobs.pt/emprego?q=java",
+      "adapterId": "static-css",
+      "catalogId": "00000000-0000-4000-8000-0000000001a1",
+      "lastAttemptAt": "2026-12-12T20:24:37.479Z",
+      "evidence": [
+        "company-proofs/ds-kw-itjobs-java.json"
+      ],
+      "notes": "Keyword search for the data-science profile; 74 rows at proof time.",
+      "nextAction": "Complete; revalidate if this employer changes its board.",
+      "batch": "ds-keywords",
+      "inScope": true
+    },
+    {
+      "sequence": 355,
+      "id": "ds-kw-itjobs-sql",
+      "name": "ITJobs.pt - SQL",
+      "category": "Data and AI keyword searches",
+      "priority": "P1",
+      "status": "supported",
+      "officialCareersUrl": "https://www.itjobs.pt/emprego?q=sql",
+      "adapterId": "static-css",
+      "catalogId": "00000000-0000-4000-8000-0000000001a2",
+      "lastAttemptAt": "2026-12-12T20:25:04.152Z",
+      "evidence": [
+        "company-proofs/ds-kw-itjobs-sql.json"
+      ],
+      "notes": "Keyword search for the data-science profile; 184 rows at proof time.",
+      "nextAction": "Complete; revalidate if this employer changes its board.",
+      "batch": "ds-keywords",
+      "inScope": true
+    },
+    {
+      "sequence": 356,
+      "id": "ds-kw-itjobs-excel",
+      "name": "ITJobs.pt - Excel",
+      "category": "Data and AI keyword searches",
+      "priority": "P1",
+      "status": "supported",
+      "officialCareersUrl": "https://www.itjobs.pt/emprego?q=excel",
+      "adapterId": "static-css",
+      "catalogId": "00000000-0000-4000-8000-0000000001a3",
+      "lastAttemptAt": "2026-12-12T20:25:08.953Z",
+      "evidence": [
+        "company-proofs/ds-kw-itjobs-excel.json"
+      ],
+      "notes": "Keyword search for the data-science profile; 17 rows at proof time.",
+      "nextAction": "Complete; revalidate if this employer changes its board.",
+      "batch": "ds-keywords",
+      "inScope": true
+    },
+    {
+      "sequence": 357,
+      "id": "ds-kw-itjobs-devops",
+      "name": "ITJobs.pt - DevOps",
+      "category": "Data and AI keyword searches",
+      "priority": "P1",
+      "status": "supported",
+      "officialCareersUrl": "https://www.itjobs.pt/emprego?q=devops",
+      "adapterId": "static-css",
+      "catalogId": "00000000-0000-4000-8000-0000000001a4",
+      "lastAttemptAt": "2026-12-12T20:25:25.705Z",
+      "evidence": [
+        "company-proofs/ds-kw-itjobs-devops.json"
+      ],
+      "notes": "Keyword search for the data-science profile; 127 rows at proof time.",
+      "nextAction": "Complete; revalidate if this employer changes its board.",
+      "batch": "ds-keywords",
+      "inScope": true
+    },
+    {
+      "sequence": 358,
+      "id": "ds-kw-itjobs-mlops",
+      "name": "ITJobs.pt - MLOps",
+      "category": "Data and AI keyword searches",
+      "priority": "P1",
+      "status": "supported",
+      "officialCareersUrl": "https://www.itjobs.pt/emprego?q=mlops",
+      "adapterId": "static-css",
+      "catalogId": "00000000-0000-4000-8000-0000000001a5",
+      "lastAttemptAt": "2026-12-12T20:25:28.477Z",
+      "evidence": [
+        "company-proofs/ds-kw-itjobs-mlops.json"
+      ],
+      "notes": "Keyword search for the data-science profile; 10 rows at proof time.",
+      "nextAction": "Complete; revalidate if this employer changes its board.",
+      "batch": "ds-keywords",
+      "inScope": true
+    },
+    {
+      "sequence": 359,
+      "id": "ds-kw-itjobs-machine-learning",
+      "name": "ITJobs.pt - Machine Learning",
+      "category": "Data and AI keyword searches",
+      "priority": "P1",
+      "status": "supported",
+      "officialCareersUrl": "https://www.itjobs.pt/emprego?q=machine%20learning",
+      "adapterId": "static-css",
+      "catalogId": "00000000-0000-4000-8000-0000000001a6",
+      "lastAttemptAt": "2026-12-12T20:25:33.095Z",
+      "evidence": [
+        "company-proofs/ds-kw-itjobs-machine-learning.json"
+      ],
+      "notes": "Keyword search for the data-science profile; 28 rows at proof time.",
+      "nextAction": "Complete; revalidate if this employer changes its board.",
+      "batch": "ds-keywords",
+      "inScope": true
+    },
+    {
+      "sequence": 360,
+      "id": "ds-kw-itjobs-data-science",
+      "name": "ITJobs.pt - Data Science",
+      "category": "Data and AI keyword searches",
+      "priority": "P1",
+      "status": "supported",
+      "officialCareersUrl": "https://www.itjobs.pt/emprego?q=data%20science",
+      "adapterId": "static-css",
+      "catalogId": "00000000-0000-4000-8000-0000000001a7",
+      "lastAttemptAt": "2026-12-12T20:25:41.509Z",
+      "evidence": [
+        "company-proofs/ds-kw-itjobs-data-science.json"
+      ],
+      "notes": "Keyword search for the data-science profile; 50 rows at proof time.",
+      "nextAction": "Complete; revalidate if this employer changes its board.",
+      "batch": "ds-keywords",
+      "inScope": true
+    },
+    {
+      "sequence": 361,
+      "id": "ds-kw-itjobs-data-scientist",
+      "name": "ITJobs.pt - Data Scientist",
+      "category": "Data and AI keyword searches",
+      "priority": "P1",
+      "status": "supported",
+      "officialCareersUrl": "https://www.itjobs.pt/emprego?q=data%20scientist",
+      "adapterId": "static-css",
+      "catalogId": "00000000-0000-4000-8000-0000000001a8",
+      "lastAttemptAt": "2026-12-12T20:25:43.839Z",
+      "evidence": [
+        "company-proofs/ds-kw-itjobs-data-scientist.json"
+      ],
+      "notes": "Keyword search for the data-science profile; 6 rows at proof time.",
+      "nextAction": "Complete; revalidate if this employer changes its board.",
+      "batch": "ds-keywords",
+      "inScope": true
+    },
+    {
+      "sequence": 362,
+      "id": "ds-kw-itjobs-data-engineer",
+      "name": "ITJobs.pt - Data Engineer",
+      "category": "Data and AI keyword searches",
+      "priority": "P1",
+      "status": "supported",
+      "officialCareersUrl": "https://www.itjobs.pt/emprego?q=data%20engineer",
+      "adapterId": "static-css",
+      "catalogId": "00000000-0000-4000-8000-0000000001a9",
+      "lastAttemptAt": "2026-12-12T20:26:02.098Z",
+      "evidence": [
+        "company-proofs/ds-kw-itjobs-data-engineer.json"
+      ],
+      "notes": "Keyword search for the data-science profile; 120 rows at proof time.",
+      "nextAction": "Complete; revalidate if this employer changes its board.",
+      "batch": "ds-keywords",
+      "inScope": true
+    },
+    {
+      "sequence": 363,
+      "id": "ds-kw-itjobs-data-analyst",
+      "name": "ITJobs.pt - Data Analyst",
+      "category": "Data and AI keyword searches",
+      "priority": "P1",
+      "status": "supported",
+      "officialCareersUrl": "https://www.itjobs.pt/emprego?q=data%20analyst",
+      "adapterId": "static-css",
+      "catalogId": "00000000-0000-4000-8000-0000000001aa",
+      "lastAttemptAt": "2026-12-12T20:26:07.583Z",
+      "evidence": [
+        "company-proofs/ds-kw-itjobs-data-analyst.json"
+      ],
+      "notes": "Keyword search for the data-science profile; 20 rows at proof time.",
+      "nextAction": "Complete; revalidate if this employer changes its board.",
+      "batch": "ds-keywords",
+      "inScope": true
+    },
+    {
+      "sequence": 364,
+      "id": "ds-kw-itjobs-ai-engineer",
+      "name": "ITJobs.pt - AI Engineer",
+      "category": "Data and AI keyword searches",
+      "priority": "P1",
+      "status": "supported",
+      "officialCareersUrl": "https://www.itjobs.pt/emprego?q=ai%20engineer",
+      "adapterId": "static-css",
+      "catalogId": "00000000-0000-4000-8000-0000000001ab",
+      "lastAttemptAt": "2026-12-12T20:26:18.309Z",
+      "evidence": [
+        "company-proofs/ds-kw-itjobs-ai-engineer.json"
+      ],
+      "notes": "Keyword search for the data-science profile; 57 rows at proof time.",
+      "nextAction": "Complete; revalidate if this employer changes its board.",
+      "batch": "ds-keywords",
+      "inScope": true
+    },
+    {
+      "sequence": 365,
+      "id": "ds-kw-itjobs-business-intelligence",
+      "name": "ITJobs.pt - Business Intelligence",
+      "category": "Data and AI keyword searches",
+      "priority": "P1",
+      "status": "supported",
+      "officialCareersUrl": "https://www.itjobs.pt/emprego?q=business%20intelligence",
+      "adapterId": "static-css",
+      "catalogId": "00000000-0000-4000-8000-0000000001ac",
+      "lastAttemptAt": "2026-12-12T20:26:28.118Z",
+      "evidence": [
+        "company-proofs/ds-kw-itjobs-business-intelligence.json"
+      ],
+      "notes": "Keyword search for the data-science profile; 51 rows at proof time.",
+      "nextAction": "Complete; revalidate if this employer changes its board.",
+      "batch": "ds-keywords",
+      "inScope": true
+    },
+    {
+      "sequence": 366,
+      "id": "ds-kw-itjobs-power-bi",
+      "name": "ITJobs.pt - Power BI",
+      "category": "Data and AI keyword searches",
+      "priority": "P1",
+      "status": "supported",
+      "officialCareersUrl": "https://www.itjobs.pt/emprego?q=power%20bi",
+      "adapterId": "static-css",
+      "catalogId": "00000000-0000-4000-8000-0000000001ad",
+      "lastAttemptAt": "2026-12-12T20:26:34.858Z",
+      "evidence": [
+        "company-proofs/ds-kw-itjobs-power-bi.json"
+      ],
+      "notes": "Keyword search for the data-science profile; 33 rows at proof time.",
+      "nextAction": "Complete; revalidate if this employer changes its board.",
+      "batch": "ds-keywords",
+      "inScope": true
+    },
+    {
+      "sequence": 367,
+      "id": "ds-kw-itjobs-big-data",
+      "name": "ITJobs.pt - Big Data",
+      "category": "Data and AI keyword searches",
+      "priority": "P1",
+      "status": "supported",
+      "officialCareersUrl": "https://www.itjobs.pt/emprego?q=big%20data",
+      "adapterId": "static-css",
+      "catalogId": "00000000-0000-4000-8000-0000000001ae",
+      "lastAttemptAt": "2026-12-12T20:26:44.771Z",
+      "evidence": [
+        "company-proofs/ds-kw-itjobs-big-data.json"
+      ],
+      "notes": "Keyword search for the data-science profile; 50 rows at proof time.",
+      "nextAction": "Complete; revalidate if this employer changes its board.",
+      "batch": "ds-keywords",
+      "inScope": true
+    },
+    {
+      "sequence": 368,
+      "id": "ds-kw-itjobs-spark",
+      "name": "ITJobs.pt - Spark",
+      "category": "Data and AI keyword searches",
+      "priority": "P1",
+      "status": "supported",
+      "officialCareersUrl": "https://www.itjobs.pt/emprego?q=spark",
+      "adapterId": "static-css",
+      "catalogId": "00000000-0000-4000-8000-0000000001af",
+      "lastAttemptAt": "2026-12-12T20:26:49.283Z",
+      "evidence": [
+        "company-proofs/ds-kw-itjobs-spark.json"
+      ],
+      "notes": "Keyword search for the data-science profile; 27 rows at proof time.",
+      "nextAction": "Complete; revalidate if this employer changes its board.",
+      "batch": "ds-keywords",
+      "inScope": true
+    },
+    {
+      "sequence": 369,
+      "id": "ds-kw-itjobs-databricks",
+      "name": "ITJobs.pt - Databricks",
+      "category": "Data and AI keyword searches",
+      "priority": "P1",
+      "status": "supported",
+      "officialCareersUrl": "https://www.itjobs.pt/emprego?q=databricks",
+      "adapterId": "static-css",
+      "catalogId": "00000000-0000-4000-8000-0000000001b0",
+      "lastAttemptAt": "2026-12-12T20:26:53.892Z",
+      "evidence": [
+        "company-proofs/ds-kw-itjobs-databricks.json"
+      ],
+      "notes": "Keyword search for the data-science profile; 26 rows at proof time.",
+      "nextAction": "Complete; revalidate if this employer changes its board.",
+      "batch": "ds-keywords",
+      "inScope": true
+    },
+    {
+      "sequence": 370,
+      "id": "ds-kw-landingjobs-python",
+      "name": "Landing.jobs - Python",
+      "category": "Data and AI keyword searches",
+      "priority": "P1",
+      "status": "supported",
+      "officialCareersUrl": "https://landing.jobs/jobs/in/portugal/for/python",
+      "adapterId": "static-css",
+      "catalogId": "00000000-0000-4000-8000-0000000001b1",
+      "lastAttemptAt": "2026-12-12T20:24:05.851Z",
+      "evidence": [
+        "company-proofs/ds-kw-landingjobs-python.json"
+      ],
+      "notes": "Keyword search for the data-science profile; 12 rows at proof time.",
+      "nextAction": "Complete; revalidate if this employer changes its board.",
+      "batch": "ds-keywords",
+      "inScope": true
+    },
+    {
+      "sequence": 371,
+      "id": "ds-kw-landingjobs-java",
+      "name": "Landing.jobs - Java",
+      "category": "Data and AI keyword searches",
+      "priority": "P1",
+      "status": "supported",
+      "officialCareersUrl": "https://landing.jobs/jobs/in/portugal/for/java",
+      "adapterId": "static-css",
+      "catalogId": "00000000-0000-4000-8000-0000000001b2",
+      "lastAttemptAt": "2026-12-12T20:24:08.656Z",
+      "evidence": [
+        "company-proofs/ds-kw-landingjobs-java.json"
+      ],
+      "notes": "Keyword search for the data-science profile; 11 rows at proof time.",
+      "nextAction": "Complete; revalidate if this employer changes its board.",
+      "batch": "ds-keywords",
+      "inScope": true
+    },
+    {
+      "sequence": 372,
+      "id": "ds-kw-landingjobs-sql",
+      "name": "Landing.jobs - SQL",
+      "category": "Data and AI keyword searches",
+      "priority": "P1",
+      "status": "supported",
+      "officialCareersUrl": "https://landing.jobs/jobs/in/portugal/for/sql",
+      "adapterId": "static-css",
+      "catalogId": "00000000-0000-4000-8000-0000000001b3",
+      "lastAttemptAt": "2026-12-12T20:24:11.325Z",
+      "evidence": [
+        "company-proofs/ds-kw-landingjobs-sql.json"
+      ],
+      "notes": "Keyword search for the data-science profile; 11 rows at proof time.",
+      "nextAction": "Complete; revalidate if this employer changes its board.",
+      "batch": "ds-keywords",
+      "inScope": true
+    },
+    {
+      "sequence": 373,
+      "id": "ds-kw-landingjobs-devops",
+      "name": "Landing.jobs - DevOps",
+      "category": "Data and AI keyword searches",
+      "priority": "P1",
+      "status": "supported",
+      "officialCareersUrl": "https://landing.jobs/jobs/in/portugal/for/devops",
+      "adapterId": "static-css",
+      "catalogId": "00000000-0000-4000-8000-0000000001b4",
+      "lastAttemptAt": "2026-12-12T20:24:14.031Z",
+      "evidence": [
+        "company-proofs/ds-kw-landingjobs-devops.json"
+      ],
+      "notes": "Keyword search for the data-science profile; 12 rows at proof time.",
+      "nextAction": "Complete; revalidate if this employer changes its board.",
+      "batch": "ds-keywords",
+      "inScope": true
+    },
+    {
+      "sequence": 374,
+      "id": "ds-kw-landingjobs-mlops",
+      "name": "Landing.jobs - MLOps",
+      "category": "Data and AI keyword searches",
+      "priority": "P1",
+      "status": "supported",
+      "officialCareersUrl": "https://landing.jobs/jobs/in/portugal/for/mlops",
+      "adapterId": "static-css",
+      "catalogId": "00000000-0000-4000-8000-0000000001b5",
+      "lastAttemptAt": "2026-12-12T20:24:16.781Z",
+      "evidence": [
+        "company-proofs/ds-kw-landingjobs-mlops.json"
+      ],
+      "notes": "Keyword search for the data-science profile; 6 rows at proof time.",
+      "nextAction": "Complete; revalidate if this employer changes its board.",
+      "batch": "ds-keywords",
+      "inScope": true
+    },
+    {
+      "sequence": 375,
+      "id": "ds-kw-jobicy-data-science-europe",
+      "name": "Jobicy - Data science (remote, Europe)",
+      "category": "Data and AI keyword searches",
+      "priority": "P1",
+      "status": "supported",
+      "officialCareersUrl": "https://jobicy.com/api/v2/remote-jobs?count=100&geo=europe&industry=data-science",
+      "adapterId": "json",
+      "catalogId": "00000000-0000-4000-8000-0000000001b6",
+      "lastAttemptAt": "2026-12-12T20:24:03.464Z",
+      "evidence": [
+        "company-proofs/ds-kw-jobicy-data-science-europe.json"
+      ],
+      "notes": "Keyword search for the data-science profile; 48 rows at proof time.",
+      "nextAction": "Complete; revalidate if this employer changes its board.",
+      "batch": "ds-keywords",
+      "inScope": true
+    },
+    {
+      "sequence": 376,
+      "id": "ds-kw-linkedin-data-scientist",
+      "name": "LinkedIn - Data Scientist (Portugal)",
+      "category": "Data and AI keyword searches",
+      "priority": "P1",
+      "status": "supported",
+      "officialCareersUrl": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=data%20scientist&location=Portugal&geoId=100364837&f_TPR=r2592000&start=0",
+      "adapterId": "static-css",
+      "catalogId": "00000000-0000-4000-8000-0000000001b7",
+      "lastAttemptAt": "2026-12-12T20:45:12.798Z",
+      "evidence": [
+        "company-proofs/ds-kw-linkedin-data-scientist.json"
+      ],
+      "notes": "Keyword search for the data-science profile; 847 rows at proof time.",
+      "nextAction": "Complete; revalidate if this employer changes its board.",
+      "batch": "ds-keywords",
+      "inScope": true
+    },
+    {
+      "sequence": 377,
+      "id": "ds-kw-linkedin-machine-learning-engineer",
+      "name": "LinkedIn - Machine Learning Engineer (Portugal)",
+      "category": "Data and AI keyword searches",
+      "priority": "P1",
+      "status": "supported",
+      "officialCareersUrl": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=machine%20learning%20engineer&location=Portugal&geoId=100364837&f_TPR=r2592000&start=0",
+      "adapterId": "static-css",
+      "catalogId": "00000000-0000-4000-8000-0000000001b8",
+      "lastAttemptAt": "2026-12-12T20:49:55.522Z",
+      "evidence": [
+        "company-proofs/ds-kw-linkedin-machine-learning-engineer.json"
+      ],
+      "notes": "Keyword search for the data-science profile; 358 rows at proof time.",
+      "nextAction": "Complete; revalidate if this employer changes its board.",
+      "batch": "ds-keywords",
+      "inScope": true
+    },
+    {
+      "sequence": 378,
+      "id": "ds-kw-linkedin-ai-engineer",
+      "name": "LinkedIn - AI Engineer (Portugal)",
+      "category": "Data and AI keyword searches",
+      "priority": "P1",
+      "status": "supported",
+      "officialCareersUrl": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=AI%20engineer&location=Portugal&geoId=100364837&f_TPR=r2592000&start=0",
+      "adapterId": "static-css",
+      "catalogId": "00000000-0000-4000-8000-0000000001b9",
+      "lastAttemptAt": "2026-12-12T20:54:13.476Z",
+      "evidence": [
+        "company-proofs/ds-kw-linkedin-ai-engineer.json"
+      ],
+      "notes": "Keyword search for the data-science profile; 277 rows at proof time.",
+      "nextAction": "Complete; revalidate if this employer changes its board.",
+      "batch": "ds-keywords",
+      "inScope": true
+    },
+    {
+      "sequence": 379,
+      "id": "ds-kw-linkedin-mlops",
+      "name": "LinkedIn - MLOps (Portugal)",
+      "category": "Data and AI keyword searches",
+      "priority": "P1",
+      "status": "supported",
+      "officialCareersUrl": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=MLOps&location=Portugal&geoId=100364837&f_TPR=r2592000&start=0",
+      "adapterId": "static-css",
+      "catalogId": "00000000-0000-4000-8000-0000000001ba",
+      "lastAttemptAt": "2026-12-12T20:58:49.812Z",
+      "evidence": [
+        "company-proofs/ds-kw-linkedin-mlops.json"
+      ],
+      "notes": "Keyword search for the data-science profile; 433 rows at proof time.",
+      "nextAction": "Complete; revalidate if this employer changes its board.",
+      "batch": "ds-keywords",
+      "inScope": true
+    },
+    {
+      "sequence": 380,
+      "id": "ds-kw-linkedin-data-engineer",
+      "name": "LinkedIn - Data Engineer (Portugal)",
+      "category": "Data and AI keyword searches",
+      "priority": "P1",
+      "status": "supported",
+      "officialCareersUrl": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=data%20engineer&location=Portugal&geoId=100364837&f_TPR=r2592000&start=0",
+      "adapterId": "static-css",
+      "catalogId": "00000000-0000-4000-8000-0000000001bb",
+      "lastAttemptAt": "2026-12-12T21:06:15.744Z",
+      "evidence": [
+        "company-proofs/ds-kw-linkedin-data-engineer.json"
+      ],
+      "notes": "Keyword search for the data-science profile; 610 rows at proof time.",
+      "nextAction": "Complete; revalidate if this employer changes its board.",
+      "batch": "ds-keywords",
+      "inScope": true
+    },
+    {
+      "sequence": 381,
+      "id": "ds-kw-linkedin-data-analyst",
+      "name": "LinkedIn - Data Analyst (Portugal)",
+      "category": "Data and AI keyword searches",
+      "priority": "P1",
+      "status": "supported",
+      "officialCareersUrl": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=data%20analyst&location=Portugal&geoId=100364837&f_TPR=r2592000&start=0",
+      "adapterId": "static-css",
+      "catalogId": "00000000-0000-4000-8000-0000000001bc",
+      "lastAttemptAt": "2026-12-12T21:10:48.732Z",
+      "evidence": [
+        "company-proofs/ds-kw-linkedin-data-analyst.json"
+      ],
+      "notes": "Keyword search for the data-science profile; 409 rows at proof time.",
+      "nextAction": "Complete; revalidate if this employer changes its board.",
+      "batch": "ds-keywords",
+      "inScope": true
+    },
+    {
+      "sequence": 382,
+      "id": "ds-kw-linkedin-python",
+      "name": "LinkedIn - Python (Portugal)",
+      "category": "Data and AI keyword searches",
+      "priority": "P1",
+      "status": "supported",
+      "officialCareersUrl": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=python&location=Portugal&geoId=100364837&f_TPR=r2592000&start=0",
+      "adapterId": "static-css",
+      "catalogId": "00000000-0000-4000-8000-0000000001bd",
+      "lastAttemptAt": "2026-12-12T21:14:06.744Z",
+      "evidence": [
+        "company-proofs/ds-kw-linkedin-python.json"
+      ],
+      "notes": "Keyword search for the data-science profile; 303 rows at proof time.",
+      "nextAction": "Complete; revalidate if this employer changes its board.",
+      "batch": "ds-keywords",
+      "inScope": true
+    },
+    {
+      "sequence": 383,
+      "id": "ds-kw-linkedin-java",
+      "name": "LinkedIn - Java (Portugal)",
+      "category": "Data and AI keyword searches",
+      "priority": "P1",
+      "status": "supported",
+      "officialCareersUrl": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=java&location=Portugal&geoId=100364837&f_TPR=r2592000&start=0",
+      "adapterId": "static-css",
+      "catalogId": "00000000-0000-4000-8000-0000000001be",
+      "lastAttemptAt": "2026-12-12T21:20:39.405Z",
+      "evidence": [
+        "company-proofs/ds-kw-linkedin-java.json"
+      ],
+      "notes": "Keyword search for the data-science profile; 564 rows at proof time.",
+      "nextAction": "Complete; revalidate if this employer changes its board.",
+      "batch": "ds-keywords",
+      "inScope": true
+    },
+    {
+      "sequence": 384,
+      "id": "ds-kw-linkedin-sql",
+      "name": "LinkedIn - SQL (Portugal)",
+      "category": "Data and AI keyword searches",
+      "priority": "P1",
+      "status": "supported",
+      "officialCareersUrl": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=SQL&location=Portugal&geoId=100364837&f_TPR=r2592000&start=0",
+      "adapterId": "static-css",
+      "catalogId": "00000000-0000-4000-8000-0000000001bf",
+      "lastAttemptAt": "2026-12-12T21:26:52.772Z",
+      "evidence": [
+        "company-proofs/ds-kw-linkedin-sql.json"
+      ],
+      "notes": "Keyword search for the data-science profile; 623 rows at proof time.",
+      "nextAction": "Complete; revalidate if this employer changes its board.",
+      "batch": "ds-keywords",
+      "inScope": true
+    },
+    {
+      "sequence": 385,
+      "id": "ds-kw-linkedin-excel",
+      "name": "LinkedIn - Excel (Portugal)",
+      "category": "Data and AI keyword searches",
+      "priority": "P1",
+      "status": "supported",
+      "officialCareersUrl": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=excel&location=Portugal&geoId=100364837&f_TPR=r604800&start=0",
+      "adapterId": "static-css",
+      "catalogId": "00000000-0000-4000-8000-0000000001c0",
+      "lastAttemptAt": "2026-12-12T21:48:32.500Z",
+      "evidence": [
+        "company-proofs/ds-kw-linkedin-excel.json"
+      ],
+      "notes": "Keyword search for the data-science profile; 513 rows at proof time.",
+      "nextAction": "Complete; revalidate if this employer changes its board.",
+      "batch": "ds-keywords",
+      "inScope": true
+    },
+    {
+      "sequence": 386,
+      "id": "ds-kw-linkedin-devops",
+      "name": "LinkedIn - DevOps (Portugal)",
+      "category": "Data and AI keyword searches",
+      "priority": "P1",
+      "status": "supported",
+      "officialCareersUrl": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=devops&location=Portugal&geoId=100364837&f_TPR=r2592000&start=0",
+      "adapterId": "static-css",
+      "catalogId": "00000000-0000-4000-8000-0000000001c1",
+      "lastAttemptAt": "2026-12-12T21:39:11.700Z",
+      "evidence": [
+        "company-proofs/ds-kw-linkedin-devops.json"
+      ],
+      "notes": "Keyword search for the data-science profile; 373 rows at proof time.",
+      "nextAction": "Complete; revalidate if this employer changes its board.",
+      "batch": "ds-keywords",
+      "inScope": true
+    },
+    {
+      "sequence": 387,
+      "id": "ds-kw-linkedin-business-intelligence",
+      "name": "LinkedIn - Business Intelligence (Portugal)",
+      "category": "Data and AI keyword searches",
+      "priority": "P1",
+      "status": "supported",
+      "officialCareersUrl": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=business%20intelligence&location=Portugal&geoId=100364837&f_TPR=r2592000&start=0",
+      "adapterId": "static-css",
+      "catalogId": "00000000-0000-4000-8000-0000000001c2",
+      "lastAttemptAt": "2026-12-12T21:42:54.489Z",
+      "evidence": [
+        "company-proofs/ds-kw-linkedin-business-intelligence.json"
+      ],
+      "notes": "Keyword search for the data-science profile; 265 rows at proof time.",
+      "nextAction": "Complete; revalidate if this employer changes its board.",
+      "batch": "ds-keywords",
       "inScope": true
     }
   ],

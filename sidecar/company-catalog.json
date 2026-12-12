@@ -1,5 +1,5 @@
 {
- "version": "2026-11-07.3",
+ "version": "2026-12-12.2",
  "profiles": [
   {
    "id": "semiconductor",
@@ -5756,6 +5756,1194 @@
    "profiles": [
     "data-science"
    ]
+  },
+  {
+   "id": "00000000-0000-4000-8000-0000000001a0",
+   "name": "ITJobs.pt - Python",
+   "country": "PT",
+   "tags": [
+    "job-board",
+    "portugal-board",
+    "data-ai-pt"
+   ],
+   "adapterId": "static-css",
+   "baseUrl": "https://www.itjobs.pt/emprego?q=python",
+   "kind": "active",
+   "config": {
+    "itemSelector": "ul.listing > li",
+    "titleSelector": "a.title",
+    "urlSelector": "a.title",
+    "companySelector": ".list-name a",
+    "locationSelector": ".list-details",
+    "nextSelector": "ul.pagination li.last a",
+    "maxPages": 50,
+    "expectedHost": "www.itjobs.pt",
+    "detailSelector": ".content-block"
+   },
+   "profiles": [
+    "data-science"
+   ],
+   "verified": {
+    "at": "2026-12-12",
+    "jobs": 133,
+    "level": "full",
+    "evidence": "docs/company-proofs/ds-kw-itjobs-python.json"
+   }
+  },
+  {
+   "id": "00000000-0000-4000-8000-0000000001a1",
+   "name": "ITJobs.pt - Java",
+   "country": "PT",
+   "tags": [
+    "job-board",
+    "portugal-board",
+    "data-ai-pt"
+   ],
+   "adapterId": "static-css",
+   "baseUrl": "https://www.itjobs.pt/emprego?q=java",
+   "kind": "active",
+   "config": {
+    "itemSelector": "ul.listing > li",
+    "titleSelector": "a.title",
+    "urlSelector": "a.title",
+    "companySelector": ".list-name a",
+    "locationSelector": ".list-details",
+    "nextSelector": "ul.pagination li.last a",
+    "maxPages": 50,
+    "expectedHost": "www.itjobs.pt",
+    "detailSelector": ".content-block"
+   },
+   "profiles": [
+    "data-science"
+   ],
+   "verified": {
+    "at": "2026-12-12",
+    "jobs": 74,
+    "level": "full",
+    "evidence": "docs/company-proofs/ds-kw-itjobs-java.json"
+   }
+  },
+  {
+   "id": "00000000-0000-4000-8000-0000000001a2",
+   "name": "ITJobs.pt - SQL",
+   "country": "PT",
+   "tags": [
+    "job-board",
+    "portugal-board",
+    "data-ai-pt"
+   ],
+   "adapterId": "static-css",
+   "baseUrl": "https://www.itjobs.pt/emprego?q=sql",
+   "kind": "active",
+   "config": {
+    "itemSelector": "ul.listing > li",
+    "titleSelector": "a.title",
+    "urlSelector": "a.title",
+    "companySelector": ".list-name a",
+    "locationSelector": ".list-details",
+    "nextSelector": "ul.pagination li.last a",
+    "maxPages": 50,
+    "expectedHost": "www.itjobs.pt",
+    "detailSelector": ".content-block"
+   },
+   "profiles": [
+    "data-science"
+   ],
+   "verified": {
+    "at": "2026-12-12",
+    "jobs": 184,
+    "level": "full",
+    "evidence": "docs/company-proofs/ds-kw-itjobs-sql.json"
+   }
+  },
+  {
+   "id": "00000000-0000-4000-8000-0000000001a3",
+   "name": "ITJobs.pt - Excel",
+   "country": "PT",
+   "tags": [
+    "job-board",
+    "portugal-board",
+    "data-ai-pt"
+   ],
+   "adapterId": "static-css",
+   "baseUrl": "https://www.itjobs.pt/emprego?q=excel",
+   "kind": "active",
+   "config": {
+    "itemSelector": "ul.listing > li",
+    "titleSelector": "a.title",
+    "urlSelector": "a.title",
+    "companySelector": ".list-name a",
+    "locationSelector": ".list-details",
+    "nextSelector": "ul.pagination li.last a",
+    "maxPages": 50,
+    "expectedHost": "www.itjobs.pt",
+    "detailSelector": ".content-block"
+   },
+   "profiles": [
+    "data-science"
+   ],
+   "verified": {
+    "at": "2026-12-12",
+    "jobs": 17,
+    "level": "full",
+    "evidence": "docs/company-proofs/ds-kw-itjobs-excel.json"
+   }
+  },
+  {
+   "id": "00000000-0000-4000-8000-0000000001a4",
+   "name": "ITJobs.pt - DevOps",
+   "country": "PT",
+   "tags": [
+    "job-board",
+    "portugal-board",
+    "data-ai-pt"
+   ],
+   "adapterId": "static-css",
+   "baseUrl": "https://www.itjobs.pt/emprego?q=devops",
+   "kind": "active",
+   "config": {
+    "itemSelector": "ul.listing > li",
+    "titleSelector": "a.title",
+    "urlSelector": "a.title",
+    "companySelector": ".list-name a",
+    "locationSelector": ".list-details",
+    "nextSelector": "ul.pagination li.last a",
+    "maxPages": 50,
+    "expectedHost": "www.itjobs.pt",
+    "detailSelector": ".content-block"
+   },
+   "profiles": [
+    "data-science"
+   ],
+   "verified": {
+    "at": "2026-12-12",
+    "jobs": 127,
+    "level": "full",
+    "evidence": "docs/company-proofs/ds-kw-itjobs-devops.json"
+   }
+  },
+  {
+   "id": "00000000-0000-4000-8000-0000000001a5",
+   "name": "ITJobs.pt - MLOps",
+   "country": "PT",
+   "tags": [
+    "job-board",
+    "portugal-board",
+    "data-ai-pt"
+   ],
+   "adapterId": "static-css",
+   "baseUrl": "https://www.itjobs.pt/emprego?q=mlops",
+   "kind": "active",
+   "config": {
+    "itemSelector": "ul.listing > li",
+    "titleSelector": "a.title",
+    "urlSelector": "a.title",
+    "companySelector": ".list-name a",
+    "locationSelector": ".list-details",
+    "nextSelector": "ul.pagination li.last a",
+    "maxPages": 50,
+    "expectedHost": "www.itjobs.pt",
+    "detailSelector": ".content-block"
+   },
+   "profiles": [
+    "data-science"
+   ],
+   "verified": {
+    "at": "2026-12-12",
+    "jobs": 10,
+    "level": "full",
+    "evidence": "docs/company-proofs/ds-kw-itjobs-mlops.json"
+   }
+  },
+  {
+   "id": "00000000-0000-4000-8000-0000000001a6",
+   "name": "ITJobs.pt - Machine Learning",
+   "country": "PT",
+   "tags": [
+    "job-board",
+    "portugal-board",
+    "data-ai-pt"
+   ],
+   "adapterId": "static-css",
+   "baseUrl": "https://www.itjobs.pt/emprego?q=machine%20learning",
+   "kind": "active",
+   "config": {
+    "itemSelector": "ul.listing > li",
+    "titleSelector": "a.title",
+    "urlSelector": "a.title",
+    "companySelector": ".list-name a",
+    "locationSelector": ".list-details",
+    "nextSelector": "ul.pagination li.last a",
+    "maxPages": 50,
+    "expectedHost": "www.itjobs.pt",
+    "detailSelector": ".content-block"
+   },
+   "profiles": [
+    "data-science"
+   ],
+   "verified": {
+    "at": "2026-12-12",
+    "jobs": 28,
+    "level": "full",
+    "evidence": "docs/company-proofs/ds-kw-itjobs-machine-learning.json"
+   }
+  },
+  {
+   "id": "00000000-0000-4000-8000-0000000001a7",
+   "name": "ITJobs.pt - Data Science",
+   "country": "PT",
+   "tags": [
+    "job-board",
+    "portugal-board",
+    "data-ai-pt"
+   ],
+   "adapterId": "static-css",
+   "baseUrl": "https://www.itjobs.pt/emprego?q=data%20science",
+   "kind": "active",
+   "config": {
+    "itemSelector": "ul.listing > li",
+    "titleSelector": "a.title",
+    "urlSelector": "a.title",
+    "companySelector": ".list-name a",
+    "locationSelector": ".list-details",
+    "nextSelector": "ul.pagination li.last a",
+    "maxPages": 50,
+    "expectedHost": "www.itjobs.pt",
+    "detailSelector": ".content-block"
+   },
+   "profiles": [
+    "data-science"
+   ],
+   "verified": {
+    "at": "2026-12-12",
+    "jobs": 50,
+    "level": "full",
+    "evidence": "docs/company-proofs/ds-kw-itjobs-data-science.json"
+   }
+  },
+  {
+   "id": "00000000-0000-4000-8000-0000000001a8",
+   "name": "ITJobs.pt - Data Scientist",
+   "country": "PT",
+   "tags": [
+    "job-board",
+    "portugal-board",
+    "data-ai-pt"
+   ],
+   "adapterId": "static-css",
+   "baseUrl": "https://www.itjobs.pt/emprego?q=data%20scientist",
+   "kind": "active",
+   "config": {
+    "itemSelector": "ul.listing > li",
+    "titleSelector": "a.title",
+    "urlSelector": "a.title",
+    "companySelector": ".list-name a",
+    "locationSelector": ".list-details",
+    "nextSelector": "ul.pagination li.last a",
+    "maxPages": 50,
+    "expectedHost": "www.itjobs.pt",
+    "detailSelector": ".content-block"
+   },
+   "profiles": [
+    "data-science"
+   ],
+   "verified": {
+    "at": "2026-12-12",
+    "jobs": 6,
+    "level": "full",
+    "evidence": "docs/company-proofs/ds-kw-itjobs-data-scientist.json"
+   }
+  },
+  {
+   "id": "00000000-0000-4000-8000-0000000001a9",
+   "name": "ITJobs.pt - Data Engineer",
+   "country": "PT",
+   "tags": [
+    "job-board",
+    "portugal-board",
+    "data-ai-pt"
+   ],
+   "adapterId": "static-css",
+   "baseUrl": "https://www.itjobs.pt/emprego?q=data%20engineer",
+   "kind": "active",
+   "config": {
+    "itemSelector": "ul.listing > li",
+    "titleSelector": "a.title",
+    "urlSelector": "a.title",
+    "companySelector": ".list-name a",
+    "locationSelector": ".list-details",
+    "nextSelector": "ul.pagination li.last a",
+    "maxPages": 50,
+    "expectedHost": "www.itjobs.pt",
+    "detailSelector": ".content-block"
+   },
+   "profiles": [
+    "data-science"
+   ],
+   "verified": {
+    "at": "2026-12-12",
+    "jobs": 120,
+    "level": "full",
+    "evidence": "docs/company-proofs/ds-kw-itjobs-data-engineer.json"
+   }
+  },
+  {
+   "id": "00000000-0000-4000-8000-0000000001aa",
+   "name": "ITJobs.pt - Data Analyst",
+   "country": "PT",
+   "tags": [
+    "job-board",
+    "portugal-board",
+    "data-ai-pt"
+   ],
+   "adapterId": "static-css",
+   "baseUrl": "https://www.itjobs.pt/emprego?q=data%20analyst",
+   "kind": "active",
+   "config": {
+    "itemSelector": "ul.listing > li",
+    "titleSelector": "a.title",
+    "urlSelector": "a.title",
+    "companySelector": ".list-name a",
+    "locationSelector": ".list-details",
+    "nextSelector": "ul.pagination li.last a",
+    "maxPages": 50,
+    "expectedHost": "www.itjobs.pt",
+    "detailSelector": ".content-block"
+   },
+   "profiles": [
+    "data-science"
+   ],
+   "verified": {
+    "at": "2026-12-12",
+    "jobs": 20,
+    "level": "full",
+    "evidence": "docs/company-proofs/ds-kw-itjobs-data-analyst.json"
+   }
+  },
+  {
+   "id": "00000000-0000-4000-8000-0000000001ab",
+   "name": "ITJobs.pt - AI Engineer",
+   "country": "PT",
+   "tags": [
+    "job-board",
+    "portugal-board",
+    "data-ai-pt"
+   ],
+   "adapterId": "static-css",
+   "baseUrl": "https://www.itjobs.pt/emprego?q=ai%20engineer",
+   "kind": "active",
+   "config": {
+    "itemSelector": "ul.listing > li",
+    "titleSelector": "a.title",
+    "urlSelector": "a.title",
+    "companySelector": ".list-name a",
+    "locationSelector": ".list-details",
+    "nextSelector": "ul.pagination li.last a",
+    "maxPages": 50,
+    "expectedHost": "www.itjobs.pt",
+    "detailSelector": ".content-block"
+   },
+   "profiles": [
+    "data-science"
+   ],
+   "verified": {
+    "at": "2026-12-12",
+    "jobs": 57,
+    "level": "full",
+    "evidence": "docs/company-proofs/ds-kw-itjobs-ai-engineer.json"
+   }
+  },
+  {
+   "id": "00000000-0000-4000-8000-0000000001ac",
+   "name": "ITJobs.pt - Business Intelligence",
+   "country": "PT",
+   "tags": [
+    "job-board",
+    "portugal-board",
+    "data-ai-pt"
+   ],
+   "adapterId": "static-css",
+   "baseUrl": "https://www.itjobs.pt/emprego?q=business%20intelligence",
+   "kind": "active",
+   "config": {
+    "itemSelector": "ul.listing > li",
+    "titleSelector": "a.title",
+    "urlSelector": "a.title",
+    "companySelector": ".list-name a",
+    "locationSelector": ".list-details",
+    "nextSelector": "ul.pagination li.last a",
+    "maxPages": 50,
+    "expectedHost": "www.itjobs.pt",
+    "detailSelector": ".content-block"
+   },
+   "profiles": [
+    "data-science"
+   ],
+   "verified": {
+    "at": "2026-12-12",
+    "jobs": 51,
+    "level": "full",
+    "evidence": "docs/company-proofs/ds-kw-itjobs-business-intelligence.json"
+   }
+  },
+  {
+   "id": "00000000-0000-4000-8000-0000000001ad",
+   "name": "ITJobs.pt - Power BI",
+   "country": "PT",
+   "tags": [
+    "job-board",
+    "portugal-board",
+    "data-ai-pt"
+   ],
+   "adapterId": "static-css",
+   "baseUrl": "https://www.itjobs.pt/emprego?q=power%20bi",
+   "kind": "active",
+   "config": {
+    "itemSelector": "ul.listing > li",
+    "titleSelector": "a.title",
+    "urlSelector": "a.title",
+    "companySelector": ".list-name a",
+    "locationSelector": ".list-details",
+    "nextSelector": "ul.pagination li.last a",
+    "maxPages": 50,
+    "expectedHost": "www.itjobs.pt",
+    "detailSelector": ".content-block"
+   },
+   "profiles": [
+    "data-science"
+   ],
+   "verified": {
+    "at": "2026-12-12",
+    "jobs": 33,
+    "level": "full",
+    "evidence": "docs/company-proofs/ds-kw-itjobs-power-bi.json"
+   }
+  },
+  {
+   "id": "00000000-0000-4000-8000-0000000001ae",
+   "name": "ITJobs.pt - Big Data",
+   "country": "PT",
+   "tags": [
+    "job-board",
+    "portugal-board",
+    "data-ai-pt"
+   ],
+   "adapterId": "static-css",
+   "baseUrl": "https://www.itjobs.pt/emprego?q=big%20data",
+   "kind": "active",
+   "config": {
+    "itemSelector": "ul.listing > li",
+    "titleSelector": "a.title",
+    "urlSelector": "a.title",
+    "companySelector": ".list-name a",
+    "locationSelector": ".list-details",
+    "nextSelector": "ul.pagination li.last a",
+    "maxPages": 50,
+    "expectedHost": "www.itjobs.pt",
+    "detailSelector": ".content-block"
+   },
+   "profiles": [
+    "data-science"
+   ],
+   "verified": {
+    "at": "2026-12-12",
+    "jobs": 50,
+    "level": "full",
+    "evidence": "docs/company-proofs/ds-kw-itjobs-big-data.json"
+   }
+  },
+  {
+   "id": "00000000-0000-4000-8000-0000000001af",
+   "name": "ITJobs.pt - Spark",
+   "country": "PT",
+   "tags": [
+    "job-board",
+    "portugal-board",
+    "data-ai-pt"
+   ],
+   "adapterId": "static-css",
+   "baseUrl": "https://www.itjobs.pt/emprego?q=spark",
+   "kind": "active",
+   "config": {
+    "itemSelector": "ul.listing > li",
+    "titleSelector": "a.title",
+    "urlSelector": "a.title",
+    "companySelector": ".list-name a",
+    "locationSelector": ".list-details",
+    "nextSelector": "ul.pagination li.last a",
+    "maxPages": 50,
+    "expectedHost": "www.itjobs.pt",
+    "detailSelector": ".content-block"
+   },
+   "profiles": [
+    "data-science"
+   ],
+   "verified": {
+    "at": "2026-12-12",
+    "jobs": 27,
+    "level": "full",
+    "evidence": "docs/company-proofs/ds-kw-itjobs-spark.json"
+   }
+  },
+  {
+   "id": "00000000-0000-4000-8000-0000000001b0",
+   "name": "ITJobs.pt - Databricks",
+   "country": "PT",
+   "tags": [
+    "job-board",
+    "portugal-board",
+    "data-ai-pt"
+   ],
+   "adapterId": "static-css",
+   "baseUrl": "https://www.itjobs.pt/emprego?q=databricks",
+   "kind": "active",
+   "config": {
+    "itemSelector": "ul.listing > li",
+    "titleSelector": "a.title",
+    "urlSelector": "a.title",
+    "companySelector": ".list-name a",
+    "locationSelector": ".list-details",
+    "nextSelector": "ul.pagination li.last a",
+    "maxPages": 50,
+    "expectedHost": "www.itjobs.pt",
+    "detailSelector": ".content-block"
+   },
+   "profiles": [
+    "data-science"
+   ],
+   "verified": {
+    "at": "2026-12-12",
+    "jobs": 26,
+    "level": "full",
+    "evidence": "docs/company-proofs/ds-kw-itjobs-databricks.json"
+   }
+  },
+  {
+   "id": "00000000-0000-4000-8000-0000000001b1",
+   "name": "Landing.jobs - Python",
+   "country": "PT",
+   "tags": [
+    "job-board",
+    "portugal-board",
+    "data-ai-pt"
+   ],
+   "adapterId": "static-css",
+   "baseUrl": "https://landing.jobs/jobs/in/portugal/for/python",
+   "kind": "active",
+   "config": {
+    "itemSelector": "article.lj-jobcard-static",
+    "titleSelector": ".lj-jobcard-static__link",
+    "urlSelector": ".lj-jobcard-static__link",
+    "companySelector": ".lj-jobcard-static__company",
+    "locationSelector": ".lj-jobcard-static__location",
+    "maxPages": 1,
+    "expectedHost": "landing.jobs",
+    "detailSelector": "#job-summary-content"
+   },
+   "profiles": [
+    "data-science"
+   ],
+   "verified": {
+    "at": "2026-12-12",
+    "jobs": 12,
+    "level": "full",
+    "evidence": "docs/company-proofs/ds-kw-landingjobs-python.json"
+   }
+  },
+  {
+   "id": "00000000-0000-4000-8000-0000000001b2",
+   "name": "Landing.jobs - Java",
+   "country": "PT",
+   "tags": [
+    "job-board",
+    "portugal-board",
+    "data-ai-pt"
+   ],
+   "adapterId": "static-css",
+   "baseUrl": "https://landing.jobs/jobs/in/portugal/for/java",
+   "kind": "active",
+   "config": {
+    "itemSelector": "article.lj-jobcard-static",
+    "titleSelector": ".lj-jobcard-static__link",
+    "urlSelector": ".lj-jobcard-static__link",
+    "companySelector": ".lj-jobcard-static__company",
+    "locationSelector": ".lj-jobcard-static__location",
+    "maxPages": 1,
+    "expectedHost": "landing.jobs",
+    "detailSelector": "#job-summary-content"
+   },
+   "profiles": [
+    "data-science"
+   ],
+   "verified": {
+    "at": "2026-12-12",
+    "jobs": 11,
+    "level": "full",
+    "evidence": "docs/company-proofs/ds-kw-landingjobs-java.json"
+   }
+  },
+  {
+   "id": "00000000-0000-4000-8000-0000000001b3",
+   "name": "Landing.jobs - SQL",
+   "country": "PT",
+   "tags": [
+    "job-board",
+    "portugal-board",
+    "data-ai-pt"
+   ],
+   "adapterId": "static-css",
+   "baseUrl": "https://landing.jobs/jobs/in/portugal/for/sql",
+   "kind": "active",
+   "config": {
+    "itemSelector": "article.lj-jobcard-static",
+    "titleSelector": ".lj-jobcard-static__link",
+    "urlSelector": ".lj-jobcard-static__link",
+    "companySelector": ".lj-jobcard-static__company",
+    "locationSelector": ".lj-jobcard-static__location",
+    "maxPages": 1,
+    "expectedHost": "landing.jobs",
+    "detailSelector": "#job-summary-content"
+   },
+   "profiles": [
+    "data-science"
+   ],
+   "verified": {
+    "at": "2026-12-12",
+    "jobs": 11,
+    "level": "full",
+    "evidence": "docs/company-proofs/ds-kw-landingjobs-sql.json"
+   }
+  },
+  {
+   "id": "00000000-0000-4000-8000-0000000001b4",
+   "name": "Landing.jobs - DevOps",
+   "country": "PT",
+   "tags": [
+    "job-board",
+    "portugal-board",
+    "data-ai-pt"
+   ],
+   "adapterId": "static-css",
+   "baseUrl": "https://landing.jobs/jobs/in/portugal/for/devops",
+   "kind": "active",
+   "config": {
+    "itemSelector": "article.lj-jobcard-static",
+    "titleSelector": ".lj-jobcard-static__link",
+    "urlSelector": ".lj-jobcard-static__link",
+    "companySelector": ".lj-jobcard-static__company",
+    "locationSelector": ".lj-jobcard-static__location",
+    "maxPages": 1,
+    "expectedHost": "landing.jobs",
+    "detailSelector": "#job-summary-content"
+   },
+   "profiles": [
+    "data-science"
+   ],
+   "verified": {
+    "at": "2026-12-12",
+    "jobs": 12,
+    "level": "full",
+    "evidence": "docs/company-proofs/ds-kw-landingjobs-devops.json"
+   }
+  },
+  {
+   "id": "00000000-0000-4000-8000-0000000001b5",
+   "name": "Landing.jobs - MLOps",
+   "country": "PT",
+   "tags": [
+    "job-board",
+    "portugal-board",
+    "data-ai-pt"
+   ],
+   "adapterId": "static-css",
+   "baseUrl": "https://landing.jobs/jobs/in/portugal/for/mlops",
+   "kind": "active",
+   "config": {
+    "itemSelector": "article.lj-jobcard-static",
+    "titleSelector": ".lj-jobcard-static__link",
+    "urlSelector": ".lj-jobcard-static__link",
+    "companySelector": ".lj-jobcard-static__company",
+    "locationSelector": ".lj-jobcard-static__location",
+    "maxPages": 1,
+    "expectedHost": "landing.jobs",
+    "detailSelector": "#job-summary-content"
+   },
+   "profiles": [
+    "data-science"
+   ],
+   "verified": {
+    "at": "2026-12-12",
+    "jobs": 6,
+    "level": "full",
+    "evidence": "docs/company-proofs/ds-kw-landingjobs-mlops.json"
+   }
+  },
+  {
+   "id": "00000000-0000-4000-8000-0000000001b6",
+   "name": "Jobicy - Data science (remote, Europe)",
+   "country": "PT",
+   "tags": [
+    "job-board",
+    "remote",
+    "data-ai-pt"
+   ],
+   "adapterId": "json",
+   "baseUrl": "https://jobicy.com/api/v2/remote-jobs?count=100&geo=europe&industry=data-science",
+   "kind": "active",
+   "config": {
+    "itemsPath": "jobs",
+    "expectedHost": "jobicy.com",
+    "fieldMap": {
+     "title": "jobTitle",
+     "url": "url",
+     "externalId": "id",
+     "postedAt": "pubDate",
+     "company": "companyName",
+     "location": "jobGeo",
+     "description": "jobDescription"
+    }
+   },
+   "profiles": [
+    "data-science"
+   ],
+   "verified": {
+    "at": "2026-12-12",
+    "jobs": 48,
+    "level": "full",
+    "evidence": "docs/company-proofs/ds-kw-jobicy-data-science-europe.json"
+   }
+  },
+  {
+   "id": "00000000-0000-4000-8000-0000000001b7",
+   "name": "LinkedIn - Data Scientist (Portugal)",
+   "country": "PT",
+   "tags": [
+    "job-board",
+    "linkedin",
+    "data-ai-pt"
+   ],
+   "adapterId": "static-css",
+   "baseUrl": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=data%20scientist&location=Portugal&geoId=100364837&f_TPR=r2592000&start=0",
+   "kind": "active",
+   "config": {
+    "itemSelector": "li",
+    "titleSelector": ".base-search-card__title",
+    "urlSelector": "a.base-card__full-link",
+    "companySelector": ".base-search-card__subtitle",
+    "locationSelector": ".job-search-card__location",
+    "pageParam": "start",
+    "pageStep": 10,
+    "stripUrlQuery": true,
+    "requestDelayMs": 3000,
+    "maxPages": 100,
+    "expectedHost": "www.linkedin.com",
+    "detailSelector": ".show-more-less-html__markup"
+   },
+   "profiles": [
+    "data-science"
+   ],
+   "verified": {
+    "at": "2026-12-12",
+    "jobs": 847,
+    "level": "full",
+    "evidence": "docs/company-proofs/ds-kw-linkedin-data-scientist.json"
+   }
+  },
+  {
+   "id": "00000000-0000-4000-8000-0000000001b8",
+   "name": "LinkedIn - Machine Learning Engineer (Portugal)",
+   "country": "PT",
+   "tags": [
+    "job-board",
+    "linkedin",
+    "data-ai-pt"
+   ],
+   "adapterId": "static-css",
+   "baseUrl": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=machine%20learning%20engineer&location=Portugal&geoId=100364837&f_TPR=r2592000&start=0",
+   "kind": "active",
+   "config": {
+    "itemSelector": "li",
+    "titleSelector": ".base-search-card__title",
+    "urlSelector": "a.base-card__full-link",
+    "companySelector": ".base-search-card__subtitle",
+    "locationSelector": ".job-search-card__location",
+    "pageParam": "start",
+    "pageStep": 10,
+    "stripUrlQuery": true,
+    "requestDelayMs": 3000,
+    "maxPages": 100,
+    "expectedHost": "www.linkedin.com",
+    "detailSelector": ".show-more-less-html__markup"
+   },
+   "profiles": [
+    "data-science"
+   ],
+   "verified": {
+    "at": "2026-12-12",
+    "jobs": 358,
+    "level": "full",
+    "evidence": "docs/company-proofs/ds-kw-linkedin-machine-learning-engineer.json"
+   }
+  },
+  {
+   "id": "00000000-0000-4000-8000-0000000001b9",
+   "name": "LinkedIn - AI Engineer (Portugal)",
+   "country": "PT",
+   "tags": [
+    "job-board",
+    "linkedin",
+    "data-ai-pt"
+   ],
+   "adapterId": "static-css",
+   "baseUrl": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=AI%20engineer&location=Portugal&geoId=100364837&f_TPR=r2592000&start=0",
+   "kind": "active",
+   "config": {
+    "itemSelector": "li",
+    "titleSelector": ".base-search-card__title",
+    "urlSelector": "a.base-card__full-link",
+    "companySelector": ".base-search-card__subtitle",
+    "locationSelector": ".job-search-card__location",
+    "pageParam": "start",
+    "pageStep": 10,
+    "stripUrlQuery": true,
+    "requestDelayMs": 3000,
+    "maxPages": 100,
+    "expectedHost": "www.linkedin.com",
+    "detailSelector": ".show-more-less-html__markup"
+   },
+   "profiles": [
+    "data-science"
+   ],
+   "verified": {
+    "at": "2026-12-12",
+    "jobs": 277,
+    "level": "full",
+    "evidence": "docs/company-proofs/ds-kw-linkedin-ai-engineer.json"
+   }
+  },
+  {
+   "id": "00000000-0000-4000-8000-0000000001ba",
+   "name": "LinkedIn - MLOps (Portugal)",
+   "country": "PT",
+   "tags": [
+    "job-board",
+    "linkedin",
+    "data-ai-pt"
+   ],
+   "adapterId": "static-css",
+   "baseUrl": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=MLOps&location=Portugal&geoId=100364837&f_TPR=r2592000&start=0",
+   "kind": "active",
+   "config": {
+    "itemSelector": "li",
+    "titleSelector": ".base-search-card__title",
+    "urlSelector": "a.base-card__full-link",
+    "companySelector": ".base-search-card__subtitle",
+    "locationSelector": ".job-search-card__location",
+    "pageParam": "start",
+    "pageStep": 10,
+    "stripUrlQuery": true,
+    "requestDelayMs": 3000,
+    "maxPages": 100,
+    "expectedHost": "www.linkedin.com",
+    "detailSelector": ".show-more-less-html__markup"
+   },
+   "profiles": [
+    "data-science"
+   ],
+   "verified": {
+    "at": "2026-12-12",
+    "jobs": 433,
+    "level": "full",
+    "evidence": "docs/company-proofs/ds-kw-linkedin-mlops.json"
+   }
+  },
+  {
+   "id": "00000000-0000-4000-8000-0000000001bb",
+   "name": "LinkedIn - Data Engineer (Portugal)",
+   "country": "PT",
+   "tags": [
+    "job-board",
+    "linkedin",
+    "data-ai-pt"
+   ],
+   "adapterId": "static-css",
+   "baseUrl": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=data%20engineer&location=Portugal&geoId=100364837&f_TPR=r2592000&start=0",
+   "kind": "active",
+   "config": {
+    "itemSelector": "li",
+    "titleSelector": ".base-search-card__title",
+    "urlSelector": "a.base-card__full-link",
+    "companySelector": ".base-search-card__subtitle",
+    "locationSelector": ".job-search-card__location",
+    "pageParam": "start",
+    "pageStep": 10,
+    "stripUrlQuery": true,
+    "requestDelayMs": 3000,
+    "maxPages": 100,
+    "expectedHost": "www.linkedin.com",
+    "detailSelector": ".show-more-less-html__markup"
+   },
+   "profiles": [
+    "data-science"
+   ],
+   "verified": {
+    "at": "2026-12-12",
+    "jobs": 610,
+    "level": "full",
+    "evidence": "docs/company-proofs/ds-kw-linkedin-data-engineer.json"
+   }
+  },
+  {
+   "id": "00000000-0000-4000-8000-0000000001bc",
+   "name": "LinkedIn - Data Analyst (Portugal)",
+   "country": "PT",
+   "tags": [
+    "job-board",
+    "linkedin",
+    "data-ai-pt"
+   ],
+   "adapterId": "static-css",
+   "baseUrl": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=data%20analyst&location=Portugal&geoId=100364837&f_TPR=r2592000&start=0",
+   "kind": "active",
+   "config": {
+    "itemSelector": "li",
+    "titleSelector": ".base-search-card__title",
+    "urlSelector": "a.base-card__full-link",
+    "companySelector": ".base-search-card__subtitle",
+    "locationSelector": ".job-search-card__location",
+    "pageParam": "start",
+    "pageStep": 10,
+    "stripUrlQuery": true,
+    "requestDelayMs": 3000,
+    "maxPages": 100,
+    "expectedHost": "www.linkedin.com",
+    "detailSelector": ".show-more-less-html__markup"
+   },
+   "profiles": [
+    "data-science"
+   ],
+   "verified": {
+    "at": "2026-12-12",
+    "jobs": 409,
+    "level": "full",
+    "evidence": "docs/company-proofs/ds-kw-linkedin-data-analyst.json"
+   }
+  },
+  {
+   "id": "00000000-0000-4000-8000-0000000001bd",
+   "name": "LinkedIn - Python (Portugal)",
+   "country": "PT",
+   "tags": [
+    "job-board",
+    "linkedin",
+    "data-ai-pt"
+   ],
+   "adapterId": "static-css",
+   "baseUrl": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=python&location=Portugal&geoId=100364837&f_TPR=r2592000&start=0",
+   "kind": "active",
+   "config": {
+    "itemSelector": "li",
+    "titleSelector": ".base-search-card__title",
+    "urlSelector": "a.base-card__full-link",
+    "companySelector": ".base-search-card__subtitle",
+    "locationSelector": ".job-search-card__location",
+    "pageParam": "start",
+    "pageStep": 10,
+    "stripUrlQuery": true,
+    "requestDelayMs": 3000,
+    "maxPages": 100,
+    "expectedHost": "www.linkedin.com",
+    "detailSelector": ".show-more-less-html__markup"
+   },
+   "profiles": [
+    "data-science"
+   ],
+   "verified": {
+    "at": "2026-12-12",
+    "jobs": 303,
+    "level": "full",
+    "evidence": "docs/company-proofs/ds-kw-linkedin-python.json"
+   }
+  },
+  {
+   "id": "00000000-0000-4000-8000-0000000001be",
+   "name": "LinkedIn - Java (Portugal)",
+   "country": "PT",
+   "tags": [
+    "job-board",
+    "linkedin",
+    "data-ai-pt"
+   ],
+   "adapterId": "static-css",
+   "baseUrl": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=java&location=Portugal&geoId=100364837&f_TPR=r2592000&start=0",
+   "kind": "active",
+   "config": {
+    "itemSelector": "li",
+    "titleSelector": ".base-search-card__title",
+    "urlSelector": "a.base-card__full-link",
+    "companySelector": ".base-search-card__subtitle",
+    "locationSelector": ".job-search-card__location",
+    "pageParam": "start",
+    "pageStep": 10,
+    "stripUrlQuery": true,
+    "requestDelayMs": 3000,
+    "maxPages": 100,
+    "expectedHost": "www.linkedin.com",
+    "detailSelector": ".show-more-less-html__markup"
+   },
+   "profiles": [
+    "data-science"
+   ],
+   "verified": {
+    "at": "2026-12-12",
+    "jobs": 564,
+    "level": "full",
+    "evidence": "docs/company-proofs/ds-kw-linkedin-java.json"
+   }
+  },
+  {
+   "id": "00000000-0000-4000-8000-0000000001bf",
+   "name": "LinkedIn - SQL (Portugal)",
+   "country": "PT",
+   "tags": [
+    "job-board",
+    "linkedin",
+    "data-ai-pt"
+   ],
+   "adapterId": "static-css",
+   "baseUrl": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=SQL&location=Portugal&geoId=100364837&f_TPR=r2592000&start=0",
+   "kind": "active",
+   "config": {
+    "itemSelector": "li",
+    "titleSelector": ".base-search-card__title",
+    "urlSelector": "a.base-card__full-link",
+    "companySelector": ".base-search-card__subtitle",
+    "locationSelector": ".job-search-card__location",
+    "pageParam": "start",
+    "pageStep": 10,
+    "stripUrlQuery": true,
+    "requestDelayMs": 3000,
+    "maxPages": 100,
+    "expectedHost": "www.linkedin.com",
+    "detailSelector": ".show-more-less-html__markup"
+   },
+   "profiles": [
+    "data-science"
+   ],
+   "verified": {
+    "at": "2026-12-12",
+    "jobs": 623,
+    "level": "full",
+    "evidence": "docs/company-proofs/ds-kw-linkedin-sql.json"
+   }
+  },
+  {
+   "id": "00000000-0000-4000-8000-0000000001c0",
+   "name": "LinkedIn - Excel (Portugal)",
+   "country": "PT",
+   "tags": [
+    "job-board",
+    "linkedin",
+    "data-ai-pt"
+   ],
+   "adapterId": "static-css",
+   "baseUrl": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=excel&location=Portugal&geoId=100364837&f_TPR=r604800&start=0",
+   "kind": "active",
+   "config": {
+    "itemSelector": "li",
+    "titleSelector": ".base-search-card__title",
+    "urlSelector": "a.base-card__full-link",
+    "companySelector": ".base-search-card__subtitle",
+    "locationSelector": ".job-search-card__location",
+    "pageParam": "start",
+    "pageStep": 10,
+    "stripUrlQuery": true,
+    "requestDelayMs": 3000,
+    "maxPages": 100,
+    "expectedHost": "www.linkedin.com",
+    "detailSelector": ".show-more-less-html__markup"
+   },
+   "profiles": [
+    "data-science"
+   ],
+   "verified": {
+    "at": "2026-12-12",
+    "jobs": 513,
+    "level": "full",
+    "evidence": "docs/company-proofs/ds-kw-linkedin-excel.json"
+   }
+  },
+  {
+   "id": "00000000-0000-4000-8000-0000000001c1",
+   "name": "LinkedIn - DevOps (Portugal)",
+   "country": "PT",
+   "tags": [
+    "job-board",
+    "linkedin",
+    "data-ai-pt"
+   ],
+   "adapterId": "static-css",
+   "baseUrl": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=devops&location=Portugal&geoId=100364837&f_TPR=r2592000&start=0",
+   "kind": "active",
+   "config": {
+    "itemSelector": "li",
+    "titleSelector": ".base-search-card__title",
+    "urlSelector": "a.base-card__full-link",
+    "companySelector": ".base-search-card__subtitle",
+    "locationSelector": ".job-search-card__location",
+    "pageParam": "start",
+    "pageStep": 10,
+    "stripUrlQuery": true,
+    "requestDelayMs": 3000,
+    "maxPages": 100,
+    "expectedHost": "www.linkedin.com",
+    "detailSelector": ".show-more-less-html__markup"
+   },
+   "profiles": [
+    "data-science"
+   ],
+   "verified": {
+    "at": "2026-12-12",
+    "jobs": 373,
+    "level": "full",
+    "evidence": "docs/company-proofs/ds-kw-linkedin-devops.json"
+   }
+  },
+  {
+   "id": "00000000-0000-4000-8000-0000000001c2",
+   "name": "LinkedIn - Business Intelligence (Portugal)",
+   "country": "PT",
+   "tags": [
+    "job-board",
+    "linkedin",
+    "data-ai-pt"
+   ],
+   "adapterId": "static-css",
+   "baseUrl": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=business%20intelligence&location=Portugal&geoId=100364837&f_TPR=r2592000&start=0",
+   "kind": "active",
+   "config": {
+    "itemSelector": "li",
+    "titleSelector": ".base-search-card__title",
+    "urlSelector": "a.base-card__full-link",
+    "companySelector": ".base-search-card__subtitle",
+    "locationSelector": ".job-search-card__location",
+    "pageParam": "start",
+    "pageStep": 10,
+    "stripUrlQuery": true,
+    "requestDelayMs": 3000,
+    "maxPages": 100,
+    "expectedHost": "www.linkedin.com",
+    "detailSelector": ".show-more-less-html__markup"
+   },
+   "profiles": [
+    "data-science"
+   ],
+   "verified": {
+    "at": "2026-12-12",
+    "jobs": 265,
+    "level": "full",
+    "evidence": "docs/company-proofs/ds-kw-linkedin-business-intelligence.json"
+   }
   }
  ]
 }

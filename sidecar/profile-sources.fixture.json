@@ -9,7 +9,7 @@
       "mode": "direct",
       "schemaVersion": "1.1.0",
       "site": "External",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "tenant": "microchiphr"
     },
     "name": "Microchip"
@@ -24,7 +24,7 @@
       "mode": "direct",
       "schemaVersion": "1.1.0",
       "site": "External",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "tenant": "analogdevices"
     },
     "name": "Analog Devices"
@@ -39,7 +39,7 @@
       "mode": "direct",
       "schemaVersion": "1.1.0",
       "site": "External_Career",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "tenant": "broadcom"
     },
     "name": "Broadcom"
@@ -54,7 +54,7 @@
       "mode": "direct",
       "schemaVersion": "1.1.0",
       "site": "External",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "tenant": "intel"
     },
     "name": "Intel"
@@ -69,7 +69,7 @@
       "mode": "direct",
       "schemaVersion": "1.1.0",
       "site": "MarvellCareers",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "tenant": "marvell"
     },
     "name": "Marvell"
@@ -87,7 +87,7 @@
       "requestDelayMs": 400,
       "retryForbidden": true,
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3"
+      "starterPackVersion": "2026-12-12.2"
     },
     "name": "STMicroelectronics"
   },
@@ -103,7 +103,7 @@
       "site": "NVIDIAExternalCareerSite",
       "splitFacet": "jobFamilyGroup",
       "splitThreshold": 2000,
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "tenant": "nvidia"
     },
     "name": "NVIDIA"
@@ -121,7 +121,7 @@
       "requestDelayMs": 400,
       "retryForbidden": true,
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3"
+      "starterPackVersion": "2026-12-12.2"
     },
     "name": "GlobalFoundries"
   },
@@ -135,7 +135,7 @@
       "mode": "direct",
       "schemaVersion": "1.1.0",
       "site": "External",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "tenant": "micron"
     },
     "name": "Micron"
@@ -154,7 +154,7 @@
       "retryForbidden": true,
       "schemaVersion": "1.1.0",
       "sortBy": "timestamp",
-      "starterPackVersion": "2026-11-07.3"
+      "starterPackVersion": "2026-12-12.2"
     },
     "name": "Qualcomm"
   },
@@ -167,7 +167,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3"
+      "starterPackVersion": "2026-12-12.2"
     },
     "name": "Arm"
   },
@@ -180,7 +180,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3"
+      "starterPackVersion": "2026-12-12.2"
     },
     "name": "AMD"
   },
@@ -193,7 +193,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3"
+      "starterPackVersion": "2026-12-12.2"
     },
     "name": "Cisco"
   },
@@ -208,7 +208,7 @@
       "mode": "direct",
       "requestDelayMs": 250,
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3"
+      "starterPackVersion": "2026-12-12.2"
     },
     "name": "Apple"
   },
@@ -221,7 +221,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3"
+      "starterPackVersion": "2026-12-12.2"
     },
     "name": "MediaTek"
   },
@@ -233,7 +233,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3"
+      "starterPackVersion": "2026-12-12.2"
     },
     "name": "u-blox"
   },
@@ -246,7 +246,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3"
+      "starterPackVersion": "2026-12-12.2"
     },
     "name": "Google"
   },
@@ -258,7 +258,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3"
+      "starterPackVersion": "2026-12-12.2"
     },
     "name": "SK hynix"
   },
@@ -272,7 +272,7 @@
       "mode": "direct",
       "schemaVersion": "1.1.0",
       "site": "careers",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "tenant": "nxp"
     },
     "name": "NXP"
@@ -290,7 +290,7 @@
       "requestDelayMs": 400,
       "retryForbidden": true,
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3"
+      "starterPackVersion": "2026-12-12.2"
     },
     "name": "Ericsson"
   },
@@ -304,7 +304,7 @@
       "mode": "direct",
       "schemaVersion": "1.1.0",
       "site": "MPS_Careers",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "tenant": "monolithicpower"
     },
     "name": "Monolithic Power Systems"
@@ -322,7 +322,7 @@
       "requestDelayMs": 400,
       "retryForbidden": true,
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3"
+      "starterPackVersion": "2026-12-12.2"
     },
     "name": "Infineon"
   },
@@ -335,7 +335,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "token": "tenstorrent"
     },
     "name": "Tenstorrent"
@@ -349,7 +349,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "token": "graphcore"
     },
     "name": "Graphcore"
@@ -364,7 +364,7 @@
       "mode": "direct",
       "schemaVersion": "1.1.0",
       "site": "External_Careers",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "tenant": "cadence"
     },
     "name": "Cadence"
@@ -378,7 +378,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3"
+      "starterPackVersion": "2026-12-12.2"
     },
     "name": "Synopsys"
   },
@@ -402,7 +402,7 @@
       "pageParam": "page",
       "pageStart": 1,
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3"
+      "starterPackVersion": "2026-12-12.2"
     },
     "name": "TEKEVER"
   },
@@ -424,7 +424,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "urlTemplate": "https://careers.pageuppeople.com/774/cw/en/jobs.json"
     },
     "name": "Imagination Technologies"
@@ -449,7 +449,7 @@
       "pageParam": "page",
       "pageStart": 1,
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3"
+      "starterPackVersion": "2026-12-12.2"
     },
     "name": "SiPearl"
   },
@@ -473,7 +473,7 @@
       "pageParam": "page",
       "pageStart": 1,
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3"
+      "starterPackVersion": "2026-12-12.2"
     },
     "name": "Nordic Semiconductor"
   },
@@ -487,7 +487,7 @@
       "mode": "direct",
       "requestDelayMs": 1000,
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "token": "cirrus"
     },
     "name": "Cirrus Logic"
@@ -501,7 +501,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3"
+      "starterPackVersion": "2026-12-12.2"
     },
     "name": "Renesas"
   },
@@ -514,7 +514,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3"
+      "starterPackVersion": "2026-12-12.2"
     },
     "name": "Siemens"
   },
@@ -527,7 +527,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3"
+      "starterPackVersion": "2026-12-12.2"
     },
     "name": "Rambus"
   },
@@ -551,7 +551,7 @@
       "pageParam": "page",
       "pageStart": 1,
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3"
+      "starterPackVersion": "2026-12-12.2"
     },
     "name": "Semidynamics"
   },
@@ -564,7 +564,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "token": "fractile"
     },
     "name": "Fractile"
@@ -578,7 +578,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "token": "arago"
     },
     "name": "Arago"
@@ -592,7 +592,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "token": "riverlane"
     },
     "name": "Riverlane"
@@ -606,7 +606,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "token": "bayasystems"
     },
     "name": "Baya Systems"
@@ -620,7 +620,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "token": "olix"
     },
     "name": "Olix"
@@ -645,7 +645,7 @@
       "pageParam": "page",
       "pageStart": 1,
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3"
+      "starterPackVersion": "2026-12-12.2"
     },
     "name": "Dolphin Semiconductor"
   },
@@ -669,7 +669,7 @@
       "pageParam": "page",
       "pageStart": 1,
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3"
+      "starterPackVersion": "2026-12-12.2"
     },
     "name": "Prophesee"
   },
@@ -693,7 +693,7 @@
       "pageParam": "page",
       "pageStart": 1,
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3"
+      "starterPackVersion": "2026-12-12.2"
     },
     "name": "Pragmatic Semiconductor"
   },
@@ -706,7 +706,7 @@
       "maxPages": 5,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "token": "axiomise"
     },
     "name": "Axiomise"
@@ -720,7 +720,7 @@
       "maxPages": 5,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "token": "raspberrypi"
     },
     "name": "Raspberry Pi"
@@ -734,7 +734,7 @@
       "maxPages": 5,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "token": "codasip"
     },
     "name": "Codasip"
@@ -748,7 +748,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3"
+      "starterPackVersion": "2026-12-12.2"
     },
     "name": "Openchip"
   },
@@ -761,7 +761,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3"
+      "starterPackVersion": "2026-12-12.2"
     },
     "name": "Racyics"
   },
@@ -774,7 +774,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3"
+      "starterPackVersion": "2026-12-12.2"
     },
     "name": "Arteris"
   },
@@ -789,7 +789,7 @@
       "query": "Portugal",
       "schemaVersion": "1.1.0",
       "site": "AccentureCareers",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "tenant": "accenture"
     },
     "name": "Accenture (Portugal)"
@@ -803,7 +803,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3"
+      "starterPackVersion": "2026-12-12.2"
     },
     "name": "act digital"
   },
@@ -816,7 +816,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "token": "airapps"
     },
     "name": "Air Apps"
@@ -832,7 +832,7 @@
       "query": "Portugal",
       "schemaVersion": "1.1.0",
       "site": "Airbus",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "tenant": "ag"
     },
     "name": "Airbus (Portugal)"
@@ -848,7 +848,7 @@
       "query": "Portugal",
       "schemaVersion": "1.1.0",
       "site": "bitsight",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "tenant": "bitsight"
     },
     "name": "Bitsight (Portugal)"
@@ -862,7 +862,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3"
+      "starterPackVersion": "2026-12-12.2"
     },
     "name": "Bosch (Portugal)"
   },
@@ -886,7 +886,7 @@
       "pageParam": "page",
       "pageStart": 1,
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3"
+      "starterPackVersion": "2026-12-12.2"
     },
     "name": "Celfocus"
   },
@@ -899,7 +899,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "token": "datacamp"
     },
     "name": "DataCamp"
@@ -913,7 +913,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3"
+      "starterPackVersion": "2026-12-12.2"
     },
     "name": "DBServices Portugal"
   },
@@ -926,7 +926,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3"
+      "starterPackVersion": "2026-12-12.2"
     },
     "name": "Devoteam"
   },
@@ -939,7 +939,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "token": "emma-sleep"
     },
     "name": "Emma Sleep"
@@ -953,7 +953,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "token": "farfetch"
     },
     "name": "Farfetch (Ashby)"
@@ -967,7 +967,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "token": "farfetch"
     },
     "name": "Farfetch (Lever)"
@@ -981,7 +981,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "token": "feedzai"
     },
     "name": "Feedzai"
@@ -995,7 +995,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "token": "pnlfin"
     },
     "name": "Finom"
@@ -1009,7 +1009,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "token": "flix"
     },
     "name": "Flix"
@@ -1034,7 +1034,7 @@
       "pageParam": "page",
       "pageStart": 1,
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3"
+      "starterPackVersion": "2026-12-12.2"
     },
     "name": "Hiire"
   },
@@ -1047,7 +1047,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3"
+      "starterPackVersion": "2026-12-12.2"
     },
     "name": "iLoF"
   },
@@ -1060,7 +1060,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3"
+      "starterPackVersion": "2026-12-12.2"
     },
     "name": "Inetum"
   },
@@ -1075,7 +1075,7 @@
       "query": "Portugal",
       "schemaVersion": "1.1.0",
       "site": "IQVIA",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "tenant": "iqvia"
     },
     "name": "IQVIA (Portugal)"
@@ -1098,7 +1098,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3"
+      "starterPackVersion": "2026-12-12.2"
     },
     "name": "Mercedes-Benz.io"
   },
@@ -1120,7 +1120,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3"
+      "starterPackVersion": "2026-12-12.2"
     },
     "name": "Metyis"
   },
@@ -1133,7 +1133,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3"
+      "starterPackVersion": "2026-12-12.2"
     },
     "name": "Natixis in Portugal"
   },
@@ -1146,7 +1146,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "token": "olx"
     },
     "name": "OLX"
@@ -1160,7 +1160,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "token": "pagerduty"
     },
     "name": "PagerDuty"
@@ -1176,7 +1176,7 @@
       "query": "Portugal",
       "schemaVersion": "1.1.0",
       "site": "SantanderCareers",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "tenant": "santander"
     },
     "name": "Santander (Portugal)"
@@ -1190,7 +1190,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "token": "superhuman platform inc"
     },
     "name": "Superhuman"
@@ -1204,7 +1204,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "token": "swordhealth"
     },
     "name": "Sword Health"
@@ -1218,7 +1218,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "token": "talkdesk2"
     },
     "name": "Talkdesk"
@@ -1232,7 +1232,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "token": "thorit"
     },
     "name": "Thorit"
@@ -1255,7 +1255,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3"
+      "starterPackVersion": "2026-12-12.2"
     },
     "name": "TransPerfect (Unbabel)"
   },
@@ -1268,7 +1268,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3"
+      "starterPackVersion": "2026-12-12.2"
     },
     "name": "Ubiwhere"
   },
@@ -1281,7 +1281,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "token": "veeva"
     },
     "name": "Veeva Systems"
@@ -1295,7 +1295,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "token": "vwgds"
     },
     "name": "Volkswagen Digital Solutions"
@@ -1320,7 +1320,7 @@
       "pageParam": "page",
       "pageStart": 1,
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3"
+      "starterPackVersion": "2026-12-12.2"
     },
     "name": "Axians Portugal"
   },
@@ -1344,7 +1344,7 @@
       "pageParam": "page",
       "pageStart": 1,
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3"
+      "starterPackVersion": "2026-12-12.2"
     },
     "name": "BearingPoint Portugal"
   },
@@ -1357,7 +1357,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "token": "gocardless"
     },
     "name": "GoCardless"
@@ -1371,7 +1371,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "token": "indiciumai"
     },
     "name": "Indicium AI"
@@ -1393,7 +1393,7 @@
       "maxPages": 1,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3"
+      "starterPackVersion": "2026-12-12.2"
     },
     "name": "Critical Software"
   },
@@ -1406,7 +1406,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3"
+      "starterPackVersion": "2026-12-12.2"
     },
     "name": "SIXT (Portugal)"
   },
@@ -1419,7 +1419,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "token": "zego"
     },
     "name": "Zego"
@@ -1433,7 +1433,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "token": "lokainc"
     },
     "name": "Loka"
@@ -1455,7 +1455,7 @@
       "maxPages": 1,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3"
+      "starterPackVersion": "2026-12-12.2"
     },
     "name": "Intermedia"
   },
@@ -1477,7 +1477,7 @@
       "maxPages": 500,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3"
+      "starterPackVersion": "2026-12-12.2"
     },
     "name": "IG&H Portugal"
   },
@@ -1493,7 +1493,7 @@
       "maxPages": 1,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "titleXPath": "./name",
       "urlXPath": "concat('https://mobilab-solutions-gmbh.jobs.personio.com/job/', ./id, '?language=en')"
     },
@@ -1511,7 +1511,7 @@
       "maxPages": 1,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "titleSelector": "h3",
       "urlSelector": "a[href^=\"/jobs/\"]"
     },
@@ -1531,7 +1531,7 @@
       "mode": "direct",
       "nextSelector": "ul.pagination li.last a",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "titleSelector": "a.title",
       "urlSelector": "a.title"
     },
@@ -1550,7 +1550,7 @@
       "maxPages": 1,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "titleSelector": ".lj-jobcard-static__link",
       "urlSelector": ".lj-jobcard-static__link"
     },
@@ -1569,7 +1569,7 @@
       "maxPages": 1,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "titleSelector": ".lj-jobcard-static__link",
       "urlSelector": ".lj-jobcard-static__link"
     },
@@ -1588,10 +1588,743 @@
       "maxPages": 1,
       "mode": "direct",
       "schemaVersion": "1.1.0",
-      "starterPackVersion": "2026-11-07.3",
+      "starterPackVersion": "2026-12-12.2",
       "titleSelector": ".lj-jobcard-static__link",
       "urlSelector": ".lj-jobcard-static__link"
     },
     "name": "Landing.jobs - Artificial Intelligence"
+  },
+  {
+    "adapterId": "static-css",
+    "baseUrl": "https://www.itjobs.pt/emprego?q=python",
+    "configJson": {
+      "adapterVersion": "1.1.0",
+      "companySelector": ".list-name a",
+      "detailSelector": ".content-block",
+      "expectedHost": "www.itjobs.pt",
+      "itemSelector": "ul.listing > li",
+      "locationSelector": ".list-details",
+      "maxPages": 50,
+      "mode": "direct",
+      "nextSelector": "ul.pagination li.last a",
+      "schemaVersion": "1.1.0",
+      "starterPackVersion": "2026-12-12.2",
+      "titleSelector": "a.title",
+      "urlSelector": "a.title"
+    },
+    "name": "ITJobs.pt - Python"
+  },
+  {
+    "adapterId": "static-css",
+    "baseUrl": "https://www.itjobs.pt/emprego?q=java",
+    "configJson": {
+      "adapterVersion": "1.1.0",
+      "companySelector": ".list-name a",
+      "detailSelector": ".content-block",
+      "expectedHost": "www.itjobs.pt",
+      "itemSelector": "ul.listing > li",
+      "locationSelector": ".list-details",
+      "maxPages": 50,
+      "mode": "direct",
+      "nextSelector": "ul.pagination li.last a",
+      "schemaVersion": "1.1.0",
+      "starterPackVersion": "2026-12-12.2",
+      "titleSelector": "a.title",
+      "urlSelector": "a.title"
+    },
+    "name": "ITJobs.pt - Java"
+  },
+  {
+    "adapterId": "static-css",
+    "baseUrl": "https://www.itjobs.pt/emprego?q=sql",
+    "configJson": {
+      "adapterVersion": "1.1.0",
+      "companySelector": ".list-name a",
+      "detailSelector": ".content-block",
+      "expectedHost": "www.itjobs.pt",
+      "itemSelector": "ul.listing > li",
+      "locationSelector": ".list-details",
+      "maxPages": 50,
+      "mode": "direct",
+      "nextSelector": "ul.pagination li.last a",
+      "schemaVersion": "1.1.0",
+      "starterPackVersion": "2026-12-12.2",
+      "titleSelector": "a.title",
+      "urlSelector": "a.title"
+    },
+    "name": "ITJobs.pt - SQL"
+  },
+  {
+    "adapterId": "static-css",
+    "baseUrl": "https://www.itjobs.pt/emprego?q=excel",
+    "configJson": {
+      "adapterVersion": "1.1.0",
+      "companySelector": ".list-name a",
+      "detailSelector": ".content-block",
+      "expectedHost": "www.itjobs.pt",
+      "itemSelector": "ul.listing > li",
+      "locationSelector": ".list-details",
+      "maxPages": 50,
+      "mode": "direct",
+      "nextSelector": "ul.pagination li.last a",
+      "schemaVersion": "1.1.0",
+      "starterPackVersion": "2026-12-12.2",
+      "titleSelector": "a.title",
+      "urlSelector": "a.title"
+    },
+    "name": "ITJobs.pt - Excel"
+  },
+  {
+    "adapterId": "static-css",
+    "baseUrl": "https://www.itjobs.pt/emprego?q=devops",
+    "configJson": {
+      "adapterVersion": "1.1.0",
+      "companySelector": ".list-name a",
+      "detailSelector": ".content-block",
+      "expectedHost": "www.itjobs.pt",
+      "itemSelector": "ul.listing > li",
+      "locationSelector": ".list-details",
+      "maxPages": 50,
+      "mode": "direct",
+      "nextSelector": "ul.pagination li.last a",
+      "schemaVersion": "1.1.0",
+      "starterPackVersion": "2026-12-12.2",
+      "titleSelector": "a.title",
+      "urlSelector": "a.title"
+    },
+    "name": "ITJobs.pt - DevOps"
+  },
+  {
+    "adapterId": "static-css",
+    "baseUrl": "https://www.itjobs.pt/emprego?q=mlops",
+    "configJson": {
+      "adapterVersion": "1.1.0",
+      "companySelector": ".list-name a",
+      "detailSelector": ".content-block",
+      "expectedHost": "www.itjobs.pt",
+      "itemSelector": "ul.listing > li",
+      "locationSelector": ".list-details",
+      "maxPages": 50,
+      "mode": "direct",
+      "nextSelector": "ul.pagination li.last a",
+      "schemaVersion": "1.1.0",
+      "starterPackVersion": "2026-12-12.2",
+      "titleSelector": "a.title",
+      "urlSelector": "a.title"
+    },
+    "name": "ITJobs.pt - MLOps"
+  },
+  {
+    "adapterId": "static-css",
+    "baseUrl": "https://www.itjobs.pt/emprego?q=machine%20learning",
+    "configJson": {
+      "adapterVersion": "1.1.0",
+      "companySelector": ".list-name a",
+      "detailSelector": ".content-block",
+      "expectedHost": "www.itjobs.pt",
+      "itemSelector": "ul.listing > li",
+      "locationSelector": ".list-details",
+      "maxPages": 50,
+      "mode": "direct",
+      "nextSelector": "ul.pagination li.last a",
+      "schemaVersion": "1.1.0",
+      "starterPackVersion": "2026-12-12.2",
+      "titleSelector": "a.title",
+      "urlSelector": "a.title"
+    },
+    "name": "ITJobs.pt - Machine Learning"
+  },
+  {
+    "adapterId": "static-css",
+    "baseUrl": "https://www.itjobs.pt/emprego?q=data%20science",
+    "configJson": {
+      "adapterVersion": "1.1.0",
+      "companySelector": ".list-name a",
+      "detailSelector": ".content-block",
+      "expectedHost": "www.itjobs.pt",
+      "itemSelector": "ul.listing > li",
+      "locationSelector": ".list-details",
+      "maxPages": 50,
+      "mode": "direct",
+      "nextSelector": "ul.pagination li.last a",
+      "schemaVersion": "1.1.0",
+      "starterPackVersion": "2026-12-12.2",
+      "titleSelector": "a.title",
+      "urlSelector": "a.title"
+    },
+    "name": "ITJobs.pt - Data Science"
+  },
+  {
+    "adapterId": "static-css",
+    "baseUrl": "https://www.itjobs.pt/emprego?q=data%20scientist",
+    "configJson": {
+      "adapterVersion": "1.1.0",
+      "companySelector": ".list-name a",
+      "detailSelector": ".content-block",
+      "expectedHost": "www.itjobs.pt",
+      "itemSelector": "ul.listing > li",
+      "locationSelector": ".list-details",
+      "maxPages": 50,
+      "mode": "direct",
+      "nextSelector": "ul.pagination li.last a",
+      "schemaVersion": "1.1.0",
+      "starterPackVersion": "2026-12-12.2",
+      "titleSelector": "a.title",
+      "urlSelector": "a.title"
+    },
+    "name": "ITJobs.pt - Data Scientist"
+  },
+  {
+    "adapterId": "static-css",
+    "baseUrl": "https://www.itjobs.pt/emprego?q=data%20engineer",
+    "configJson": {
+      "adapterVersion": "1.1.0",
+      "companySelector": ".list-name a",
+      "detailSelector": ".content-block",
+      "expectedHost": "www.itjobs.pt",
+      "itemSelector": "ul.listing > li",
+      "locationSelector": ".list-details",
+      "maxPages": 50,
+      "mode": "direct",
+      "nextSelector": "ul.pagination li.last a",
+      "schemaVersion": "1.1.0",
+      "starterPackVersion": "2026-12-12.2",
+      "titleSelector": "a.title",
+      "urlSelector": "a.title"
+    },
+    "name": "ITJobs.pt - Data Engineer"
+  },
+  {
+    "adapterId": "static-css",
+    "baseUrl": "https://www.itjobs.pt/emprego?q=data%20analyst",
+    "configJson": {
+      "adapterVersion": "1.1.0",
+      "companySelector": ".list-name a",
+      "detailSelector": ".content-block",
+      "expectedHost": "www.itjobs.pt",
+      "itemSelector": "ul.listing > li",
+      "locationSelector": ".list-details",
+      "maxPages": 50,
+      "mode": "direct",
+      "nextSelector": "ul.pagination li.last a",
+      "schemaVersion": "1.1.0",
+      "starterPackVersion": "2026-12-12.2",
+      "titleSelector": "a.title",
+      "urlSelector": "a.title"
+    },
+    "name": "ITJobs.pt - Data Analyst"
+  },
+  {
+    "adapterId": "static-css",
+    "baseUrl": "https://www.itjobs.pt/emprego?q=ai%20engineer",
+    "configJson": {
+      "adapterVersion": "1.1.0",
+      "companySelector": ".list-name a",
+      "detailSelector": ".content-block",
+      "expectedHost": "www.itjobs.pt",
+      "itemSelector": "ul.listing > li",
+      "locationSelector": ".list-details",
+      "maxPages": 50,
+      "mode": "direct",
+      "nextSelector": "ul.pagination li.last a",
+      "schemaVersion": "1.1.0",
+      "starterPackVersion": "2026-12-12.2",
+      "titleSelector": "a.title",
+      "urlSelector": "a.title"
+    },
+    "name": "ITJobs.pt - AI Engineer"
+  },
+  {
+    "adapterId": "static-css",
+    "baseUrl": "https://www.itjobs.pt/emprego?q=business%20intelligence",
+    "configJson": {
+      "adapterVersion": "1.1.0",
+      "companySelector": ".list-name a",
+      "detailSelector": ".content-block",
+      "expectedHost": "www.itjobs.pt",
+      "itemSelector": "ul.listing > li",
+      "locationSelector": ".list-details",
+      "maxPages": 50,
+      "mode": "direct",
+      "nextSelector": "ul.pagination li.last a",
+      "schemaVersion": "1.1.0",
+      "starterPackVersion": "2026-12-12.2",
+      "titleSelector": "a.title",
+      "urlSelector": "a.title"
+    },
+    "name": "ITJobs.pt - Business Intelligence"
+  },
+  {
+    "adapterId": "static-css",
+    "baseUrl": "https://www.itjobs.pt/emprego?q=power%20bi",
+    "configJson": {
+      "adapterVersion": "1.1.0",
+      "companySelector": ".list-name a",
+      "detailSelector": ".content-block",
+      "expectedHost": "www.itjobs.pt",
+      "itemSelector": "ul.listing > li",
+      "locationSelector": ".list-details",
+      "maxPages": 50,
+      "mode": "direct",
+      "nextSelector": "ul.pagination li.last a",
+      "schemaVersion": "1.1.0",
+      "starterPackVersion": "2026-12-12.2",
+      "titleSelector": "a.title",
+      "urlSelector": "a.title"
+    },
+    "name": "ITJobs.pt - Power BI"
+  },
+  {
+    "adapterId": "static-css",
+    "baseUrl": "https://www.itjobs.pt/emprego?q=big%20data",
+    "configJson": {
+      "adapterVersion": "1.1.0",
+      "companySelector": ".list-name a",
+      "detailSelector": ".content-block",
+      "expectedHost": "www.itjobs.pt",
+      "itemSelector": "ul.listing > li",
+      "locationSelector": ".list-details",
+      "maxPages": 50,
+      "mode": "direct",
+      "nextSelector": "ul.pagination li.last a",
+      "schemaVersion": "1.1.0",
+      "starterPackVersion": "2026-12-12.2",
+      "titleSelector": "a.title",
+      "urlSelector": "a.title"
+    },
+    "name": "ITJobs.pt - Big Data"
+  },
+  {
+    "adapterId": "static-css",
+    "baseUrl": "https://www.itjobs.pt/emprego?q=spark",
+    "configJson": {
+      "adapterVersion": "1.1.0",
+      "companySelector": ".list-name a",
+      "detailSelector": ".content-block",
+      "expectedHost": "www.itjobs.pt",
+      "itemSelector": "ul.listing > li",
+      "locationSelector": ".list-details",
+      "maxPages": 50,
+      "mode": "direct",
+      "nextSelector": "ul.pagination li.last a",
+      "schemaVersion": "1.1.0",
+      "starterPackVersion": "2026-12-12.2",
+      "titleSelector": "a.title",
+      "urlSelector": "a.title"
+    },
+    "name": "ITJobs.pt - Spark"
+  },
+  {
+    "adapterId": "static-css",
+    "baseUrl": "https://www.itjobs.pt/emprego?q=databricks",
+    "configJson": {
+      "adapterVersion": "1.1.0",
+      "companySelector": ".list-name a",
+      "detailSelector": ".content-block",
+      "expectedHost": "www.itjobs.pt",
+      "itemSelector": "ul.listing > li",
+      "locationSelector": ".list-details",
+      "maxPages": 50,
+      "mode": "direct",
+      "nextSelector": "ul.pagination li.last a",
+      "schemaVersion": "1.1.0",
+      "starterPackVersion": "2026-12-12.2",
+      "titleSelector": "a.title",
+      "urlSelector": "a.title"
+    },
+    "name": "ITJobs.pt - Databricks"
+  },
+  {
+    "adapterId": "static-css",
+    "baseUrl": "https://landing.jobs/jobs/in/portugal/for/python",
+    "configJson": {
+      "adapterVersion": "1.1.0",
+      "companySelector": ".lj-jobcard-static__company",
+      "detailSelector": "#job-summary-content",
+      "expectedHost": "landing.jobs",
+      "itemSelector": "article.lj-jobcard-static",
+      "locationSelector": ".lj-jobcard-static__location",
+      "maxPages": 1,
+      "mode": "direct",
+      "schemaVersion": "1.1.0",
+      "starterPackVersion": "2026-12-12.2",
+      "titleSelector": ".lj-jobcard-static__link",
+      "urlSelector": ".lj-jobcard-static__link"
+    },
+    "name": "Landing.jobs - Python"
+  },
+  {
+    "adapterId": "static-css",
+    "baseUrl": "https://landing.jobs/jobs/in/portugal/for/java",
+    "configJson": {
+      "adapterVersion": "1.1.0",
+      "companySelector": ".lj-jobcard-static__company",
+      "detailSelector": "#job-summary-content",
+      "expectedHost": "landing.jobs",
+      "itemSelector": "article.lj-jobcard-static",
+      "locationSelector": ".lj-jobcard-static__location",
+      "maxPages": 1,
+      "mode": "direct",
+      "schemaVersion": "1.1.0",
+      "starterPackVersion": "2026-12-12.2",
+      "titleSelector": ".lj-jobcard-static__link",
+      "urlSelector": ".lj-jobcard-static__link"
+    },
+    "name": "Landing.jobs - Java"
+  },
+  {
+    "adapterId": "static-css",
+    "baseUrl": "https://landing.jobs/jobs/in/portugal/for/sql",
+    "configJson": {
+      "adapterVersion": "1.1.0",
+      "companySelector": ".lj-jobcard-static__company",
+      "detailSelector": "#job-summary-content",
+      "expectedHost": "landing.jobs",
+      "itemSelector": "article.lj-jobcard-static",
+      "locationSelector": ".lj-jobcard-static__location",
+      "maxPages": 1,
+      "mode": "direct",
+      "schemaVersion": "1.1.0",
+      "starterPackVersion": "2026-12-12.2",
+      "titleSelector": ".lj-jobcard-static__link",
+      "urlSelector": ".lj-jobcard-static__link"
+    },
+    "name": "Landing.jobs - SQL"
+  },
+  {
+    "adapterId": "static-css",
+    "baseUrl": "https://landing.jobs/jobs/in/portugal/for/devops",
+    "configJson": {
+      "adapterVersion": "1.1.0",
+      "companySelector": ".lj-jobcard-static__company",
+      "detailSelector": "#job-summary-content",
+      "expectedHost": "landing.jobs",
+      "itemSelector": "article.lj-jobcard-static",
+      "locationSelector": ".lj-jobcard-static__location",
+      "maxPages": 1,
+      "mode": "direct",
+      "schemaVersion": "1.1.0",
+      "starterPackVersion": "2026-12-12.2",
+      "titleSelector": ".lj-jobcard-static__link",
+      "urlSelector": ".lj-jobcard-static__link"
+    },
+    "name": "Landing.jobs - DevOps"
+  },
+  {
+    "adapterId": "static-css",
+    "baseUrl": "https://landing.jobs/jobs/in/portugal/for/mlops",
+    "configJson": {
+      "adapterVersion": "1.1.0",
+      "companySelector": ".lj-jobcard-static__company",
+      "detailSelector": "#job-summary-content",
+      "expectedHost": "landing.jobs",
+      "itemSelector": "article.lj-jobcard-static",
+      "locationSelector": ".lj-jobcard-static__location",
+      "maxPages": 1,
+      "mode": "direct",
+      "schemaVersion": "1.1.0",
+      "starterPackVersion": "2026-12-12.2",
+      "titleSelector": ".lj-jobcard-static__link",
+      "urlSelector": ".lj-jobcard-static__link"
+    },
+    "name": "Landing.jobs - MLOps"
+  },
+  {
+    "adapterId": "json",
+    "baseUrl": "https://jobicy.com/api/v2/remote-jobs?count=100&geo=europe&industry=data-science",
+    "configJson": {
+      "adapterVersion": "1.1.0",
+      "expectedHost": "jobicy.com",
+      "fieldMap": {
+        "company": "companyName",
+        "description": "jobDescription",
+        "externalId": "id",
+        "location": "jobGeo",
+        "postedAt": "pubDate",
+        "title": "jobTitle",
+        "url": "url"
+      },
+      "itemsPath": "jobs",
+      "mode": "direct",
+      "schemaVersion": "1.1.0",
+      "starterPackVersion": "2026-12-12.2"
+    },
+    "name": "Jobicy - Data science (remote, Europe)"
+  },
+  {
+    "adapterId": "static-css",
+    "baseUrl": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=data%20scientist&location=Portugal&geoId=100364837&f_TPR=r2592000&start=0",
+    "configJson": {
+      "adapterVersion": "1.1.0",
+      "companySelector": ".base-search-card__subtitle",
+      "detailSelector": ".show-more-less-html__markup",
+      "expectedHost": "www.linkedin.com",
+      "itemSelector": "li",
+      "locationSelector": ".job-search-card__location",
+      "maxPages": 100,
+      "mode": "direct",
+      "pageParam": "start",
+      "pageStep": 10,
+      "requestDelayMs": 3000,
+      "schemaVersion": "1.1.0",
+      "starterPackVersion": "2026-12-12.2",
+      "stripUrlQuery": true,
+      "titleSelector": ".base-search-card__title",
+      "urlSelector": "a.base-card__full-link"
+    },
+    "name": "LinkedIn - Data Scientist (Portugal)"
+  },
+  {
+    "adapterId": "static-css",
+    "baseUrl": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=machine%20learning%20engineer&location=Portugal&geoId=100364837&f_TPR=r2592000&start=0",
+    "configJson": {
+      "adapterVersion": "1.1.0",
+      "companySelector": ".base-search-card__subtitle",
+      "detailSelector": ".show-more-less-html__markup",
+      "expectedHost": "www.linkedin.com",
+      "itemSelector": "li",
+      "locationSelector": ".job-search-card__location",
+      "maxPages": 100,
+      "mode": "direct",
+      "pageParam": "start",
+      "pageStep": 10,
+      "requestDelayMs": 3000,
+      "schemaVersion": "1.1.0",
+      "starterPackVersion": "2026-12-12.2",
+      "stripUrlQuery": true,
+      "titleSelector": ".base-search-card__title",
+      "urlSelector": "a.base-card__full-link"
+    },
+    "name": "LinkedIn - Machine Learning Engineer (Portugal)"
+  },
+  {
+    "adapterId": "static-css",
+    "baseUrl": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=AI%20engineer&location=Portugal&geoId=100364837&f_TPR=r2592000&start=0",
+    "configJson": {
+      "adapterVersion": "1.1.0",
+      "companySelector": ".base-search-card__subtitle",
+      "detailSelector": ".show-more-less-html__markup",
+      "expectedHost": "www.linkedin.com",
+      "itemSelector": "li",
+      "locationSelector": ".job-search-card__location",
+      "maxPages": 100,
+      "mode": "direct",
+      "pageParam": "start",
+      "pageStep": 10,
+      "requestDelayMs": 3000,
+      "schemaVersion": "1.1.0",
+      "starterPackVersion": "2026-12-12.2",
+      "stripUrlQuery": true,
+      "titleSelector": ".base-search-card__title",
+      "urlSelector": "a.base-card__full-link"
+    },
+    "name": "LinkedIn - AI Engineer (Portugal)"
+  },
+  {
+    "adapterId": "static-css",
+    "baseUrl": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=MLOps&location=Portugal&geoId=100364837&f_TPR=r2592000&start=0",
+    "configJson": {
+      "adapterVersion": "1.1.0",
+      "companySelector": ".base-search-card__subtitle",
+      "detailSelector": ".show-more-less-html__markup",
+      "expectedHost": "www.linkedin.com",
+      "itemSelector": "li",
+      "locationSelector": ".job-search-card__location",
+      "maxPages": 100,
+      "mode": "direct",
+      "pageParam": "start",
+      "pageStep": 10,
+      "requestDelayMs": 3000,
+      "schemaVersion": "1.1.0",
+      "starterPackVersion": "2026-12-12.2",
+      "stripUrlQuery": true,
+      "titleSelector": ".base-search-card__title",
+      "urlSelector": "a.base-card__full-link"
+    },
+    "name": "LinkedIn - MLOps (Portugal)"
+  },
+  {
+    "adapterId": "static-css",
+    "baseUrl": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=data%20engineer&location=Portugal&geoId=100364837&f_TPR=r2592000&start=0",
+    "configJson": {
+      "adapterVersion": "1.1.0",
+      "companySelector": ".base-search-card__subtitle",
+      "detailSelector": ".show-more-less-html__markup",
+      "expectedHost": "www.linkedin.com",
+      "itemSelector": "li",
+      "locationSelector": ".job-search-card__location",
+      "maxPages": 100,
+      "mode": "direct",
+      "pageParam": "start",
+      "pageStep": 10,
+      "requestDelayMs": 3000,
+      "schemaVersion": "1.1.0",
+      "starterPackVersion": "2026-12-12.2",
+      "stripUrlQuery": true,
+      "titleSelector": ".base-search-card__title",
+      "urlSelector": "a.base-card__full-link"
+    },
+    "name": "LinkedIn - Data Engineer (Portugal)"
+  },
+  {
+    "adapterId": "static-css",
+    "baseUrl": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=data%20analyst&location=Portugal&geoId=100364837&f_TPR=r2592000&start=0",
+    "configJson": {
+      "adapterVersion": "1.1.0",
+      "companySelector": ".base-search-card__subtitle",
+      "detailSelector": ".show-more-less-html__markup",
+      "expectedHost": "www.linkedin.com",
+      "itemSelector": "li",
+      "locationSelector": ".job-search-card__location",
+      "maxPages": 100,
+      "mode": "direct",
+      "pageParam": "start",
+      "pageStep": 10,
+      "requestDelayMs": 3000,
+      "schemaVersion": "1.1.0",
+      "starterPackVersion": "2026-12-12.2",
+      "stripUrlQuery": true,
+      "titleSelector": ".base-search-card__title",
+      "urlSelector": "a.base-card__full-link"
+    },
+    "name": "LinkedIn - Data Analyst (Portugal)"
+  },
+  {
+    "adapterId": "static-css",
+    "baseUrl": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=python&location=Portugal&geoId=100364837&f_TPR=r2592000&start=0",
+    "configJson": {
+      "adapterVersion": "1.1.0",
+      "companySelector": ".base-search-card__subtitle",
+      "detailSelector": ".show-more-less-html__markup",
+      "expectedHost": "www.linkedin.com",
+      "itemSelector": "li",
+      "locationSelector": ".job-search-card__location",
+      "maxPages": 100,
+      "mode": "direct",
+      "pageParam": "start",
+      "pageStep": 10,
+      "requestDelayMs": 3000,
+      "schemaVersion": "1.1.0",
+      "starterPackVersion": "2026-12-12.2",
+      "stripUrlQuery": true,
+      "titleSelector": ".base-search-card__title",
+      "urlSelector": "a.base-card__full-link"
+    },
+    "name": "LinkedIn - Python (Portugal)"
+  },
+  {
+    "adapterId": "static-css",
+    "baseUrl": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=java&location=Portugal&geoId=100364837&f_TPR=r2592000&start=0",
+    "configJson": {
+      "adapterVersion": "1.1.0",
+      "companySelector": ".base-search-card__subtitle",
+      "detailSelector": ".show-more-less-html__markup",
+      "expectedHost": "www.linkedin.com",
+      "itemSelector": "li",
+      "locationSelector": ".job-search-card__location",
+      "maxPages": 100,
+      "mode": "direct",
+      "pageParam": "start",
+      "pageStep": 10,
+      "requestDelayMs": 3000,
+      "schemaVersion": "1.1.0",
+      "starterPackVersion": "2026-12-12.2",
+      "stripUrlQuery": true,
+      "titleSelector": ".base-search-card__title",
+      "urlSelector": "a.base-card__full-link"
+    },
+    "name": "LinkedIn - Java (Portugal)"
+  },
+  {
+    "adapterId": "static-css",
+    "baseUrl": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=SQL&location=Portugal&geoId=100364837&f_TPR=r2592000&start=0",
+    "configJson": {
+      "adapterVersion": "1.1.0",
+      "companySelector": ".base-search-card__subtitle",
+      "detailSelector": ".show-more-less-html__markup",
+      "expectedHost": "www.linkedin.com",
+      "itemSelector": "li",
+      "locationSelector": ".job-search-card__location",
+      "maxPages": 100,
+      "mode": "direct",
+      "pageParam": "start",
+      "pageStep": 10,
+      "requestDelayMs": 3000,
+      "schemaVersion": "1.1.0",
+      "starterPackVersion": "2026-12-12.2",
+      "stripUrlQuery": true,
+      "titleSelector": ".base-search-card__title",
+      "urlSelector": "a.base-card__full-link"
+    },
+    "name": "LinkedIn - SQL (Portugal)"
+  },
+  {
+    "adapterId": "static-css",
+    "baseUrl": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=excel&location=Portugal&geoId=100364837&f_TPR=r604800&start=0",
+    "configJson": {
+      "adapterVersion": "1.1.0",
+      "companySelector": ".base-search-card__subtitle",
+      "detailSelector": ".show-more-less-html__markup",
+      "expectedHost": "www.linkedin.com",
+      "itemSelector": "li",
+      "locationSelector": ".job-search-card__location",
+      "maxPages": 100,
+      "mode": "direct",
+      "pageParam": "start",
+      "pageStep": 10,
+      "requestDelayMs": 3000,
+      "schemaVersion": "1.1.0",
+      "starterPackVersion": "2026-12-12.2",
+      "stripUrlQuery": true,
+      "titleSelector": ".base-search-card__title",
+      "urlSelector": "a.base-card__full-link"
+    },
+    "name": "LinkedIn - Excel (Portugal)"
+  },
+  {
+    "adapterId": "static-css",
+    "baseUrl": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=devops&location=Portugal&geoId=100364837&f_TPR=r2592000&start=0",
+    "configJson": {
+      "adapterVersion": "1.1.0",
+      "companySelector": ".base-search-card__subtitle",
+      "detailSelector": ".show-more-less-html__markup",
+      "expectedHost": "www.linkedin.com",
+      "itemSelector": "li",
+      "locationSelector": ".job-search-card__location",
+      "maxPages": 100,
+      "mode": "direct",
+      "pageParam": "start",
+      "pageStep": 10,
+      "requestDelayMs": 3000,
+      "schemaVersion": "1.1.0",
+      "starterPackVersion": "2026-12-12.2",
+      "stripUrlQuery": true,
+      "titleSelector": ".base-search-card__title",
+      "urlSelector": "a.base-card__full-link"
+    },
+    "name": "LinkedIn - DevOps (Portugal)"
+  },
+  {
+    "adapterId": "static-css",
+    "baseUrl": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=business%20intelligence&location=Portugal&geoId=100364837&f_TPR=r2592000&start=0",
+    "configJson": {
+      "adapterVersion": "1.1.0",
+      "companySelector": ".base-search-card__subtitle",
+      "detailSelector": ".show-more-less-html__markup",
+      "expectedHost": "www.linkedin.com",
+      "itemSelector": "li",
+      "locationSelector": ".job-search-card__location",
+      "maxPages": 100,
+      "mode": "direct",
+      "pageParam": "start",
+      "pageStep": 10,
+      "requestDelayMs": 3000,
+      "schemaVersion": "1.1.0",
+      "starterPackVersion": "2026-12-12.2",
+      "stripUrlQuery": true,
+      "titleSelector": ".base-search-card__title",
+      "urlSelector": "a.base-card__full-link"
+    },
+    "name": "LinkedIn - Business Intelligence (Portugal)"
   }
 ]

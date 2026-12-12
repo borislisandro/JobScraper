@@ -1,0 +1,367 @@
+{
+ "schemaVersion": 1,
+ "name": "ITJobs.pt - Data Engineer",
+ "level": "full",
+ "ok": true,
+ "startedAt": "2026-12-12T20:25:43.840Z",
+ "finishedAt": "2026-12-12T20:26:02.098Z",
+ "source": {
+  "id": "00000000-0000-4000-8000-0000000001a9",
+  "name": "ITJobs.pt - Data Engineer",
+  "baseUrl": "https://www.itjobs.pt/emprego?q=data%20engineer",
+  "adapterId": "static-css",
+  "kind": "active",
+  "robotsOverride": true,
+  "allowPrivateNetwork": false,
+  "configJson": {
+   "itemSelector": "ul.listing > li",
+   "titleSelector": "a.title",
+   "urlSelector": "a.title",
+   "companySelector": ".list-name a",
+   "locationSelector": ".list-details",
+   "nextSelector": "ul.pagination li.last a",
+   "maxPages": 50,
+   "expectedHost": "www.itjobs.pt",
+   "detailSelector": ".content-block"
+  }
+ },
+ "codeHashes": {
+  "worker.mjs": "cc8142d798c177663a5b3b8e70d90cf4633edb9970f0a6fb85566d5b481b5365",
+  "adapters.mjs": "616c605a54471f495ec68ef96201e14c5a1dbc8a99b047c7f06e33501c6cf99d",
+  "company-adapters.mjs": "e3a825478d014e16e024b3412fc493f97fef8612072577a825099d9ba3cb30bc",
+  "request-policy.mjs": "10f89849bf692c6b6c8c9cf67369d37888d4e8a9725f0cf3cd7fdf8e6f7ee697",
+  "browser-proxy.mjs": "ecd0ad4957f58e7bf42840c3a35c1725f4f9d8fa28b96a710d815521b6d8d13f"
+ },
+ "listing": {
+  "terminal": {
+   "protocolVersion": 1,
+   "event": "completed",
+   "runId": "00000000-0000-4000-8000-0000000001a9",
+   "payload": {
+    "command": "scrape_source",
+    "complete": true,
+    "discovered": 120,
+    "persisted": 120,
+    "skipped": 0,
+    "filtered": 0,
+    "requests": 8,
+    "boardTotal": 120,
+    "boardTotalExact": true,
+    "mode": "direct",
+    "warnings": [],
+    "timingMs": 16000,
+    "pages": 8,
+    "performance": {
+     "version": 1,
+     "worker": {
+      "totalMs": 16001,
+      "bucketsMs": {
+       "setup": 1,
+       "urlGuard": 12,
+       "pacing": 13544,
+       "backoff": 0,
+       "response": 2215,
+       "body": 16,
+       "browser": 0,
+       "adapterOther": 212,
+       "emit": 1
+      },
+      "requestsByKind": {
+       "robots": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "listing": {
+        "count": 8,
+        "pacingMs": 13544,
+        "backoffMs": 0,
+        "responseMs": 2215,
+        "bodyMs": 16
+       },
+       "detail": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "token": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "probe": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "other": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       }
+      },
+      "retries": 0,
+      "redirects": 0
+     }
+    }
+   }
+  },
+  "jobs": 120,
+  "uniqueIdentities": 120,
+  "uniqueHashes": 120,
+  "samples": [
+   {
+    "externalId": "15d6a3d8a508c3c36d50589510b2c1b4b5363e4c0febd7bcdaaa47020ace70da",
+    "title": "Data Engineer",
+    "company": "YellowIpe",
+    "location": "Lisboa Híbrido",
+    "postedAt": null,
+    "canonicalUrl": "https://www.itjobs.pt/oferta/519190/data-engineer",
+    "applyUrl": "https://www.itjobs.pt/oferta/519190/data-engineer",
+    "descriptionStatus": "pending",
+    "descriptionChars": 0
+   },
+   {
+    "externalId": "60ec520b722101c270967949b7610412f5ace9e4d76913f11151eb9dd7b89a34",
+    "title": "QA Engineer – Test Automation",
+    "company": "Withus",
+    "location": "Aveiro Híbrido",
+    "postedAt": null,
+    "canonicalUrl": "https://www.itjobs.pt/oferta/519908/qa-engineer-test-automation",
+    "applyUrl": "https://www.itjobs.pt/oferta/519908/qa-engineer-test-automation",
+    "descriptionStatus": "pending",
+    "descriptionChars": 0
+   },
+   {
+    "externalId": "a3932e3c6827cc182e8572b4d739163fe0c5e8e2dfe8b0ca4e36e56998cbfb93",
+    "title": "Senior System Administrator",
+    "company": "EMDYN",
+    "location": "Remoto",
+    "postedAt": null,
+    "canonicalUrl": "https://www.itjobs.pt/oferta/519540/senior-system-administrator",
+    "applyUrl": "https://www.itjobs.pt/oferta/519540/senior-system-administrator",
+    "descriptionStatus": "pending",
+    "descriptionChars": 0
+   }
+  ],
+  "warnings": [
+   {
+    "code": "robots_override",
+    "message": "Saved per-source robots override is active."
+   }
+  ]
+ },
+ "details": {
+  "terminal": {
+   "protocolVersion": 1,
+   "event": "completed",
+   "runId": "00000000-0000-4000-8000-0000000001a9",
+   "payload": {
+    "completed": 3,
+    "failed": 0,
+    "complete": true,
+    "mode": "enrichment",
+    "requests": 3,
+    "timingMs": 1512,
+    "performance": {
+     "version": 1,
+     "worker": {
+      "totalMs": 1512,
+      "bucketsMs": {
+       "setup": 1,
+       "urlGuard": 8,
+       "pacing": 924,
+       "backoff": 0,
+       "response": 442,
+       "body": 7,
+       "browser": 0,
+       "adapterOther": 130,
+       "emit": 0
+      },
+      "requestsByKind": {
+       "robots": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "listing": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "detail": {
+        "count": 3,
+        "pacingMs": 924,
+        "backoffMs": 0,
+        "responseMs": 442,
+        "bodyMs": 7
+       },
+       "token": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "probe": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "other": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       }
+      },
+      "retries": 0,
+      "redirects": 0
+     }
+    }
+   }
+  },
+  "samples": [
+   {
+    "externalId": "15d6a3d8a508c3c36d50589510b2c1b4b5363e4c0febd7bcdaaa47020ace70da",
+    "title": "Data Engineer",
+    "company": "YellowIpe",
+    "location": "Lisboa Híbrido",
+    "postedAt": null,
+    "canonicalUrl": "https://www.itjobs.pt/oferta/519190/data-engineer",
+    "applyUrl": "https://www.itjobs.pt/oferta/519190/data-engineer",
+    "descriptionStatus": "complete",
+    "descriptionChars": 2840
+   },
+   {
+    "externalId": "60ec520b722101c270967949b7610412f5ace9e4d76913f11151eb9dd7b89a34",
+    "title": "QA Engineer – Test Automation",
+    "company": "Withus",
+    "location": "Aveiro Híbrido",
+    "postedAt": null,
+    "canonicalUrl": "https://www.itjobs.pt/oferta/519908/qa-engineer-test-automation",
+    "applyUrl": "https://www.itjobs.pt/oferta/519908/qa-engineer-test-automation",
+    "descriptionStatus": "complete",
+    "descriptionChars": 2522
+   },
+   {
+    "externalId": "a3932e3c6827cc182e8572b4d739163fe0c5e8e2dfe8b0ca4e36e56998cbfb93",
+    "title": "Senior System Administrator",
+    "company": "EMDYN",
+    "location": "Remoto",
+    "postedAt": null,
+    "canonicalUrl": "https://www.itjobs.pt/oferta/519540/senior-system-administrator",
+    "applyUrl": "https://www.itjobs.pt/oferta/519540/senior-system-administrator",
+    "descriptionStatus": "complete",
+    "descriptionChars": 2507
+   }
+  ],
+  "warnings": [
+   {
+    "code": "robots_override",
+    "message": "Saved per-source robots override is active."
+   }
+  ]
+ },
+ "warm": {
+  "terminal": {
+   "protocolVersion": 1,
+   "event": "completed",
+   "runId": "00000000-0000-4000-8000-0000000001a9",
+   "payload": {
+    "complete": true,
+    "mode": "check",
+    "boardTotal": null,
+    "boardTotalExact": false,
+    "fresh": 0,
+    "discovered": 16,
+    "requests": 1,
+    "skipped": 16,
+    "filtered": 0,
+    "warnings": [],
+    "timingMs": 544,
+    "performance": {
+     "version": 1,
+     "worker": {
+      "totalMs": 544,
+      "bucketsMs": {
+       "setup": 1,
+       "urlGuard": 5,
+       "pacing": 0,
+       "backoff": 0,
+       "response": 394,
+       "body": 5,
+       "browser": 0,
+       "adapterOther": 140,
+       "emit": 0
+      },
+      "requestsByKind": {
+       "robots": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "listing": {
+        "count": 1,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 394,
+        "bodyMs": 5
+       },
+       "detail": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "token": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "probe": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "other": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       }
+      },
+      "retries": 0,
+      "redirects": 0
+     }
+    }
+   }
+  }
+ },
+ "errors": []
+}

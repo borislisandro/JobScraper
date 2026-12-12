@@ -1,0 +1,366 @@
+{
+ "schemaVersion": 1,
+ "name": "Landing.jobs - SQL",
+ "level": "full",
+ "ok": true,
+ "startedAt": "2026-12-12T20:24:08.658Z",
+ "finishedAt": "2026-12-12T20:24:11.325Z",
+ "source": {
+  "id": "00000000-0000-4000-8000-0000000001b3",
+  "name": "Landing.jobs - SQL",
+  "baseUrl": "https://landing.jobs/jobs/in/portugal/for/sql",
+  "adapterId": "static-css",
+  "kind": "active",
+  "robotsOverride": true,
+  "allowPrivateNetwork": false,
+  "configJson": {
+   "itemSelector": "article.lj-jobcard-static",
+   "titleSelector": ".lj-jobcard-static__link",
+   "urlSelector": ".lj-jobcard-static__link",
+   "companySelector": ".lj-jobcard-static__company",
+   "locationSelector": ".lj-jobcard-static__location",
+   "maxPages": 1,
+   "expectedHost": "landing.jobs",
+   "detailSelector": "#job-summary-content"
+  }
+ },
+ "codeHashes": {
+  "worker.mjs": "cc8142d798c177663a5b3b8e70d90cf4633edb9970f0a6fb85566d5b481b5365",
+  "adapters.mjs": "616c605a54471f495ec68ef96201e14c5a1dbc8a99b047c7f06e33501c6cf99d",
+  "company-adapters.mjs": "e3a825478d014e16e024b3412fc493f97fef8612072577a825099d9ba3cb30bc",
+  "request-policy.mjs": "10f89849bf692c6b6c8c9cf67369d37888d4e8a9725f0cf3cd7fdf8e6f7ee697",
+  "browser-proxy.mjs": "ecd0ad4957f58e7bf42840c3a35c1725f4f9d8fa28b96a710d815521b6d8d13f"
+ },
+ "listing": {
+  "terminal": {
+   "protocolVersion": 1,
+   "event": "completed",
+   "runId": "00000000-0000-4000-8000-0000000001b3",
+   "payload": {
+    "command": "scrape_source",
+    "complete": true,
+    "discovered": 11,
+    "persisted": 11,
+    "skipped": 0,
+    "filtered": 0,
+    "requests": 1,
+    "boardTotal": 11,
+    "boardTotalExact": true,
+    "mode": "direct",
+    "warnings": [],
+    "timingMs": 589,
+    "pages": 1,
+    "performance": {
+     "version": 1,
+     "worker": {
+      "totalMs": 589,
+      "bucketsMs": {
+       "setup": 1,
+       "urlGuard": 5,
+       "pacing": 0,
+       "backoff": 0,
+       "response": 426,
+       "body": 32,
+       "browser": 0,
+       "adapterOther": 124,
+       "emit": 0
+      },
+      "requestsByKind": {
+       "robots": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "listing": {
+        "count": 1,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 426,
+        "bodyMs": 32
+       },
+       "detail": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "token": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "probe": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "other": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       }
+      },
+      "retries": 0,
+      "redirects": 0
+     }
+    }
+   }
+  },
+  "jobs": 11,
+  "uniqueIdentities": 11,
+  "uniqueHashes": 11,
+  "samples": [
+   {
+    "externalId": "541d204ef1e68ce7a0e694b75a22fc63981369f743bd915f37007e5f7c1f4eb5",
+    "title": "Senior Software Engineer, Backend/Infrastructure",
+    "company": "SimplicityDX",
+    "location": "Lisbon, PT",
+    "postedAt": null,
+    "canonicalUrl": "https://landing.jobs/at/simplicitydx-us/senior-software-engineer-backend-infrastructure",
+    "applyUrl": "https://landing.jobs/at/simplicitydx-us/senior-software-engineer-backend-infrastructure",
+    "descriptionStatus": "pending",
+    "descriptionChars": 0
+   },
+   {
+    "externalId": "e01305e11b4ce0b9a6a96a983aba465070a9ac37d29fd13cf4e1baa22bd0314e",
+    "title": "Senior Java Software Developer",
+    "company": "Damia",
+    "location": "Lisbon, PT",
+    "postedAt": null,
+    "canonicalUrl": "https://landing.jobs/at/damia/senior-java-software-developer-in-lisbon-2026",
+    "applyUrl": "https://landing.jobs/at/damia/senior-java-software-developer-in-lisbon-2026",
+    "descriptionStatus": "pending",
+    "descriptionChars": 0
+   },
+   {
+    "externalId": "85b65f069b043a11f49fcf390ec1f2a5214a4f60019dd26f1a106df3550ddea2",
+    "title": "Senior Database Analyst",
+    "company": "We are META",
+    "location": "Lisbon, PT",
+    "postedAt": null,
+    "canonicalUrl": "https://landing.jobs/at/we-are-meta/senior-database-analyst",
+    "applyUrl": "https://landing.jobs/at/we-are-meta/senior-database-analyst",
+    "descriptionStatus": "pending",
+    "descriptionChars": 0
+   }
+  ],
+  "warnings": [
+   {
+    "code": "robots_override",
+    "message": "Saved per-source robots override is active."
+   }
+  ]
+ },
+ "details": {
+  "terminal": {
+   "protocolVersion": 1,
+   "event": "completed",
+   "runId": "00000000-0000-4000-8000-0000000001b3",
+   "payload": {
+    "completed": 3,
+    "failed": 0,
+    "complete": true,
+    "mode": "enrichment",
+    "requests": 3,
+    "timingMs": 1464,
+    "performance": {
+     "version": 1,
+     "worker": {
+      "totalMs": 1464,
+      "bucketsMs": {
+       "setup": 1,
+       "urlGuard": 7,
+       "pacing": 590,
+       "backoff": 0,
+       "response": 725,
+       "body": 11,
+       "browser": 0,
+       "adapterOther": 131,
+       "emit": 0
+      },
+      "requestsByKind": {
+       "robots": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "listing": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "detail": {
+        "count": 3,
+        "pacingMs": 590,
+        "backoffMs": 0,
+        "responseMs": 725,
+        "bodyMs": 11
+       },
+       "token": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "probe": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "other": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       }
+      },
+      "retries": 0,
+      "redirects": 0
+     }
+    }
+   }
+  },
+  "samples": [
+   {
+    "externalId": "541d204ef1e68ce7a0e694b75a22fc63981369f743bd915f37007e5f7c1f4eb5",
+    "title": "Senior Software Engineer, Backend/Infrastructure",
+    "company": "SimplicityDX",
+    "location": "Lisbon, PT",
+    "postedAt": null,
+    "canonicalUrl": "https://landing.jobs/at/simplicitydx-us/senior-software-engineer-backend-infrastructure",
+    "applyUrl": "https://landing.jobs/at/simplicitydx-us/senior-software-engineer-backend-infrastructure",
+    "descriptionStatus": "complete",
+    "descriptionChars": 8664
+   },
+   {
+    "externalId": "e01305e11b4ce0b9a6a96a983aba465070a9ac37d29fd13cf4e1baa22bd0314e",
+    "title": "Senior Java Software Developer",
+    "company": "Damia",
+    "location": "Lisbon, PT",
+    "postedAt": null,
+    "canonicalUrl": "https://landing.jobs/at/damia/senior-java-software-developer-in-lisbon-2026",
+    "applyUrl": "https://landing.jobs/at/damia/senior-java-software-developer-in-lisbon-2026",
+    "descriptionStatus": "complete",
+    "descriptionChars": 3030
+   },
+   {
+    "externalId": "85b65f069b043a11f49fcf390ec1f2a5214a4f60019dd26f1a106df3550ddea2",
+    "title": "Senior Database Analyst",
+    "company": "We are META",
+    "location": "Lisbon, PT",
+    "postedAt": null,
+    "canonicalUrl": "https://landing.jobs/at/we-are-meta/senior-database-analyst",
+    "applyUrl": "https://landing.jobs/at/we-are-meta/senior-database-analyst",
+    "descriptionStatus": "complete",
+    "descriptionChars": 2175
+   }
+  ],
+  "warnings": [
+   {
+    "code": "robots_override",
+    "message": "Saved per-source robots override is active."
+   }
+  ]
+ },
+ "warm": {
+  "terminal": {
+   "protocolVersion": 1,
+   "event": "completed",
+   "runId": "00000000-0000-4000-8000-0000000001b3",
+   "payload": {
+    "complete": true,
+    "mode": "check",
+    "boardTotal": 11,
+    "boardTotalExact": true,
+    "fresh": 0,
+    "discovered": 11,
+    "requests": 1,
+    "skipped": 11,
+    "filtered": 0,
+    "warnings": [],
+    "timingMs": 414,
+    "performance": {
+     "version": 1,
+     "worker": {
+      "totalMs": 414,
+      "bucketsMs": {
+       "setup": 1,
+       "urlGuard": 5,
+       "pacing": 0,
+       "backoff": 0,
+       "response": 254,
+       "body": 33,
+       "browser": 0,
+       "adapterOther": 122,
+       "emit": 0
+      },
+      "requestsByKind": {
+       "robots": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "listing": {
+        "count": 1,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 254,
+        "bodyMs": 33
+       },
+       "detail": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "token": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "probe": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "other": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       }
+      },
+      "retries": 0,
+      "redirects": 0
+     }
+    }
+   }
+  }
+ },
+ "errors": []
+}

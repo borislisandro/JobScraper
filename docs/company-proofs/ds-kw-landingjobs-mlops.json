@@ -1,0 +1,366 @@
+{
+ "schemaVersion": 1,
+ "name": "Landing.jobs - MLOps",
+ "level": "full",
+ "ok": true,
+ "startedAt": "2026-12-12T20:24:14.032Z",
+ "finishedAt": "2026-12-12T20:24:16.781Z",
+ "source": {
+  "id": "00000000-0000-4000-8000-0000000001b5",
+  "name": "Landing.jobs - MLOps",
+  "baseUrl": "https://landing.jobs/jobs/in/portugal/for/mlops",
+  "adapterId": "static-css",
+  "kind": "active",
+  "robotsOverride": true,
+  "allowPrivateNetwork": false,
+  "configJson": {
+   "itemSelector": "article.lj-jobcard-static",
+   "titleSelector": ".lj-jobcard-static__link",
+   "urlSelector": ".lj-jobcard-static__link",
+   "companySelector": ".lj-jobcard-static__company",
+   "locationSelector": ".lj-jobcard-static__location",
+   "maxPages": 1,
+   "expectedHost": "landing.jobs",
+   "detailSelector": "#job-summary-content"
+  }
+ },
+ "codeHashes": {
+  "worker.mjs": "cc8142d798c177663a5b3b8e70d90cf4633edb9970f0a6fb85566d5b481b5365",
+  "adapters.mjs": "616c605a54471f495ec68ef96201e14c5a1dbc8a99b047c7f06e33501c6cf99d",
+  "company-adapters.mjs": "e3a825478d014e16e024b3412fc493f97fef8612072577a825099d9ba3cb30bc",
+  "request-policy.mjs": "10f89849bf692c6b6c8c9cf67369d37888d4e8a9725f0cf3cd7fdf8e6f7ee697",
+  "browser-proxy.mjs": "ecd0ad4957f58e7bf42840c3a35c1725f4f9d8fa28b96a710d815521b6d8d13f"
+ },
+ "listing": {
+  "terminal": {
+   "protocolVersion": 1,
+   "event": "completed",
+   "runId": "00000000-0000-4000-8000-0000000001b5",
+   "payload": {
+    "command": "scrape_source",
+    "complete": true,
+    "discovered": 6,
+    "persisted": 6,
+    "skipped": 0,
+    "filtered": 0,
+    "requests": 1,
+    "boardTotal": 6,
+    "boardTotalExact": true,
+    "mode": "direct",
+    "warnings": [],
+    "timingMs": 403,
+    "pages": 1,
+    "performance": {
+     "version": 1,
+     "worker": {
+      "totalMs": 403,
+      "bucketsMs": {
+       "setup": 1,
+       "urlGuard": 5,
+       "pacing": 0,
+       "backoff": 0,
+       "response": 246,
+       "body": 28,
+       "browser": 0,
+       "adapterOther": 124,
+       "emit": 0
+      },
+      "requestsByKind": {
+       "robots": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "listing": {
+        "count": 1,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 246,
+        "bodyMs": 28
+       },
+       "detail": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "token": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "probe": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "other": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       }
+      },
+      "retries": 0,
+      "redirects": 0
+     }
+    }
+   }
+  },
+  "jobs": 6,
+  "uniqueIdentities": 6,
+  "uniqueHashes": 6,
+  "samples": [
+   {
+    "externalId": "ffea26786f4cde98d4207d345edf84da4c9335caf413b858a0ddaf8d931daa55",
+    "title": "Agentic AI Engineer",
+    "company": "Swisscom",
+    "location": "Lisbon, PT",
+    "postedAt": null,
+    "canonicalUrl": "https://landing.jobs/at/swisscom/agentic-ai-engineer",
+    "applyUrl": "https://landing.jobs/at/swisscom/agentic-ai-engineer",
+    "descriptionStatus": "pending",
+    "descriptionChars": 0
+   },
+   {
+    "externalId": "f9fdbdecacaa92d9fe3efec016155ee0cfa52d9df41fc4cf98a4b12cb023a139",
+    "title": "Data & Integration Architect",
+    "company": "Swisscom",
+    "location": "Lisbon, PT",
+    "postedAt": null,
+    "canonicalUrl": "https://landing.jobs/at/swisscom/data-integration-architect",
+    "applyUrl": "https://landing.jobs/at/swisscom/data-integration-architect",
+    "descriptionStatus": "pending",
+    "descriptionChars": 0
+   },
+   {
+    "externalId": "d4b811f916b99ed73c40354f49e811ec85b3ce9e23a63d7c9491eec190cdcb1f",
+    "title": "Senior Dynamics Consultant",
+    "company": "Damia",
+    "location": "Lisbon, PT",
+    "postedAt": null,
+    "canonicalUrl": "https://landing.jobs/at/damia/senior-dynamics-consultant",
+    "applyUrl": "https://landing.jobs/at/damia/senior-dynamics-consultant",
+    "descriptionStatus": "pending",
+    "descriptionChars": 0
+   }
+  ],
+  "warnings": [
+   {
+    "code": "robots_override",
+    "message": "Saved per-source robots override is active."
+   }
+  ]
+ },
+ "details": {
+  "terminal": {
+   "protocolVersion": 1,
+   "event": "completed",
+   "runId": "00000000-0000-4000-8000-0000000001b5",
+   "payload": {
+    "completed": 3,
+    "failed": 0,
+    "complete": true,
+    "mode": "enrichment",
+    "requests": 3,
+    "timingMs": 1756,
+    "performance": {
+     "version": 1,
+     "worker": {
+      "totalMs": 1756,
+      "bucketsMs": {
+       "setup": 1,
+       "urlGuard": 7,
+       "pacing": 937,
+       "backoff": 0,
+       "response": 659,
+       "body": 12,
+       "browser": 0,
+       "adapterOther": 140,
+       "emit": 0
+      },
+      "requestsByKind": {
+       "robots": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "listing": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "detail": {
+        "count": 3,
+        "pacingMs": 937,
+        "backoffMs": 0,
+        "responseMs": 659,
+        "bodyMs": 12
+       },
+       "token": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "probe": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "other": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       }
+      },
+      "retries": 0,
+      "redirects": 0
+     }
+    }
+   }
+  },
+  "samples": [
+   {
+    "externalId": "ffea26786f4cde98d4207d345edf84da4c9335caf413b858a0ddaf8d931daa55",
+    "title": "Agentic AI Engineer",
+    "company": "Swisscom",
+    "location": "Lisbon, PT",
+    "postedAt": null,
+    "canonicalUrl": "https://landing.jobs/at/swisscom/agentic-ai-engineer",
+    "applyUrl": "https://landing.jobs/at/swisscom/agentic-ai-engineer",
+    "descriptionStatus": "complete",
+    "descriptionChars": 5155
+   },
+   {
+    "externalId": "f9fdbdecacaa92d9fe3efec016155ee0cfa52d9df41fc4cf98a4b12cb023a139",
+    "title": "Data & Integration Architect",
+    "company": "Swisscom",
+    "location": "Lisbon, PT",
+    "postedAt": null,
+    "canonicalUrl": "https://landing.jobs/at/swisscom/data-integration-architect",
+    "applyUrl": "https://landing.jobs/at/swisscom/data-integration-architect",
+    "descriptionStatus": "complete",
+    "descriptionChars": 5591
+   },
+   {
+    "externalId": "d4b811f916b99ed73c40354f49e811ec85b3ce9e23a63d7c9491eec190cdcb1f",
+    "title": "Senior Dynamics Consultant",
+    "company": "Damia",
+    "location": "Lisbon, PT",
+    "postedAt": null,
+    "canonicalUrl": "https://landing.jobs/at/damia/senior-dynamics-consultant",
+    "applyUrl": "https://landing.jobs/at/damia/senior-dynamics-consultant",
+    "descriptionStatus": "complete",
+    "descriptionChars": 3699
+   }
+  ],
+  "warnings": [
+   {
+    "code": "robots_override",
+    "message": "Saved per-source robots override is active."
+   }
+  ]
+ },
+ "warm": {
+  "terminal": {
+   "protocolVersion": 1,
+   "event": "completed",
+   "runId": "00000000-0000-4000-8000-0000000001b5",
+   "payload": {
+    "complete": true,
+    "mode": "check",
+    "boardTotal": 6,
+    "boardTotalExact": true,
+    "fresh": 0,
+    "discovered": 6,
+    "requests": 1,
+    "skipped": 6,
+    "filtered": 0,
+    "warnings": [],
+    "timingMs": 396,
+    "performance": {
+     "version": 1,
+     "worker": {
+      "totalMs": 396,
+      "bucketsMs": {
+       "setup": 1,
+       "urlGuard": 6,
+       "pacing": 0,
+       "backoff": 0,
+       "response": 234,
+       "body": 31,
+       "browser": 0,
+       "adapterOther": 125,
+       "emit": 0
+      },
+      "requestsByKind": {
+       "robots": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "listing": {
+        "count": 1,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 234,
+        "bodyMs": 31
+       },
+       "detail": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "token": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "probe": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "other": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       }
+      },
+      "retries": 0,
+      "redirects": 0
+     }
+    }
+   }
+  }
+ },
+ "errors": []
+}

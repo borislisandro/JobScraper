@@ -1,0 +1,386 @@
+{
+ "schemaVersion": 1,
+ "name": "LinkedIn - Data Engineer (Portugal)",
+ "level": "full",
+ "ok": true,
+ "startedAt": "2026-12-12T20:58:49.813Z",
+ "finishedAt": "2026-12-12T21:06:15.744Z",
+ "source": {
+  "id": "00000000-0000-4000-8000-0000000001bb",
+  "name": "LinkedIn - Data Engineer (Portugal)",
+  "baseUrl": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=data%20engineer&location=Portugal&geoId=100364837&f_TPR=r2592000&start=0",
+  "adapterId": "static-css",
+  "kind": "active",
+  "robotsOverride": true,
+  "allowPrivateNetwork": false,
+  "configJson": {
+   "itemSelector": "li",
+   "titleSelector": ".base-search-card__title",
+   "urlSelector": "a.base-card__full-link",
+   "companySelector": ".base-search-card__subtitle",
+   "locationSelector": ".job-search-card__location",
+   "pageParam": "start",
+   "pageStep": 10,
+   "stripUrlQuery": true,
+   "requestDelayMs": 3000,
+   "maxPages": 100,
+   "expectedHost": "www.linkedin.com",
+   "detailSelector": ".show-more-less-html__markup"
+  }
+ },
+ "codeHashes": {
+  "worker.mjs": "d56b2b6586af9a7309fa19f2950f246a1ec65164e26dd492c5e405e6c1161466",
+  "adapters.mjs": "616c605a54471f495ec68ef96201e14c5a1dbc8a99b047c7f06e33501c6cf99d",
+  "company-adapters.mjs": "e3a825478d014e16e024b3412fc493f97fef8612072577a825099d9ba3cb30bc",
+  "request-policy.mjs": "10f89849bf692c6b6c8c9cf67369d37888d4e8a9725f0cf3cd7fdf8e6f7ee697",
+  "browser-proxy.mjs": "ecd0ad4957f58e7bf42840c3a35c1725f4f9d8fa28b96a710d815521b6d8d13f"
+ },
+ "listing": {
+  "terminal": {
+   "protocolVersion": 1,
+   "event": "completed",
+   "runId": "00000000-0000-4000-8000-0000000001bb",
+   "payload": {
+    "command": "scrape_source",
+    "complete": true,
+    "discovered": 610,
+    "persisted": 610,
+    "skipped": 0,
+    "filtered": 0,
+    "requests": 68,
+    "boardTotal": 610,
+    "boardTotalExact": true,
+    "mode": "direct",
+    "warnings": [],
+    "timingMs": 343632,
+    "pages": 67,
+    "performance": {
+     "version": 1,
+     "worker": {
+      "totalMs": 343632,
+      "bucketsMs": {
+       "setup": 1,
+       "urlGuard": 54,
+       "pacing": 299854,
+       "backoff": 15002,
+       "response": 28291,
+       "body": 37,
+       "browser": 0,
+       "adapterOther": 385,
+       "emit": 8
+      },
+      "requestsByKind": {
+       "robots": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "listing": {
+        "count": 68,
+        "pacingMs": 299854,
+        "backoffMs": 15002,
+        "responseMs": 28291,
+        "bodyMs": 37
+       },
+       "detail": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "token": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "probe": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "other": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       }
+      },
+      "retries": 1,
+      "redirects": 0
+     }
+    }
+   }
+  },
+  "jobs": 610,
+  "uniqueIdentities": 610,
+  "uniqueHashes": 610,
+  "samples": [
+   {
+    "externalId": "747f1d2f9c1c3f42855d2b42c63627627e5d2aaec6e8c42f601cfc66f87d7535",
+    "title": "Senior Data Engineer: Ai-Driven Pipelines (Remote)",
+    "company": "Mindera",
+    "location": "Porto, Porto, Portugal",
+    "postedAt": "2026-11-13",
+    "canonicalUrl": "https://pt.linkedin.com/jobs/view/senior-data-engineer-ai-driven-pipelines-remote-at-mindera-4490701316",
+    "applyUrl": "https://pt.linkedin.com/jobs/view/senior-data-engineer-ai-driven-pipelines-remote-at-mindera-4490701316",
+    "descriptionStatus": "pending",
+    "descriptionChars": 0
+   },
+   {
+    "externalId": "4b10fa8af5803a2866eae141ed16da0c620887d534143accac06a9567f814abc",
+    "title": "AI Engineer Lead Data Scientist",
+    "company": "EPAM Systems",
+    "location": "Portugal",
+    "postedAt": "2026-11-13",
+    "canonicalUrl": "https://pt.linkedin.com/jobs/view/ai-engineer-lead-data-scientist-at-epam-systems-4489545108",
+    "applyUrl": "https://pt.linkedin.com/jobs/view/ai-engineer-lead-data-scientist-at-epam-systems-4489545108",
+    "descriptionStatus": "pending",
+    "descriptionChars": 0
+   },
+   {
+    "externalId": "e70d32ef490b548eba19c487e40e011064c6ddd65b0c82fb91ccd5b872fa09df",
+    "title": "Power BI Developer",
+    "company": "GBT Solutions, Lda",
+    "location": "Lisbon, Portugal",
+    "postedAt": "2026-12-03",
+    "canonicalUrl": "https://pt.linkedin.com/jobs/view/power-bi-developer-at-gbt-solutions-lda-4498168562",
+    "applyUrl": "https://pt.linkedin.com/jobs/view/power-bi-developer-at-gbt-solutions-lda-4498168562",
+    "descriptionStatus": "pending",
+    "descriptionChars": 0
+   }
+  ],
+  "warnings": [
+   {
+    "code": "robots_override",
+    "message": "Saved per-source robots override is active."
+   },
+   {
+    "code": "rate_limited_backoff",
+    "message": "www.linkedin.com asked us to slow down; waiting before retrying, then reading one page every 5.0s."
+   }
+  ]
+ },
+ "details": {
+  "terminal": {
+   "protocolVersion": 1,
+   "event": "completed",
+   "runId": "00000000-0000-4000-8000-0000000001bb",
+   "payload": {
+    "completed": 3,
+    "failed": 0,
+    "complete": true,
+    "mode": "enrichment",
+    "requests": 5,
+    "timingMs": 56010,
+    "performance": {
+     "version": 1,
+     "worker": {
+      "totalMs": 56010,
+      "bucketsMs": {
+       "setup": 1,
+       "urlGuard": 14,
+       "pacing": 8533,
+       "backoff": 45001,
+       "response": 2241,
+       "body": 24,
+       "browser": 0,
+       "adapterOther": 195,
+       "emit": 0
+      },
+      "requestsByKind": {
+       "robots": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "listing": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "detail": {
+        "count": 5,
+        "pacingMs": 8533,
+        "backoffMs": 45001,
+        "responseMs": 2241,
+        "bodyMs": 24
+       },
+       "token": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "probe": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "other": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       }
+      },
+      "retries": 2,
+      "redirects": 0
+     }
+    }
+   }
+  },
+  "samples": [
+   {
+    "externalId": "747f1d2f9c1c3f42855d2b42c63627627e5d2aaec6e8c42f601cfc66f87d7535",
+    "title": "Senior Data Engineer: Ai-Driven Pipelines (Remote)",
+    "company": "Mindera",
+    "location": "Porto, Porto, Portugal",
+    "postedAt": "2026-11-13",
+    "canonicalUrl": "https://pt.linkedin.com/jobs/view/senior-data-engineer-ai-driven-pipelines-remote-at-mindera-4490701316",
+    "applyUrl": "https://pt.linkedin.com/jobs/view/senior-data-engineer-ai-driven-pipelines-remote-at-mindera-4490701316",
+    "descriptionStatus": "complete",
+    "descriptionChars": 521
+   },
+   {
+    "externalId": "4b10fa8af5803a2866eae141ed16da0c620887d534143accac06a9567f814abc",
+    "title": "AI Engineer Lead Data Scientist",
+    "company": "EPAM Systems",
+    "location": "Portugal",
+    "postedAt": "2026-11-13",
+    "canonicalUrl": "https://pt.linkedin.com/jobs/view/ai-engineer-lead-data-scientist-at-epam-systems-4489545108",
+    "applyUrl": "https://pt.linkedin.com/jobs/view/ai-engineer-lead-data-scientist-at-epam-systems-4489545108",
+    "descriptionStatus": "complete",
+    "descriptionChars": 1875
+   },
+   {
+    "externalId": "e70d32ef490b548eba19c487e40e011064c6ddd65b0c82fb91ccd5b872fa09df",
+    "title": "Power BI Developer",
+    "company": "GBT Solutions, Lda",
+    "location": "Lisbon, Portugal",
+    "postedAt": "2026-12-03",
+    "canonicalUrl": "https://pt.linkedin.com/jobs/view/power-bi-developer-at-gbt-solutions-lda-4498168562",
+    "applyUrl": "https://pt.linkedin.com/jobs/view/power-bi-developer-at-gbt-solutions-lda-4498168562",
+    "descriptionStatus": "complete",
+    "descriptionChars": 3827
+   }
+  ],
+  "warnings": [
+   {
+    "code": "robots_override",
+    "message": "Saved per-source robots override is active."
+   },
+   {
+    "code": "rate_limited_backoff",
+    "message": "pt.linkedin.com asked us to slow down; waiting before retrying, then reading one page every 5.0s."
+   },
+   {
+    "code": "rate_limited_backoff",
+    "message": "pt.linkedin.com asked us to slow down; waiting before retrying, then reading one page every 5.0s."
+   },
+   {
+    "code": "host_drift",
+    "message": "Responses now come from pt.linkedin.com, not the configured expectedHost www.linkedin.com."
+   }
+  ]
+ },
+ "warm": {
+  "terminal": {
+   "protocolVersion": 1,
+   "event": "completed",
+   "runId": "00000000-0000-4000-8000-0000000001bb",
+   "payload": {
+    "complete": true,
+    "mode": "check",
+    "boardTotal": null,
+    "boardTotalExact": false,
+    "fresh": 0,
+    "discovered": 10,
+    "requests": 3,
+    "skipped": 10,
+    "filtered": 0,
+    "warnings": [],
+    "timingMs": 46078,
+    "performance": {
+     "version": 1,
+     "worker": {
+      "totalMs": 46078,
+      "bucketsMs": {
+       "setup": 1,
+       "urlGuard": 8,
+       "pacing": 0,
+       "backoff": 45003,
+       "response": 925,
+       "body": 3,
+       "browser": 0,
+       "adapterOther": 137,
+       "emit": 0
+      },
+      "requestsByKind": {
+       "robots": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "listing": {
+        "count": 3,
+        "pacingMs": 0,
+        "backoffMs": 45003,
+        "responseMs": 925,
+        "bodyMs": 3
+       },
+       "detail": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "token": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "probe": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "other": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       }
+      },
+      "retries": 2,
+      "redirects": 0
+     }
+    }
+   }
+  }
+ },
+ "errors": []
+}

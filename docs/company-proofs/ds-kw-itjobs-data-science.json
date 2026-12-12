@@ -1,0 +1,367 @@
+{
+ "schemaVersion": 1,
+ "name": "ITJobs.pt - Data Science",
+ "level": "full",
+ "ok": true,
+ "startedAt": "2026-12-12T20:25:33.096Z",
+ "finishedAt": "2026-12-12T20:25:41.509Z",
+ "source": {
+  "id": "00000000-0000-4000-8000-0000000001a7",
+  "name": "ITJobs.pt - Data Science",
+  "baseUrl": "https://www.itjobs.pt/emprego?q=data%20science",
+  "adapterId": "static-css",
+  "kind": "active",
+  "robotsOverride": true,
+  "allowPrivateNetwork": false,
+  "configJson": {
+   "itemSelector": "ul.listing > li",
+   "titleSelector": "a.title",
+   "urlSelector": "a.title",
+   "companySelector": ".list-name a",
+   "locationSelector": ".list-details",
+   "nextSelector": "ul.pagination li.last a",
+   "maxPages": 50,
+   "expectedHost": "www.itjobs.pt",
+   "detailSelector": ".content-block"
+  }
+ },
+ "codeHashes": {
+  "worker.mjs": "cc8142d798c177663a5b3b8e70d90cf4633edb9970f0a6fb85566d5b481b5365",
+  "adapters.mjs": "616c605a54471f495ec68ef96201e14c5a1dbc8a99b047c7f06e33501c6cf99d",
+  "company-adapters.mjs": "e3a825478d014e16e024b3412fc493f97fef8612072577a825099d9ba3cb30bc",
+  "request-policy.mjs": "10f89849bf692c6b6c8c9cf67369d37888d4e8a9725f0cf3cd7fdf8e6f7ee697",
+  "browser-proxy.mjs": "ecd0ad4957f58e7bf42840c3a35c1725f4f9d8fa28b96a710d815521b6d8d13f"
+ },
+ "listing": {
+  "terminal": {
+   "protocolVersion": 1,
+   "event": "completed",
+   "runId": "00000000-0000-4000-8000-0000000001a7",
+   "payload": {
+    "command": "scrape_source",
+    "complete": true,
+    "discovered": 50,
+    "persisted": 50,
+    "skipped": 0,
+    "filtered": 0,
+    "requests": 4,
+    "boardTotal": 50,
+    "boardTotalExact": true,
+    "mode": "direct",
+    "warnings": [],
+    "timingMs": 6439,
+    "pages": 4,
+    "performance": {
+     "version": 1,
+     "worker": {
+      "totalMs": 6440,
+      "bucketsMs": {
+       "setup": 1,
+       "urlGuard": 7,
+       "pacing": 5101,
+       "backoff": 0,
+       "response": 1156,
+       "body": 9,
+       "browser": 0,
+       "adapterOther": 165,
+       "emit": 1
+      },
+      "requestsByKind": {
+       "robots": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "listing": {
+        "count": 4,
+        "pacingMs": 5101,
+        "backoffMs": 0,
+        "responseMs": 1156,
+        "bodyMs": 9
+       },
+       "detail": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "token": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "probe": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "other": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       }
+      },
+      "retries": 0,
+      "redirects": 0
+     }
+    }
+   }
+  },
+  "jobs": 50,
+  "uniqueIdentities": 50,
+  "uniqueHashes": 50,
+  "samples": [
+   {
+    "externalId": "29ca254f05321643ae05bda7f2697c79c62923b4007b587771dad83b41cc1c1b",
+    "title": "Senior Data Engineer / Solutions Architect",
+    "company": "FYRE",
+    "location": "Lisboa Híbrido €50 000 - €70 000",
+    "postedAt": null,
+    "canonicalUrl": "https://www.itjobs.pt/oferta/518924/senior-data-engineer-solutions-architect",
+    "applyUrl": "https://www.itjobs.pt/oferta/518924/senior-data-engineer-solutions-architect",
+    "descriptionStatus": "pending",
+    "descriptionChars": 0
+   },
+   {
+    "externalId": "dcd2a44a80dd427b6c59d62b25ff23d3ef7f44a678ee5396b89d9aa1d0569563",
+    "title": "Elasticsearch & Observability Engineer (Junior or Senior)",
+    "company": "KWAN",
+    "location": "Lisboa Híbrido",
+    "postedAt": null,
+    "canonicalUrl": "https://www.itjobs.pt/oferta/519458/elasticsearch-observability-engineer-junior-or-senior",
+    "applyUrl": "https://www.itjobs.pt/oferta/519458/elasticsearch-observability-engineer-junior-or-senior",
+    "descriptionStatus": "pending",
+    "descriptionChars": 0
+   },
+   {
+    "externalId": "65a057559dc69f3405cc72e436c1e5a2fa436c19703bd12724c4369ed61a6d8f",
+    "title": "IT Manager",
+    "company": "Randstad Portugal",
+    "location": "Viana do Castelo Presencial",
+    "postedAt": null,
+    "canonicalUrl": "https://www.itjobs.pt/oferta/519669/it-manager",
+    "applyUrl": "https://www.itjobs.pt/oferta/519669/it-manager",
+    "descriptionStatus": "pending",
+    "descriptionChars": 0
+   }
+  ],
+  "warnings": [
+   {
+    "code": "robots_override",
+    "message": "Saved per-source robots override is active."
+   }
+  ]
+ },
+ "details": {
+  "terminal": {
+   "protocolVersion": 1,
+   "event": "completed",
+   "runId": "00000000-0000-4000-8000-0000000001a7",
+   "payload": {
+    "completed": 3,
+    "failed": 0,
+    "complete": true,
+    "mode": "enrichment",
+    "requests": 3,
+    "timingMs": 1310,
+    "performance": {
+     "version": 1,
+     "worker": {
+      "totalMs": 1310,
+      "bucketsMs": {
+       "setup": 1,
+       "urlGuard": 7,
+       "pacing": 714,
+       "backoff": 0,
+       "response": 420,
+       "body": 36,
+       "browser": 0,
+       "adapterOther": 132,
+       "emit": 0
+      },
+      "requestsByKind": {
+       "robots": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "listing": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "detail": {
+        "count": 3,
+        "pacingMs": 714,
+        "backoffMs": 0,
+        "responseMs": 420,
+        "bodyMs": 36
+       },
+       "token": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "probe": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "other": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       }
+      },
+      "retries": 0,
+      "redirects": 0
+     }
+    }
+   }
+  },
+  "samples": [
+   {
+    "externalId": "29ca254f05321643ae05bda7f2697c79c62923b4007b587771dad83b41cc1c1b",
+    "title": "Senior Data Engineer / Solutions Architect",
+    "company": "FYRE",
+    "location": "Lisboa Híbrido €50 000 - €70 000",
+    "postedAt": null,
+    "canonicalUrl": "https://www.itjobs.pt/oferta/518924/senior-data-engineer-solutions-architect",
+    "applyUrl": "https://www.itjobs.pt/oferta/518924/senior-data-engineer-solutions-architect",
+    "descriptionStatus": "complete",
+    "descriptionChars": 3302
+   },
+   {
+    "externalId": "dcd2a44a80dd427b6c59d62b25ff23d3ef7f44a678ee5396b89d9aa1d0569563",
+    "title": "Elasticsearch & Observability Engineer (Junior or Senior)",
+    "company": "KWAN",
+    "location": "Lisboa Híbrido",
+    "postedAt": null,
+    "canonicalUrl": "https://www.itjobs.pt/oferta/519458/elasticsearch-observability-engineer-junior-or-senior",
+    "applyUrl": "https://www.itjobs.pt/oferta/519458/elasticsearch-observability-engineer-junior-or-senior",
+    "descriptionStatus": "complete",
+    "descriptionChars": 3387
+   },
+   {
+    "externalId": "65a057559dc69f3405cc72e436c1e5a2fa436c19703bd12724c4369ed61a6d8f",
+    "title": "IT Manager",
+    "company": "Randstad Portugal",
+    "location": "Viana do Castelo Presencial",
+    "postedAt": null,
+    "canonicalUrl": "https://www.itjobs.pt/oferta/519669/it-manager",
+    "applyUrl": "https://www.itjobs.pt/oferta/519669/it-manager",
+    "descriptionStatus": "complete",
+    "descriptionChars": 10066
+   }
+  ],
+  "warnings": [
+   {
+    "code": "robots_override",
+    "message": "Saved per-source robots override is active."
+   }
+  ]
+ },
+ "warm": {
+  "terminal": {
+   "protocolVersion": 1,
+   "event": "completed",
+   "runId": "00000000-0000-4000-8000-0000000001a7",
+   "payload": {
+    "complete": true,
+    "mode": "check",
+    "boardTotal": null,
+    "boardTotalExact": false,
+    "fresh": 0,
+    "discovered": 16,
+    "requests": 1,
+    "skipped": 16,
+    "filtered": 0,
+    "warnings": [],
+    "timingMs": 461,
+    "performance": {
+     "version": 1,
+     "worker": {
+      "totalMs": 461,
+      "bucketsMs": {
+       "setup": 1,
+       "urlGuard": 5,
+       "pacing": 0,
+       "backoff": 0,
+       "response": 322,
+       "body": 5,
+       "browser": 0,
+       "adapterOther": 128,
+       "emit": 0
+      },
+      "requestsByKind": {
+       "robots": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "listing": {
+        "count": 1,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 322,
+        "bodyMs": 5
+       },
+       "detail": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "token": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "probe": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "other": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       }
+      },
+      "retries": 0,
+      "redirects": 0
+     }
+    }
+   }
+  }
+ },
+ "errors": []
+}

@@ -1,0 +1,378 @@
+{
+ "schemaVersion": 1,
+ "name": "LinkedIn - Excel (Portugal)",
+ "level": "full",
+ "ok": true,
+ "startedAt": "2026-12-12T21:45:14.117Z",
+ "finishedAt": "2026-12-12T21:48:32.500Z",
+ "source": {
+  "id": "00000000-0000-4000-8000-0000000001b7",
+  "name": "LinkedIn - Excel (Portugal)",
+  "baseUrl": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=excel&location=Portugal&geoId=100364837&f_TPR=r604800&start=0",
+  "adapterId": "static-css",
+  "kind": "active",
+  "robotsOverride": true,
+  "allowPrivateNetwork": false,
+  "configJson": {
+   "itemSelector": "li",
+   "titleSelector": ".base-search-card__title",
+   "urlSelector": "a.base-card__full-link",
+   "companySelector": ".base-search-card__subtitle",
+   "locationSelector": ".job-search-card__location",
+   "pageParam": "start",
+   "pageStep": 10,
+   "stripUrlQuery": true,
+   "requestDelayMs": 3000,
+   "maxPages": 100,
+   "expectedHost": "www.linkedin.com",
+   "detailSelector": ".show-more-less-html__markup"
+  }
+ },
+ "codeHashes": {
+  "worker.mjs": "d56b2b6586af9a7309fa19f2950f246a1ec65164e26dd492c5e405e6c1161466",
+  "adapters.mjs": "616c605a54471f495ec68ef96201e14c5a1dbc8a99b047c7f06e33501c6cf99d",
+  "company-adapters.mjs": "e3a825478d014e16e024b3412fc493f97fef8612072577a825099d9ba3cb30bc",
+  "request-policy.mjs": "10f89849bf692c6b6c8c9cf67369d37888d4e8a9725f0cf3cd7fdf8e6f7ee697",
+  "browser-proxy.mjs": "ecd0ad4957f58e7bf42840c3a35c1725f4f9d8fa28b96a710d815521b6d8d13f"
+ },
+ "listing": {
+  "terminal": {
+   "protocolVersion": 1,
+   "event": "completed",
+   "runId": "00000000-0000-4000-8000-0000000001b7",
+   "payload": {
+    "command": "scrape_source",
+    "complete": true,
+    "discovered": 513,
+    "persisted": 513,
+    "skipped": 0,
+    "filtered": 0,
+    "requests": 53,
+    "boardTotal": 513,
+    "boardTotalExact": true,
+    "mode": "direct",
+    "warnings": [],
+    "timingMs": 156372,
+    "pages": 53,
+    "performance": {
+     "version": 1,
+     "worker": {
+      "totalMs": 156373,
+      "bucketsMs": {
+       "setup": 1,
+       "urlGuard": 53,
+       "pacing": 136069,
+       "backoff": 0,
+       "response": 19862,
+       "body": 26,
+       "browser": 0,
+       "adapterOther": 354,
+       "emit": 8
+      },
+      "requestsByKind": {
+       "robots": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "listing": {
+        "count": 53,
+        "pacingMs": 136069,
+        "backoffMs": 0,
+        "responseMs": 19862,
+        "bodyMs": 26
+       },
+       "detail": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "token": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "probe": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "other": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       }
+      },
+      "retries": 0,
+      "redirects": 0
+     }
+    }
+   }
+  },
+  "jobs": 513,
+  "uniqueIdentities": 513,
+  "uniqueHashes": 513,
+  "samples": [
+   {
+    "externalId": "cb3312134eaded999f004bb97411aaa5e629b9f202902399514321544ed38027",
+    "title": "Junior HR Business Partner",
+    "company": "Eurofins",
+    "location": "Braga, Braga, Portugal",
+    "postedAt": "2026-12-11",
+    "canonicalUrl": "https://pt.linkedin.com/jobs/view/junior-hr-business-partner-at-eurofins-4501370161",
+    "applyUrl": "https://pt.linkedin.com/jobs/view/junior-hr-business-partner-at-eurofins-4501370161",
+    "descriptionStatus": "pending",
+    "descriptionChars": 0
+   },
+   {
+    "externalId": "1663db727756b23f6934e60359cd6f2c7ca5c54ae239321a23284196d6910329",
+    "title": "Key Account & Market Access Manager – Lisboa",
+    "company": "Johnson & Johnson MedTech",
+    "location": "Porto Salvo, Lisbon, Portugal",
+    "postedAt": "2026-12-07",
+    "canonicalUrl": "https://pt.linkedin.com/jobs/view/key-account-market-access-manager-%E2%80%93-lisboa-at-johnson-johnson-medtech-4499283702",
+    "applyUrl": "https://pt.linkedin.com/jobs/view/key-account-market-access-manager-%E2%80%93-lisboa-at-johnson-johnson-medtech-4499283702",
+    "descriptionStatus": "pending",
+    "descriptionChars": 0
+   },
+   {
+    "externalId": "bc273249c90735d82112b0445aab6f83c4f949f04aa9f3f364ae9052fce720d8",
+    "title": "Documentation Drafting and Matching Analyst",
+    "company": "INTELCIA",
+    "location": "Lisboa, Lisbon, Portugal",
+    "postedAt": "2026-12-08",
+    "canonicalUrl": "https://pt.linkedin.com/jobs/view/documentation-drafting-and-matching-analyst-at-intelcia-4499822639",
+    "applyUrl": "https://pt.linkedin.com/jobs/view/documentation-drafting-and-matching-analyst-at-intelcia-4499822639",
+    "descriptionStatus": "pending",
+    "descriptionChars": 0
+   }
+  ],
+  "warnings": [
+   {
+    "code": "robots_override",
+    "message": "Saved per-source robots override is active."
+   }
+  ]
+ },
+ "details": {
+  "terminal": {
+   "protocolVersion": 1,
+   "event": "completed",
+   "runId": "00000000-0000-4000-8000-0000000001b7",
+   "payload": {
+    "completed": 3,
+    "failed": 0,
+    "complete": true,
+    "mode": "enrichment",
+    "requests": 4,
+    "timingMs": 26002,
+    "performance": {
+     "version": 1,
+     "worker": {
+      "totalMs": 26002,
+      "bucketsMs": {
+       "setup": 1,
+       "urlGuard": 13,
+       "pacing": 8449,
+       "backoff": 15002,
+       "response": 2223,
+       "body": 33,
+       "browser": 0,
+       "adapterOther": 283,
+       "emit": 0
+      },
+      "requestsByKind": {
+       "robots": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "listing": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "detail": {
+        "count": 4,
+        "pacingMs": 8449,
+        "backoffMs": 15002,
+        "responseMs": 2223,
+        "bodyMs": 33
+       },
+       "token": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "probe": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "other": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       }
+      },
+      "retries": 1,
+      "redirects": 0
+     }
+    }
+   }
+  },
+  "samples": [
+   {
+    "externalId": "cb3312134eaded999f004bb97411aaa5e629b9f202902399514321544ed38027",
+    "title": "Junior HR Business Partner",
+    "company": "Eurofins",
+    "location": "Braga, Braga, Portugal",
+    "postedAt": "2026-12-11",
+    "canonicalUrl": "https://pt.linkedin.com/jobs/view/junior-hr-business-partner-at-eurofins-4501370161",
+    "applyUrl": "https://pt.linkedin.com/jobs/view/junior-hr-business-partner-at-eurofins-4501370161",
+    "descriptionStatus": "complete",
+    "descriptionChars": 4872
+   },
+   {
+    "externalId": "1663db727756b23f6934e60359cd6f2c7ca5c54ae239321a23284196d6910329",
+    "title": "Key Account & Market Access Manager – Lisboa",
+    "company": "Johnson & Johnson MedTech",
+    "location": "Porto Salvo, Lisbon, Portugal",
+    "postedAt": "2026-12-07",
+    "canonicalUrl": "https://pt.linkedin.com/jobs/view/key-account-market-access-manager-%E2%80%93-lisboa-at-johnson-johnson-medtech-4499283702",
+    "applyUrl": "https://pt.linkedin.com/jobs/view/key-account-market-access-manager-%E2%80%93-lisboa-at-johnson-johnson-medtech-4499283702",
+    "descriptionStatus": "complete",
+    "descriptionChars": 8207
+   },
+   {
+    "externalId": "bc273249c90735d82112b0445aab6f83c4f949f04aa9f3f364ae9052fce720d8",
+    "title": "Documentation Drafting and Matching Analyst",
+    "company": "INTELCIA",
+    "location": "Lisboa, Lisbon, Portugal",
+    "postedAt": "2026-12-08",
+    "canonicalUrl": "https://pt.linkedin.com/jobs/view/documentation-drafting-and-matching-analyst-at-intelcia-4499822639",
+    "applyUrl": "https://pt.linkedin.com/jobs/view/documentation-drafting-and-matching-analyst-at-intelcia-4499822639",
+    "descriptionStatus": "complete",
+    "descriptionChars": 3073
+   }
+  ],
+  "warnings": [
+   {
+    "code": "robots_override",
+    "message": "Saved per-source robots override is active."
+   },
+   {
+    "code": "rate_limited_backoff",
+    "message": "pt.linkedin.com asked us to slow down; waiting before retrying, then reading one page every 5.0s."
+   },
+   {
+    "code": "host_drift",
+    "message": "Responses now come from pt.linkedin.com, not the configured expectedHost www.linkedin.com."
+   }
+  ]
+ },
+ "warm": {
+  "terminal": {
+   "protocolVersion": 1,
+   "event": "completed",
+   "runId": "00000000-0000-4000-8000-0000000001b7",
+   "payload": {
+    "complete": true,
+    "mode": "check",
+    "boardTotal": null,
+    "boardTotalExact": false,
+    "fresh": 0,
+    "discovered": 10,
+    "requests": 2,
+    "skipped": 10,
+    "filtered": 0,
+    "warnings": [],
+    "timingMs": 15769,
+    "performance": {
+     "version": 1,
+     "worker": {
+      "totalMs": 15769,
+      "bucketsMs": {
+       "setup": 1,
+       "urlGuard": 12,
+       "pacing": 0,
+       "backoff": 15000,
+       "response": 619,
+       "body": 3,
+       "browser": 0,
+       "adapterOther": 134,
+       "emit": 0
+      },
+      "requestsByKind": {
+       "robots": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "listing": {
+        "count": 2,
+        "pacingMs": 0,
+        "backoffMs": 15000,
+        "responseMs": 619,
+        "bodyMs": 3
+       },
+       "detail": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "token": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "probe": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       },
+       "other": {
+        "count": 0,
+        "pacingMs": 0,
+        "backoffMs": 0,
+        "responseMs": 0,
+        "bodyMs": 0
+       }
+      },
+      "retries": 1,
+      "redirects": 0
+     }
+    }
+   }
+  }
+ },
+ "errors": []
+}
